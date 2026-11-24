@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_successful_scan": "2026-11-21T01:48:33.268722Z",
+  "last_successful_scan": "2026-11-24T21:22:33.909226Z",
   "folders": {
     "pendientes/2026-07": "1osCORCkNaQC6YwtD5slDIHgDC5u823cn",
     "pendientes/2026-08": "1ZjwyNrRSLepLwt1oRlNAp4tnD_7zPxJY",
@@ -13044,16 +13044,93 @@
       "folder_period": "2026-11",
       "source_type": "pendientes",
       "url": "https://drive.google.com/file/d/1szhNWB8xPEiJX4rkNzk7Zvx4VttyG9bj/view"
+    },
+    "1mc9k_wT3B2Yy49dgRoHqQRb8HgN2lmeQ": {
+      "drive_id": "1mc9k_wT3B2Yy49dgRoHqQRb8HgN2lmeQ",
+      "name": "PHOTO-2026-11-24-16-21-49.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 17786,
+      "modified_time": "",
+      "folder_id": "1OnlY_sVlEO_mgtIi8HCfh4WuU1D7qkCF",
+      "folder_period": "2026-11",
+      "source_type": "pendientes",
+      "url": "https://drive.google.com/file/d/1mc9k_wT3B2Yy49dgRoHqQRb8HgN2lmeQ/view"
+    },
+    "117G8_ELCRERHJ1owHW4gThygUz-1B2_d": {
+      "drive_id": "117G8_ELCRERHJ1owHW4gThygUz-1B2_d",
+      "name": "PHOTO-2026-11-24-16-26-38.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 17396,
+      "modified_time": "",
+      "folder_id": "1OnlY_sVlEO_mgtIi8HCfh4WuU1D7qkCF",
+      "folder_period": "2026-11",
+      "source_type": "pendientes",
+      "url": "https://drive.google.com/file/d/117G8_ELCRERHJ1owHW4gThygUz-1B2_d/view"
+    },
+    "1chbK0SCEuNNNUePLcNwK5pnVRJBZgfEX": {
+      "drive_id": "1chbK0SCEuNNNUePLcNwK5pnVRJBZgfEX",
+      "name": "ORDEN_DE_PAGO_13539.pdf",
+      "mime_type": "application/pdf",
+      "size_bytes": 56764,
+      "modified_time": "",
+      "folder_id": "1wN4I1kRPqUWaqJUT7q02Kmc4X4CPM6Ye",
+      "folder_period": "2026-11",
+      "source_type": "pagos",
+      "url": "https://drive.google.com/file/d/1chbK0SCEuNNNUePLcNwK5pnVRJBZgfEX/view"
+    },
+    "1fE1rIrQS8A1aa3-zGpYnAqwDZXXNc6ru": {
+      "drive_id": "1fE1rIrQS8A1aa3-zGpYnAqwDZXXNc6ru",
+      "name": "ORDEN_DE_PAGO_13540.pdf",
+      "mime_type": "application/pdf",
+      "size_bytes": 55559,
+      "modified_time": "",
+      "folder_id": "1wN4I1kRPqUWaqJUT7q02Kmc4X4CPM6Ye",
+      "folder_period": "2026-11",
+      "source_type": "pagos",
+      "url": "https://drive.google.com/file/d/1fE1rIrQS8A1aa3-zGpYnAqwDZXXNc6ru/view"
+    },
+    "1bxqjBamo6m4liIR6O9l9IjWnL6xt4JMY": {
+      "drive_id": "1bxqjBamo6m4liIR6O9l9IjWnL6xt4JMY",
+      "name": "PHOTO-2026-11-22-19-09-22.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 132606,
+      "modified_time": "",
+      "folder_id": "1wN4I1kRPqUWaqJUT7q02Kmc4X4CPM6Ye",
+      "folder_period": "2026-11",
+      "source_type": "pagos",
+      "url": "https://drive.google.com/file/d/1bxqjBamo6m4liIR6O9l9IjWnL6xt4JMY/view"
+    },
+    "1jg56i4bcN6whHqeuY7pA__GrmLfjNDHP": {
+      "drive_id": "1jg56i4bcN6whHqeuY7pA__GrmLfjNDHP",
+      "name": "PHOTO-2026-11-22-19-10-12.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 338807,
+      "modified_time": "",
+      "folder_id": "1wN4I1kRPqUWaqJUT7q02Kmc4X4CPM6Ye",
+      "folder_period": "2026-11",
+      "source_type": "pagos",
+      "url": "https://drive.google.com/file/d/1jg56i4bcN6whHqeuY7pA__GrmLfjNDHP/view"
+    },
+    "1snfgK2NlXmkzfYD-8A6Ze3DtTpKoIxoe": {
+      "drive_id": "1snfgK2NlXmkzfYD-8A6Ze3DtTpKoIxoe",
+      "name": "PHOTO-2026-11-22-19-11-15.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 109925,
+      "modified_time": "",
+      "folder_id": "1wN4I1kRPqUWaqJUT7q02Kmc4X4CPM6Ye",
+      "folder_period": "2026-11",
+      "source_type": "pagos",
+      "url": "https://drive.google.com/file/d/1snfgK2NlXmkzfYD-8A6Ze3DtTpKoIxoe/view"
     }
   },
   "official_sources": {
     "facturacion_historica": {
       "drive_id": "13LybCGEaAD6e6cn9VTdoXD3N_-kbBjeV",
       "name": "FACTURACION OCTOPUS.xlsx",
-      "size_bytes": 489041,
+      "size_bytes": 486543,
       "modified_time": "",
       "local_path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\incremental-current\\FACTURACION OCTOPUS.xlsx",
-      "sha256": "4d915ccda074fc2e26dd84da44c3a72c14e8d2ec2bd52ee10fa18c39a918b10e",
+      "sha256": "c238d775de2f74eeb05201dc8fd8c844dfd24b7ab652e59affc351a983a064f7",
       "url": "https://docs.google.com/spreadsheets/d/13LybCGEaAD6e6cn9VTdoXD3N_-kbBjeV/edit"
     }
   },
@@ -13063,11 +13140,11 @@
   },
   "last_database_refresh": {
     "mode": "full_atomic",
-    "at": "2026-11-20T22:55:06.466743-03:00",
-    "reason": "Official billing workbook binary changed with zero normalized data-row changes; one new rentability operation was reconciled",
-    "new_valid_operations": 1,
+    "at": "2026-11-24T18:28:52.709059-03:00",
+    "reason": "Official billing workbook binary changed with zero normalized data-row changes; two new rentability operations and five payment supports were reconciled",
+    "new_valid_operations": 2,
     "new_review_operations": 0,
-    "updated_source_documents": 1
+    "updated_source_documents": 7
   },
   "last_closure_inventory": {
     "period": "2026-10",
@@ -13076,31 +13153,53 @@
     "exact_modified_time_verified": false
   },
   "last_incremental_update": {
-    "at": "2026-11-20T22:55:06.466743-03:00",
+    "at": "2026-11-24T18:28:52.709059-03:00",
     "scan_method": "validated_public_fallback",
     "exact_modified_time_verified": false,
     "source_stability": "two consecutive identical Drive scans; stable billing SHA-256 verified live",
-    "detected_files": 223,
-    "known_unchanged": 222,
-    "new_files": 1,
+    "detected_files": 230,
+    "known_unchanged": 223,
+    "new_files": 7,
     "modified_files": 0,
     "duplicates_confirmed": 0,
-    "rentability_operations_added": 1,
-    "payment_support_documents_added": 0,
+    "rentability_operations_added": 2,
+    "payment_support_documents_added": 5,
     "review_documents_added": 0,
     "billing_changed": true,
     "billing_data_changed": false,
     "billing_rows_changed": 0,
     "billing_rows_total": 5907,
+    "billing_rows_activated_since_previous_cutoff": {
+      "2026-11-21": {
+        "rows": 1,
+        "client": "SOLMARA S.A",
+        "net_amount": 35186496.14
+      }
+    },
     "new_operations_effective": {
-      "2026-11-20": 1
+      "2026-11-13": 1,
+      "2026-11-14": 1
+    },
+    "previously_recorded_operations_activated_since_previous_cutoff": {
+      "2026-11-21": {
+        "operations": 2,
+        "clients": [
+          "OVNIPLAST",
+          "GRUPO MONACO"
+        ],
+        "validated_net": 177078746.0,
+        "profit": 10472938.0
+      }
     },
     "new_future_operations": {},
     "affected_months": [
       "2026-11"
     ],
     "affected_clients": [
-      "DAUMAS MOTOFLEX S.R.L."
+      "ITPA S.A.",
+      "OVNIPLAST",
+      "GRUPO MONACO",
+      "SOLMARA S.A"
     ],
     "reviews": [],
     "october": {
@@ -13112,16 +13211,16 @@
       "valid_operations": 91
     },
     "november": {
-      "billing_total": 3220185174.26,
-      "billing_records": 186,
-      "validated_net": 1704639081.0,
-      "profit": 104613473.0,
-      "profitability": 0.06136986659875833,
-      "valid_operations": 65
+      "billing_total": 3255371670.4,
+      "billing_records": 187,
+      "validated_net": 1910823839.0,
+      "profit": 116745454.0,
+      "profitability": 0.061096921452004134,
+      "valid_operations": 69
     },
     "tests": "29 passed",
-    "sync": "23 months reconciled; 108 published clients; live billing hash and 20/11 load verified",
-    "local_smoke": "OK: November, October and Daumas verified in Streamlit",
+    "sync": "23 months reconciled; 108 published clients; live billing hash and 24/11 cutoff verified",
+    "local_smoke": "OK: November, October and ITPA verified in Streamlit",
     "github": "PENDING: data commit not yet created",
     "render": "PENDING: deploy after GitHub push"
   }

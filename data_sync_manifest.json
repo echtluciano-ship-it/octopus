@@ -1,14 +1,14 @@
 {
-  "database_sha256": "15aaa214779517cd213b08552b1a60569828774a23d4fcfb05155344b043d3e8",
+  "database_sha256": "49bf14ef886ec2ddc889ca6d119f97f3dc759aebc8c71bb15f7fc2afbb9c454a",
   "source_sha256": {
-    "data/FACTURACION OCTOPUS.xlsx": "4d915ccda074fc2e26dd84da44c3a72c14e8d2ec2bd52ee10fa18c39a918b10e",
-    "data/billing_source.json": "e71c3d91ecee774fde4bde421f265fde1cc723dea735bcb77d14fcce7614a891",
-    "manual_rentability_operations.csv": "a29e7c7083d812a69a0286ae0e00450d5d977b4d202629f384260fc6fb502a14",
+    "data/FACTURACION OCTOPUS.xlsx": "c238d775de2f74eeb05201dc8fd8c844dfd24b7ab652e59affc351a983a064f7",
+    "data/billing_source.json": "4395a718581197b9cab863e8c73f0d514cda9eb4db283d5005674571dc3e8f5a",
+    "manual_rentability_operations.csv": "b495d0b00e1facd2a4e5cb6171135f77eabcb2f7c59f06dfbd3604e455111dc7",
     "client_aliases.csv": "f0d17526d75f91bd23de4be98a0c78266868fb2c6a801df0acddcd5857acb343",
-    "source_documents.csv": "e4d4bb36d1f40cdc20ab2d3665ed4e3744f4c32337d791945b66efc1de66e92c"
+    "source_documents.csv": "cacdd0f9ef35a7a0f17c8db8507fa72bf9ebf61fbf58fe7413cd6278cdf373cb"
   },
   "controls": {
-    "as_of": "2026-11-20",
+    "as_of": "2026-11-24",
     "months": {
       "2025-01": {
         "billing_total": 1734932092.47,
@@ -3537,12 +3537,12 @@
         ]
       },
       "2026-11": {
-        "billing_total": 3220185174.26,
-        "billing_records": 186,
-        "validated_net": 1704639081.0,
-        "profit": 104613473.0,
-        "profitability": 0.06136986659875833,
-        "valid_operations": 65,
+        "billing_total": 3255371670.4,
+        "billing_records": 187,
+        "validated_net": 1910823839.0,
+        "profit": 116745454.0,
+        "profitability": 0.061096921452004134,
+        "valid_operations": 69,
         "rentability_ranking": [
           {
             "client_name": "DGSAPIENS S.A.S",
@@ -3815,25 +3815,25 @@
             "registros": 3
           },
           {
+            "client_name": "SOLMARA S.A",
+            "client_key": "SOLMARA",
+            "facturacion": 35186496.14,
+            "registros": 1
+          },
+          {
             "client_name": "HASAR SERVICIOS SOCIEDAD DE",
             "client_key": "HASAR SERVICIOS SOCIEDAD DE",
             "facturacion": 25100585.470000003,
             "registros": 5
-          },
-          {
-            "client_name": "MINETECH SRL",
-            "client_key": "MINETECH",
-            "facturacion": 19024240.35,
-            "registros": 3
           }
         ]
       }
     },
     "published_clients": 108,
-    "valid_operations_all_dates": 404,
+    "valid_operations_all_dates": 406,
     "operation_states": {
       "OK": 275,
-      "OK_FC_NETA": 94,
+      "OK_FC_NETA": 96,
       "OK_TRANSFERENCIA_1_2": 23,
       "DUPLICADO": 14,
       "OK_MULTI_MONTH_SPLIT": 12,
