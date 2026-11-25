@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_successful_scan": "2026-11-24T21:22:33.909226Z",
+  "last_successful_scan": "2026-11-25T19:20:12.286380Z",
   "folders": {
     "pendientes/2026-07": "1osCORCkNaQC6YwtD5slDIHgDC5u823cn",
     "pendientes/2026-08": "1ZjwyNrRSLepLwt1oRlNAp4tnD_7zPxJY",
@@ -13121,16 +13121,38 @@
       "folder_period": "2026-11",
       "source_type": "pagos",
       "url": "https://drive.google.com/file/d/1snfgK2NlXmkzfYD-8A6Ze3DtTpKoIxoe/view"
+    },
+    "1v6r7AcmfFs-YHqIjHW4kfvIRKrwod_Xs": {
+      "drive_id": "1v6r7AcmfFs-YHqIjHW4kfvIRKrwod_Xs",
+      "name": "PHOTO-2026-11-25-14-57-57.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 338330,
+      "modified_time": "",
+      "folder_id": "1OnlY_sVlEO_mgtIi8HCfh4WuU1D7qkCF",
+      "folder_period": "2026-11",
+      "source_type": "pendientes",
+      "url": "https://drive.google.com/file/d/1v6r7AcmfFs-YHqIjHW4kfvIRKrwod_Xs/view"
+    },
+    "1-LTPZYsr14iXa9GOWA7NDx_rcHm1J_Bu": {
+      "drive_id": "1-LTPZYsr14iXa9GOWA7NDx_rcHm1J_Bu",
+      "name": "OP 126 DISTRIBUIDORA ESPORA SRL FC VARIAS OCT.pdf",
+      "mime_type": "application/pdf",
+      "size_bytes": 3799760,
+      "modified_time": "",
+      "folder_id": "1wN4I1kRPqUWaqJUT7q02Kmc4X4CPM6Ye",
+      "folder_period": "2026-11",
+      "source_type": "pagos",
+      "url": "https://drive.google.com/file/d/1-LTPZYsr14iXa9GOWA7NDx_rcHm1J_Bu/view"
     }
   },
   "official_sources": {
     "facturacion_historica": {
       "drive_id": "13LybCGEaAD6e6cn9VTdoXD3N_-kbBjeV",
       "name": "FACTURACION OCTOPUS.xlsx",
-      "size_bytes": 486543,
+      "size_bytes": 489034,
       "modified_time": "",
       "local_path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\incremental-current\\FACTURACION OCTOPUS.xlsx",
-      "sha256": "c238d775de2f74eeb05201dc8fd8c844dfd24b7ab652e59affc351a983a064f7",
+      "sha256": "4ce4fd05f18e71bd8f6d76ea8b9799e9cce55b2e2481b1900b35564b77e4ca44",
       "url": "https://docs.google.com/spreadsheets/d/13LybCGEaAD6e6cn9VTdoXD3N_-kbBjeV/edit"
     }
   },
@@ -13140,11 +13162,11 @@
   },
   "last_database_refresh": {
     "mode": "full_atomic",
-    "at": "2026-11-24T18:28:52.709059-03:00",
-    "reason": "Official billing workbook binary changed with zero normalized data-row changes; two new rentability operations and five payment supports were reconciled",
-    "new_valid_operations": 2,
+    "at": "2026-11-25T16:25:51.803339-03:00",
+    "reason": "Official billing workbook binary changed with zero normalized data-row changes; one future rentability operation and one payment support were reconciled",
+    "new_valid_operations": 1,
     "new_review_operations": 0,
-    "updated_source_documents": 7
+    "updated_source_documents": 2
   },
   "last_closure_inventory": {
     "period": "2026-10",
@@ -13153,53 +13175,48 @@
     "exact_modified_time_verified": false
   },
   "last_incremental_update": {
-    "at": "2026-11-24T18:28:52.709059-03:00",
+    "at": "2026-11-25T16:25:51.803339-03:00",
     "scan_method": "validated_public_fallback",
     "exact_modified_time_verified": false,
     "source_stability": "two consecutive identical Drive scans; stable billing SHA-256 verified live",
-    "detected_files": 230,
-    "known_unchanged": 223,
-    "new_files": 7,
+    "detected_files": 232,
+    "known_unchanged": 230,
+    "new_files": 2,
     "modified_files": 0,
     "duplicates_confirmed": 0,
-    "rentability_operations_added": 2,
-    "payment_support_documents_added": 5,
+    "rentability_operations_added": 1,
+    "payment_support_documents_added": 1,
     "review_documents_added": 0,
     "billing_changed": true,
     "billing_data_changed": false,
     "billing_rows_changed": 0,
     "billing_rows_total": 5907,
     "billing_rows_activated_since_previous_cutoff": {
-      "2026-11-21": {
-        "rows": 1,
-        "client": "SOLMARA S.A",
-        "net_amount": 35186496.14
+      "2026-11-25": {
+        "rows": 0,
+        "net_amount": 0
       }
     },
-    "new_operations_effective": {
-      "2026-11-13": 1,
-      "2026-11-14": 1
-    },
+    "new_operations_effective": {},
     "previously_recorded_operations_activated_since_previous_cutoff": {
-      "2026-11-21": {
-        "operations": 2,
+      "2026-11-25": {
+        "operations": 1,
         "clients": [
-          "OVNIPLAST",
-          "GRUPO MONACO"
+          "IT Patagonia"
         ],
-        "validated_net": 177078746.0,
-        "profit": 10472938.0
+        "validated_net": 40260211.0,
+        "profit": 3190501.0
       }
     },
-    "new_future_operations": {},
+    "new_future_operations": {
+      "2026-11-30": 1
+    },
     "affected_months": [
       "2026-11"
     ],
     "affected_clients": [
-      "ITPA S.A.",
-      "OVNIPLAST",
-      "GRUPO MONACO",
-      "SOLMARA S.A"
+      "Proteccion Inteligente",
+      "IT Patagonia"
     ],
     "reviews": [],
     "october": {
@@ -13213,14 +13230,14 @@
     "november": {
       "billing_total": 3255371670.4,
       "billing_records": 187,
-      "validated_net": 1910823839.0,
-      "profit": 116745454.0,
-      "profitability": 0.061096921452004134,
-      "valid_operations": 69
+      "validated_net": 1951084050.0,
+      "profit": 119935955.0,
+      "profitability": 0.061471444554118515,
+      "valid_operations": 70
     },
     "tests": "29 passed",
-    "sync": "23 months reconciled; 108 published clients; live billing hash and 24/11 cutoff verified",
-    "local_smoke": "OK: November, October and ITPA verified in Streamlit",
+    "sync": "23 months reconciled; 108 published clients; live billing hash and 25/11 cutoff verified",
+    "local_smoke": "OK: November, October and Proteccion Inteligente verified in Streamlit",
     "github": "PENDING: data commit not yet created",
     "render": "PENDING: deploy after GitHub push"
   }

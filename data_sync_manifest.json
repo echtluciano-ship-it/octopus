@@ -1,14 +1,14 @@
 {
-  "database_sha256": "49bf14ef886ec2ddc889ca6d119f97f3dc759aebc8c71bb15f7fc2afbb9c454a",
+  "database_sha256": "2739c6e2d79565c847a353f2600038c3f8840baa958e2884d82c6059bbf801cf",
   "source_sha256": {
-    "data/FACTURACION OCTOPUS.xlsx": "c238d775de2f74eeb05201dc8fd8c844dfd24b7ab652e59affc351a983a064f7",
-    "data/billing_source.json": "4395a718581197b9cab863e8c73f0d514cda9eb4db283d5005674571dc3e8f5a",
-    "manual_rentability_operations.csv": "b495d0b00e1facd2a4e5cb6171135f77eabcb2f7c59f06dfbd3604e455111dc7",
+    "data/FACTURACION OCTOPUS.xlsx": "4ce4fd05f18e71bd8f6d76ea8b9799e9cce55b2e2481b1900b35564b77e4ca44",
+    "data/billing_source.json": "c716d7e73bc9dd42f32d9e59fc10d3e24b4de8bcc046eefe655b8099df72277f",
+    "manual_rentability_operations.csv": "ded6ce31823716a1325eeb488b575ec1ee2e069c10ed7827024c86a2cfd8aa9a",
     "client_aliases.csv": "f0d17526d75f91bd23de4be98a0c78266868fb2c6a801df0acddcd5857acb343",
-    "source_documents.csv": "cacdd0f9ef35a7a0f17c8db8507fa72bf9ebf61fbf58fe7413cd6278cdf373cb"
+    "source_documents.csv": "ead1d77252cad884580ecf7cc838da074df89aba9302c12cbb601748ee678e78"
   },
   "controls": {
-    "as_of": "2026-11-24",
+    "as_of": "2026-11-25",
     "months": {
       "2025-01": {
         "billing_total": 1734932092.47,
@@ -3539,10 +3539,10 @@
       "2026-11": {
         "billing_total": 3255371670.4,
         "billing_records": 187,
-        "validated_net": 1910823839.0,
-        "profit": 116745454.0,
-        "profitability": 0.061096921452004134,
-        "valid_operations": 69,
+        "validated_net": 1951084050.0,
+        "profit": 119935955.0,
+        "profitability": 0.061471444554118515,
+        "valid_operations": 70,
         "rentability_ranking": [
           {
             "client_name": "DGSAPIENS S.A.S",
@@ -3633,6 +3633,14 @@
             "operaciones": 1
           },
           {
+            "client_name": "IT Patagonia",
+            "client_key": "IT PATAGONIA",
+            "facturacion_validada": 40260211.0,
+            "ganancia_octopus": 3190501.0,
+            "rentabilidad": 0.07924700146256064,
+            "operaciones": 1
+          },
+          {
             "client_name": "ASHI S.A",
             "client_key": "ASHI",
             "facturacion_validada": 36600461.0,
@@ -3695,14 +3703,6 @@
             "ganancia_octopus": 7878509.0,
             "rentabilidad": 0.06932358524965437,
             "operaciones": 4
-          },
-          {
-            "client_name": "Aeronáuticos",
-            "client_key": "AERONAUTICOS",
-            "facturacion_validada": 19155761.0,
-            "ganancia_octopus": 1326314.0,
-            "rentabilidad": 0.06923838734467401,
-            "operaciones": 2
           }
         ],
         "billing_ranking": [
@@ -3830,10 +3830,10 @@
       }
     },
     "published_clients": 108,
-    "valid_operations_all_dates": 406,
+    "valid_operations_all_dates": 407,
     "operation_states": {
       "OK": 275,
-      "OK_FC_NETA": 96,
+      "OK_FC_NETA": 97,
       "OK_TRANSFERENCIA_1_2": 23,
       "DUPLICADO": 14,
       "OK_MULTI_MONTH_SPLIT": 12,
