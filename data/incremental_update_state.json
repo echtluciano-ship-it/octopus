@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_successful_scan": "2026-11-25T19:20:12.286380Z",
+  "last_successful_scan": "2026-11-27T14:18:10.111214Z",
   "folders": {
     "pendientes/2026-07": "1osCORCkNaQC6YwtD5slDIHgDC5u823cn",
     "pendientes/2026-08": "1ZjwyNrRSLepLwt1oRlNAp4tnD_7zPxJY",
@@ -13143,30 +13143,127 @@
       "folder_period": "2026-11",
       "source_type": "pagos",
       "url": "https://drive.google.com/file/d/1-LTPZYsr14iXa9GOWA7NDx_rcHm1J_Bu/view"
+    },
+    "1BnU1ZMDtqE2ARvuCSvaaU-c-8OFjyIQN": {
+      "drive_id": "1BnU1ZMDtqE2ARvuCSvaaU-c-8OFjyIQN",
+      "name": "PHOTO-2026-11-26-19-38-23.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 18339,
+      "modified_time": "",
+      "folder_id": "1OnlY_sVlEO_mgtIi8HCfh4WuU1D7qkCF",
+      "folder_period": "2026-11",
+      "source_type": "pendientes",
+      "url": "https://drive.google.com/file/d/1BnU1ZMDtqE2ARvuCSvaaU-c-8OFjyIQN/view"
+    },
+    "1g7sr-9IZz_3XLYw1OoFtbknm93nzv7KP": {
+      "drive_id": "1g7sr-9IZz_3XLYw1OoFtbknm93nzv7KP",
+      "name": "PHOTO-2026-11-26-14-25-53.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 371367,
+      "modified_time": "",
+      "folder_id": "1EXyIDWP2nxFIxnp4HSldvv8o774zKtSY",
+      "folder_period": "2026-12",
+      "source_type": "pendientes",
+      "url": "https://drive.google.com/file/d/1g7sr-9IZz_3XLYw1OoFtbknm93nzv7KP/view"
+    },
+    "1XAZgT-H2bFQhYMr-t7d92VdplwCR_53W": {
+      "drive_id": "1XAZgT-H2bFQhYMr-t7d92VdplwCR_53W",
+      "name": "PHOTO-2026-11-26-19-56-11.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 47615,
+      "modified_time": "",
+      "folder_id": "1wN4I1kRPqUWaqJUT7q02Kmc4X4CPM6Ye",
+      "folder_period": "2026-11",
+      "source_type": "pagos",
+      "url": "https://drive.google.com/file/d/1XAZgT-H2bFQhYMr-t7d92VdplwCR_53W/view"
+    },
+    "1N0GMS8U-TAccmR992WsXnSDUDT6dPXaI": {
+      "drive_id": "1N0GMS8U-TAccmR992WsXnSDUDT6dPXaI",
+      "name": "PHOTO-2026-11-26-19-56-11.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 96836,
+      "modified_time": "",
+      "folder_id": "1wN4I1kRPqUWaqJUT7q02Kmc4X4CPM6Ye",
+      "folder_period": "2026-11",
+      "source_type": "pagos",
+      "url": "https://drive.google.com/file/d/1N0GMS8U-TAccmR992WsXnSDUDT6dPXaI/view"
+    },
+    "16AAqbE4cXgluAg-GA78BV2nM-5lKe0sj": {
+      "drive_id": "16AAqbE4cXgluAg-GA78BV2nM-5lKe0sj",
+      "name": "PHOTO-2026-11-26-19-56-10.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 93989,
+      "modified_time": "",
+      "folder_id": "1wN4I1kRPqUWaqJUT7q02Kmc4X4CPM6Ye",
+      "folder_period": "2026-11",
+      "source_type": "pagos",
+      "url": "https://drive.google.com/file/d/16AAqbE4cXgluAg-GA78BV2nM-5lKe0sj/view"
+    },
+    "1hg2DPzI6zAIy8iV6cujcyGPYdaPHfGIs": {
+      "drive_id": "1hg2DPzI6zAIy8iV6cujcyGPYdaPHfGIs",
+      "name": "PHOTO-2026-11-26-09-48-22.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 285735,
+      "modified_time": "",
+      "folder_id": "1wN4I1kRPqUWaqJUT7q02Kmc4X4CPM6Ye",
+      "folder_period": "2026-11",
+      "source_type": "pagos",
+      "url": "https://drive.google.com/file/d/1hg2DPzI6zAIy8iV6cujcyGPYdaPHfGIs/view"
+    },
+    "1xPXNHrDGi1S1C_jgpVz6_Yv9N-Bxu5Ew": {
+      "drive_id": "1xPXNHrDGi1S1C_jgpVz6_Yv9N-Bxu5Ew",
+      "name": "Certificados de retención - Pago N° C-0401-00011328.pdf",
+      "mime_type": "application/pdf",
+      "size_bytes": 3283,
+      "modified_time": "",
+      "folder_id": "1wN4I1kRPqUWaqJUT7q02Kmc4X4CPM6Ye",
+      "folder_period": "2026-11",
+      "source_type": "pagos",
+      "url": "https://drive.google.com/file/d/1xPXNHrDGi1S1C_jgpVz6_Yv9N-Bxu5Ew/view"
+    },
+    "13Aq8NrAA1JMMtaKIi-DzVZ-1KDMkfZ3X": {
+      "drive_id": "13Aq8NrAA1JMMtaKIi-DzVZ-1KDMkfZ3X",
+      "name": "Certificado de retención - Pago N° C-0401-00011330.pdf",
+      "mime_type": "application/pdf",
+      "size_bytes": 3248,
+      "modified_time": "",
+      "folder_id": "1wN4I1kRPqUWaqJUT7q02Kmc4X4CPM6Ye",
+      "folder_period": "2026-11",
+      "source_type": "pagos",
+      "url": "https://drive.google.com/file/d/13Aq8NrAA1JMMtaKIi-DzVZ-1KDMkfZ3X/view"
+    },
+    "13ZlhsyyPmI5wKFV6jZ_EOsTPYuV_SFXT": {
+      "drive_id": "13ZlhsyyPmI5wKFV6jZ_EOsTPYuV_SFXT",
+      "name": "Certificado de retención - Pago N° C-0401-00011325.pdf",
+      "mime_type": "application/pdf",
+      "size_bytes": 4617,
+      "modified_time": "",
+      "folder_id": "1wN4I1kRPqUWaqJUT7q02Kmc4X4CPM6Ye",
+      "folder_period": "2026-11",
+      "source_type": "pagos",
+      "url": "https://drive.google.com/file/d/13ZlhsyyPmI5wKFV6jZ_EOsTPYuV_SFXT/view"
     }
   },
   "official_sources": {
     "facturacion_historica": {
       "drive_id": "13LybCGEaAD6e6cn9VTdoXD3N_-kbBjeV",
       "name": "FACTURACION OCTOPUS.xlsx",
-      "size_bytes": 489034,
+      "size_bytes": 489015,
       "modified_time": "",
-      "local_path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\incremental-current\\FACTURACION OCTOPUS.xlsx",
-      "sha256": "4ce4fd05f18e71bd8f6d76ea8b9799e9cce55b2e2481b1900b35564b77e4ca44",
+      "local_path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\data\\FACTURACION OCTOPUS.xlsx",
+      "sha256": "50b2fd10295ff5226e02494073ad0581db67a1eb7059e8fedd141295f112a896",
       "url": "https://docs.google.com/spreadsheets/d/13LybCGEaAD6e6cn9VTdoXD3N_-kbBjeV/edit"
     }
   },
   "source_baseline": {
     "manual_legacy_sha256": "aef0c86c22e8578b12c69824cce51a78144177c59991df191a79114a1a14d181",
-    "recorded_at": "2026-11-20T03:43:44+00:00"
+    "recorded_at": "2026-11-27T14:31:41+00:00"
   },
   "last_database_refresh": {
-    "mode": "full_atomic",
-    "at": "2026-11-25T16:25:51.803339-03:00",
-    "reason": "Official billing workbook binary changed with zero normalized data-row changes; one future rentability operation and one payment support were reconciled",
-    "new_valid_operations": 1,
-    "new_review_operations": 0,
-    "updated_source_documents": 2
+    "mode": "incremental",
+    "at": "2026-11-27T14:31:41+00:00",
+    "new_operations": 0,
+    "updated_operations": 1
   },
   "last_closure_inventory": {
     "period": "2026-10",
@@ -13175,70 +13272,92 @@
     "exact_modified_time_verified": false
   },
   "last_incremental_update": {
-    "at": "2026-11-25T16:25:51.803339-03:00",
-    "scan_method": "validated_public_fallback",
+    "as_of": "2026-11-27",
+    "mode": "browser_incremental",
+    "watermark_before": "2026-11-25T19:20:12.286380Z",
+    "scan_started_at": "2026-11-27T14:18:10.111214Z",
     "exact_modified_time_verified": false,
-    "source_stability": "two consecutive identical Drive scans; stable billing SHA-256 verified live",
-    "detected_files": 232,
-    "known_unchanged": 230,
-    "new_files": 2,
+    "source_stability": "Browser parent/current/next-month inventory, global after:2026-11-25 query with overlap; 2 known overlap files SHA-identical. Live billing SHA verified. UI modified day only; exact timestamps not fabricated.",
+    "detected_files": 241,
+    "known_unchanged": 232,
+    "new_files": 9,
     "modified_files": 0,
     "duplicates_confirmed": 0,
-    "rentability_operations_added": 1,
-    "payment_support_documents_added": 1,
+    "rentability_operations_added": 2,
+    "payment_support_documents_added": 7,
     "review_documents_added": 0,
+    "existing_review_operations": 2,
     "billing_changed": true,
     "billing_data_changed": false,
     "billing_rows_changed": 0,
-    "billing_rows_total": 5907,
-    "billing_rows_activated_since_previous_cutoff": {
-      "2026-11-25": {
-        "rows": 0,
-        "net_amount": 0
-      }
-    },
-    "new_operations_effective": {},
-    "previously_recorded_operations_activated_since_previous_cutoff": {
-      "2026-11-25": {
-        "operations": 1,
-        "clients": [
-          "IT Patagonia"
-        ],
-        "validated_net": 40260211.0,
-        "profit": 3190501.0
+    "billing_nonempty_worksheet_rows": 5343,
+    "billing_database_operations": 5310,
+    "new_operations_effective": {
+      "2026-11-26": {
+        "client": "ACTIVASALUD S.R.L",
+        "channel": "Espora",
+        "validated_net": 50498022,
+        "profit": 3018240
       }
     },
     "new_future_operations": {
-      "2026-11-30": 1
+      "2026-12-24": {
+        "client": "EXPANSION S.A.S.",
+        "channel": "HYF",
+        "validated_net": 82737290,
+        "profit": 4107078
+      }
+    },
+    "previously_recorded_operations_activated_since_previous_cutoff": {
+      "operations": 4,
+      "clients": [
+        "IT Patagonia",
+        "Vega y Camji",
+        "Comite Ejecutivo"
+      ],
+      "validated_net": 117948503,
+      "profit": 7868389
     },
     "affected_months": [
-      "2026-11"
+      "2026-11",
+      "2026-12"
     ],
     "affected_clients": [
-      "Proteccion Inteligente",
-      "IT Patagonia"
+      "ACTIVASALUD S.R.L",
+      "EXPANSION S.A.S.",
+      "IT Patagonia",
+      "Vega y Camji",
+      "Comite Ejecutivo"
     ],
     "reviews": [],
-    "october": {
-      "billing_total": 5728471132.87,
-      "billing_records": 381,
-      "validated_net": 3955747459.9,
-      "profit": 242458971.76,
-      "profitability": 0.06129283383680142,
-      "valid_operations": 91
+    "documentary_discrepancies": [
+      {
+        "drive_id": "1g7sr-9IZz_3XLYw1OoFtbknm93nzv7KP",
+        "payment_support_id": "1XAZgT-H2bFQhYMr-t7d92VdplwCR_53W",
+        "payment_minus_board": 2.94,
+        "net_minus_board": 1,
+        "retention_minus_board": 1,
+        "treatment": "Use explicit net/profit from primary cuadro. Payment only context; cause of differences not inferred."
+      }
+    ],
+    "drive_move": {
+      "drive_id": "1g7sr-9IZz_3XLYw1OoFtbknm93nzv7KP",
+      "from_period": "2026-11",
+      "to_period": "2026-12",
+      "user_authorized_access_change": true,
+      "verified": true
     },
     "november": {
       "billing_total": 3255371670.4,
       "billing_records": 187,
-      "validated_net": 1951084050.0,
-      "profit": 119935955.0,
-      "profitability": 0.061471444554118515,
-      "valid_operations": 70
+      "validated_net": 2119530575.0,
+      "profit": 130822584.0,
+      "profitability": 0.06172243304393002,
+      "valid_operations": 75
     },
     "tests": "29 passed",
-    "sync": "23 months reconciled; 108 published clients; live billing hash and 25/11 cutoff verified",
-    "local_smoke": "OK: November, October and Proteccion Inteligente verified in Streamlit",
-    "github": "PENDING: data commit not yet created",
-    "render": "PENDING: deploy after GitHub push"
+    "sync": "23 months reconciled; 109 published clients; live billing hash and 27/11 Argentina cutoff verified",
+    "local_smoke": "OK: November indicators and Top 20; Activa Salud card; Expansion November/December monthly rows and trace. December future excluded from executive month selector. Existing dark-theme contrast/clipped card values noted; tables and accessibility values verified.",
+    "publication_evidence": "Deployment result recorded in automation memory and outputs/2026-11-27-browser-update after publishing this data commit."
   }
 }

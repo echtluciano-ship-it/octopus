@@ -2,8 +2,8 @@
   "drive_id": "13LybCGEaAD6e6cn9VTdoXD3N_-kbBjeV",
   "name": "FACTURACION OCTOPUS.xlsx",
   "modified_time": null,
-  "checked_on": "2026-11-25",
-  "sha256": "4ce4fd05f18e71bd8f6d76ea8b9799e9cce55b2e2481b1900b35564b77e4ca44",
+  "checked_on": "2026-11-27",
+  "sha256": "50b2fd10295ff5226e02494073ad0581db67a1eb7059e8fedd141295f112a896",
   "url": "https://docs.google.com/spreadsheets/d/13LybCGEaAD6e6cn9VTdoXD3N_-kbBjeV/edit",
-  "verification": "Live bytes stable in two consecutive scans on 2026-11-25. The workbook binary changed, but all 5907 normalized data rows are identical to the previously published version; no billing values changed."
+  "verification": "Browser download 27/11/2026. Binary changed; all 5343 nonempty worksheet rows have identical cached cell values to previous official file. No billing data changed. Live hash checked again by verify_sync before publication."
 }
