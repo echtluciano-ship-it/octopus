@@ -1,11 +1,11 @@
 {
-  "database_sha256": "e0d11c826bd7ddaa582fdfabadd350f8aee3a9d37e82c343e786cec4ee45e429",
+  "database_sha256": "7724f138b2a2867fb4119a7ca7f97e8c54a99f68d385389fe6e202168d99999e",
   "source_sha256": {
-    "data/FACTURACION OCTOPUS.xlsx": "50b2fd10295ff5226e02494073ad0581db67a1eb7059e8fedd141295f112a896",
-    "data/billing_source.json": "69312613177980d40c33ab239186626697812e934f5dc77a45ad4c6cfc6c9cc7",
-    "manual_rentability_operations.csv": "71ecff52dd635f1d598b0e014aa644db1a70198ec626f93fc582469787851e23",
+    "data/FACTURACION OCTOPUS.xlsx": "103e7a16a87119a92a3358e3cd84190bdcb7b4cd764a32135abc8707c7bbbb42",
+    "data/billing_source.json": "a293019e441ae639d628bf5c62b7fab59a8970abccef1c88235b2582cc1cbdcc",
+    "manual_rentability_operations.csv": "4a3f2135e360caced92dda132a5032ced8a10fb83c72542ebe472f38a5716b93",
     "client_aliases.csv": "f0d17526d75f91bd23de4be98a0c78266868fb2c6a801df0acddcd5857acb343",
-    "source_documents.csv": "a62eff8128e10df46c399304d3c5abe2183ff3a247165b5a7dd386d4cac46df2"
+    "source_documents.csv": "f38cf090f0fddb2f9ecdc796469e840b2ff19ee6720a3879a82d77b688f3d565"
   },
   "controls": {
     "as_of": "2026-11-27",
@@ -3539,10 +3539,10 @@
       "2026-11": {
         "billing_total": 3255371670.4,
         "billing_records": 187,
-        "validated_net": 2119530575.0,
-        "profit": 130822584.0,
-        "profitability": 0.06172243304393002,
-        "valid_operations": 75,
+        "validated_net": 2169751080.0,
+        "profit": 134325966.0,
+        "profitability": 0.061908468320707094,
+        "valid_operations": 76,
         "rentability_ranking": [
           {
             "client_name": "DGSAPIENS S.A.S",
@@ -3830,10 +3830,10 @@
       }
     },
     "published_clients": 109,
-    "valid_operations_all_dates": 409,
+    "valid_operations_all_dates": 413,
     "operation_states": {
       "OK": 275,
-      "OK_FC_NETA": 99,
+      "OK_FC_NETA": 103,
       "OK_TRANSFERENCIA_1_2": 23,
       "DUPLICADO": 14,
       "OK_MULTI_MONTH_SPLIT": 12,

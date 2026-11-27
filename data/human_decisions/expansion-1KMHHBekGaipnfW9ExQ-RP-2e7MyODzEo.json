@@ -1,0 +1,11 @@
+{
+  "drive_id": "1KMHHBekGaipnfW9ExQ-RP-2e7MyODzEo",
+  "confirmed_at": "2026-11-27T18:03:22.812312-03:00",
+  "confirmed_by": "Luciano",
+  "user_statement": "La de faro está correcta 9-12-26 \nLa de Espora es 7-1-27",
+  "status": "OK_FC_NETA",
+  "economic_date": "2026-12-09",
+  "decision": "Fecha economica definitiva confirmada por usuario; reemplaza estado REVISION provisional de esta corrida. No volver a preguntar salvo nueva evidencia contradictoria.",
+  "source_note": "Fecha confirmada definitivamente por Luciano el 27/11/2026: El Faro 09/12/2026. Prevalece sobre la fecha 26/11/2026 del respaldo 16AAqbE4cXgluAg-GA78BV2nM-5lKe0sj. Cuadro: ECHEQ $238.132.297, FACTURADO $200.107.406, ganancia $11.857.941, DEVOLVER $232.124.595, DEVOLVER CLIENTE $218.265.580. Respaldo pago $238.132.297,91 y certificado 13ZlhsyyPmI5wKFV6jZ_EOsTPYuV_SFXT base $200.107.410: diferencias +$0,91 pago /+$4 base documentadas; se conservan FC neta y ganancia del cuadro. Movido de noviembre a diciembre preservando ID con cambio de acceso autorizado por Luciano.",
+  "move_authorization": "Autorizar ambos movimientos y cambios de acceso"
+}

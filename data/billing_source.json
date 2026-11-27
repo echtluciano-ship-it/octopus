@@ -3,7 +3,7 @@
   "name": "FACTURACION OCTOPUS.xlsx",
   "modified_time": null,
   "checked_on": "2026-11-27",
-  "sha256": "50b2fd10295ff5226e02494073ad0581db67a1eb7059e8fedd141295f112a896",
+  "sha256": "103e7a16a87119a92a3358e3cd84190bdcb7b4cd764a32135abc8707c7bbbb42",
   "url": "https://docs.google.com/spreadsheets/d/13LybCGEaAD6e6cn9VTdoXD3N_-kbBjeV/edit",
-  "verification": "Browser download 27/11/2026. Binary changed; all 5343 nonempty worksheet rows have identical cached cell values to previous official file. No billing data changed. Live hash checked again by verify_sync before publication."
+  "verification": "Browser evening update: UI modified 27/11/2026 17:11 Argentina. Binary changed; comparison of all nonempty cached worksheet rows found no added/removed data. No values changed. Exact modified seconds not available. Live SHA verified by verify_sync before publication."
 }

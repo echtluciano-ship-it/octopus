@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_successful_scan": "2026-11-27T14:18:10.111214Z",
+  "last_successful_scan": "2026-11-27T20:49:00.113711Z",
   "folders": {
     "pendientes/2026-07": "1osCORCkNaQC6YwtD5slDIHgDC5u823cn",
     "pendientes/2026-08": "1ZjwyNrRSLepLwt1oRlNAp4tnD_7zPxJY",
@@ -12,7 +12,8 @@
     "pagos/2026-10": "1OEx9fqjM0cRqPDw3Ae3QlYWlOEMGW-14",
     "pendientes/2026-11": "1OnlY_sVlEO_mgtIi8HCfh4WuU1D7qkCF",
     "pagos/2026-11": "1wN4I1kRPqUWaqJUT7q02Kmc4X4CPM6Ye",
-    "pendientes/2026-12": "1EXyIDWP2nxFIxnp4HSldvv8o774zKtSY"
+    "pendientes/2026-12": "1EXyIDWP2nxFIxnp4HSldvv8o774zKtSY",
+    "pendientes/2027-01": "1ABP5B59t76H7Mkhe5qLn0v02xseC8ScL"
   },
   "documents": {
     "1jQFzxHetZ7oVOWRh8QiPeD_Bg_nh4duU": {
@@ -13242,28 +13243,72 @@
       "folder_period": "2026-11",
       "source_type": "pagos",
       "url": "https://drive.google.com/file/d/13ZlhsyyPmI5wKFV6jZ_EOsTPYuV_SFXT/view"
+    },
+    "137U8V-wWEpFhvZYbgzLiQTTqV4bljah1": {
+      "drive_id": "137U8V-wWEpFhvZYbgzLiQTTqV4bljah1",
+      "name": "PHOTO-2026-11-27-16-28-31.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 17835,
+      "modified_time": "",
+      "folder_id": "1OnlY_sVlEO_mgtIi8HCfh4WuU1D7qkCF",
+      "folder_period": "2026-11",
+      "source_type": "pendientes",
+      "url": "https://drive.google.com/file/d/137U8V-wWEpFhvZYbgzLiQTTqV4bljah1/view"
+    },
+    "1wklfn02Uy8raCvwqUfMkI0g6X6rJCAme": {
+      "drive_id": "1wklfn02Uy8raCvwqUfMkI0g6X6rJCAme",
+      "name": "PHOTO-2026-11-27-11-37-18.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 393923,
+      "modified_time": "",
+      "folder_id": "1EXyIDWP2nxFIxnp4HSldvv8o774zKtSY",
+      "folder_period": "2026-12",
+      "source_type": "pendientes",
+      "url": "https://drive.google.com/file/d/1wklfn02Uy8raCvwqUfMkI0g6X6rJCAme/view"
+    },
+    "1KMHHBekGaipnfW9ExQ-RP-2e7MyODzEo": {
+      "drive_id": "1KMHHBekGaipnfW9ExQ-RP-2e7MyODzEo",
+      "name": "PHOTO-2026-11-27-14-21-09.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 68890,
+      "modified_time": "",
+      "folder_id": "1EXyIDWP2nxFIxnp4HSldvv8o774zKtSY",
+      "folder_period": "2026-12",
+      "source_type": "pendientes",
+      "url": "https://drive.google.com/file/d/1KMHHBekGaipnfW9ExQ-RP-2e7MyODzEo/view"
+    },
+    "14eRPU2NDhiJcprFGRfbV4pDIUFDtsAr-": {
+      "drive_id": "14eRPU2NDhiJcprFGRfbV4pDIUFDtsAr-",
+      "name": "PHOTO-2026-11-27-11-37-18.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 293862,
+      "modified_time": "",
+      "folder_id": "1ABP5B59t76H7Mkhe5qLn0v02xseC8ScL",
+      "folder_period": "2027-01",
+      "source_type": "pendientes",
+      "url": "https://drive.google.com/file/d/14eRPU2NDhiJcprFGRfbV4pDIUFDtsAr-/view"
     }
   },
   "official_sources": {
     "facturacion_historica": {
       "drive_id": "13LybCGEaAD6e6cn9VTdoXD3N_-kbBjeV",
       "name": "FACTURACION OCTOPUS.xlsx",
-      "size_bytes": 489015,
+      "size_bytes": 489136,
       "modified_time": "",
       "local_path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\data\\FACTURACION OCTOPUS.xlsx",
-      "sha256": "50b2fd10295ff5226e02494073ad0581db67a1eb7059e8fedd141295f112a896",
+      "sha256": "103e7a16a87119a92a3358e3cd84190bdcb7b4cd764a32135abc8707c7bbbb42",
       "url": "https://docs.google.com/spreadsheets/d/13LybCGEaAD6e6cn9VTdoXD3N_-kbBjeV/edit"
     }
   },
   "source_baseline": {
     "manual_legacy_sha256": "aef0c86c22e8578b12c69824cce51a78144177c59991df191a79114a1a14d181",
-    "recorded_at": "2026-11-27T14:31:41+00:00"
+    "recorded_at": "2026-11-27T21:03:36+00:00"
   },
   "last_database_refresh": {
     "mode": "incremental",
-    "at": "2026-11-27T14:31:41+00:00",
+    "at": "2026-11-27T21:03:36+00:00",
     "new_operations": 0,
-    "updated_operations": 1
+    "updated_operations": 2
   },
   "last_closure_inventory": {
     "period": "2026-10",
@@ -13273,91 +13318,80 @@
   },
   "last_incremental_update": {
     "as_of": "2026-11-27",
+    "run": "evening",
     "mode": "browser_incremental",
-    "watermark_before": "2026-11-25T19:20:12.286380Z",
-    "scan_started_at": "2026-11-27T14:18:10.111214Z",
+    "watermark_before": "2026-11-27T14:18:10.111214Z",
+    "scan_started_at": "2026-11-27T20:49:00.113711Z",
     "exact_modified_time_verified": false,
-    "source_stability": "Browser parent/current/next-month inventory, global after:2026-11-25 query with overlap; 2 known overlap files SHA-identical. Live billing SHA verified. UI modified day only; exact timestamps not fabricated.",
-    "detected_files": 241,
-    "known_unchanged": 232,
-    "new_files": 9,
+    "source_stability": "Parent folders and current/next-month IDs checked; global after:2026-11-27 query with overlap. Four new cuadros and changed billing. UI minute/day precision; no exact timestamps invented. Three moves verified after explicit access-change authorizations.",
+    "detected_files": 245,
+    "known_unchanged": 241,
+    "new_files": 4,
     "modified_files": 0,
     "duplicates_confirmed": 0,
-    "rentability_operations_added": 2,
-    "payment_support_documents_added": 7,
+    "rentability_operations_added": 4,
+    "payment_support_documents_added": 0,
     "review_documents_added": 0,
     "existing_review_operations": 2,
+    "human_date_decisions": {
+      "1KMHHBekGaipnfW9ExQ-RP-2e7MyODzEo": "2026-12-09",
+      "14eRPU2NDhiJcprFGRfbV4pDIUFDtsAr-": "2027-01-07"
+    },
     "billing_changed": true,
     "billing_data_changed": false,
     "billing_rows_changed": 0,
-    "billing_nonempty_worksheet_rows": 5343,
     "billing_database_operations": 5310,
-    "new_operations_effective": {
-      "2026-11-26": {
-        "client": "ACTIVASALUD S.R.L",
-        "channel": "Espora",
-        "validated_net": 50498022,
-        "profit": 3018240
-      }
-    },
-    "new_future_operations": {
-      "2026-12-24": {
-        "client": "EXPANSION S.A.S.",
-        "channel": "HYF",
-        "validated_net": 82737290,
-        "profit": 4107078
-      }
-    },
-    "previously_recorded_operations_activated_since_previous_cutoff": {
-      "operations": 4,
-      "clients": [
-        "IT Patagonia",
-        "Vega y Camji",
-        "Comite Ejecutivo"
-      ],
-      "validated_net": 117948503,
-      "profit": 7868389
-    },
     "affected_months": [
       "2026-11",
-      "2026-12"
+      "2026-12",
+      "2027-01"
     ],
     "affected_clients": [
-      "ACTIVASALUD S.R.L",
-      "EXPANSION S.A.S.",
-      "IT Patagonia",
-      "Vega y Camji",
-      "Comite Ejecutivo"
+      "DAUMAS MOTOFLEX S.R.L.",
+      "EXPANSION S.A.S."
     ],
-    "reviews": [],
-    "documentary_discrepancies": [
+    "new_operations": [
       {
-        "drive_id": "1g7sr-9IZz_3XLYw1OoFtbknm93nzv7KP",
-        "payment_support_id": "1XAZgT-H2bFQhYMr-t7d92VdplwCR_53W",
-        "payment_minus_board": 2.94,
-        "net_minus_board": 1,
-        "retention_minus_board": 1,
-        "treatment": "Use explicit net/profit from primary cuadro. Payment only context; cause of differences not inferred."
+        "drive_id": "137U8V-wWEpFhvZYbgzLiQTTqV4bljah1",
+        "economic_date": "2026-11-27",
+        "net": 50220505,
+        "profit": 3503382
+      },
+      {
+        "drive_id": "1wklfn02Uy8raCvwqUfMkI0g6X6rJCAme",
+        "economic_date": "2026-12-17",
+        "net": 112685199,
+        "profit": 5593693
+      },
+      {
+        "drive_id": "1KMHHBekGaipnfW9ExQ-RP-2e7MyODzEo",
+        "economic_date": "2026-12-09",
+        "net": 200107406,
+        "profit": 11857941
+      },
+      {
+        "drive_id": "14eRPU2NDhiJcprFGRfbV4pDIUFDtsAr-",
+        "economic_date": "2027-01-07",
+        "net": 104271389,
+        "profit": 5176031
       }
     ],
-    "drive_move": {
-      "drive_id": "1g7sr-9IZz_3XLYw1OoFtbknm93nzv7KP",
-      "from_period": "2026-11",
-      "to_period": "2026-12",
-      "user_authorized_access_change": true,
-      "verified": true
+    "new_folder": {
+      "name": "Enero 2027",
+      "id": "1ABP5B59t76H7Mkhe5qLn0v02xseC8ScL"
     },
+    "reviews": [],
     "november": {
       "billing_total": 3255371670.4,
       "billing_records": 187,
-      "validated_net": 2119530575.0,
-      "profit": 130822584.0,
-      "profitability": 0.06172243304393002,
-      "valid_operations": 75
+      "validated_net": 2169751080.0,
+      "profit": 134325966.0,
+      "profitability": 0.061908468320707094,
+      "valid_operations": 76
     },
-    "tests": "29 passed",
-    "sync": "23 months reconciled; 109 published clients; live billing hash and 27/11 Argentina cutoff verified",
-    "local_smoke": "OK: November indicators and Top 20; Activa Salud card; Expansion November/December monthly rows and trace. December future excluded from executive month selector. Existing dark-theme contrast/clipped card values noted; tables and accessibility values verified.",
-    "publication_evidence": "Deployment result recorded in automation memory and outputs/2026-11-27-browser-update after publishing this data commit."
+    "tests": "29 passed after final date corrections",
+    "sync": "23 months,109 published clients,live billing SHA and Argentina 27/11 cutoff reconciled",
+    "local_smoke": "PASS: November indicators, Top20 and Daumas card; Expansion December/January monthly data and trace. Future operations excluded from November executive metrics.",
+    "publication_evidence": "Final GitHub/Render result in automation memory and outputs/2026-11-27-evening-update/result.json."
   }
 }

@@ -1,0 +1,11 @@
+{
+  "drive_id": "14eRPU2NDhiJcprFGRfbV4pDIUFDtsAr-",
+  "confirmed_at": "2026-11-27T18:03:22.812312-03:00",
+  "confirmed_by": "Luciano",
+  "user_statement": "La de faro está correcta 9-12-26 \nLa de Espora es 7-1-27",
+  "status": "OK_FC_NETA",
+  "economic_date": "2027-01-07",
+  "decision": "Fecha economica definitiva confirmada por usuario; reemplaza estado REVISION provisional de esta corrida. No volver a preguntar salvo nueva evidencia contradictoria.",
+  "source_note": "Fecha corregida definitivamente por Luciano el 27/11/2026: Espora 07/01/2027. El anio 26 escrito en el cuadro es incorrecto; respaldo 1N0GMS8U-TAccmR992WsXnSDUDT6dPXaI muestra 07/01/2027. Cuadro: ECHEQ $127.211.096, FACTURADO $104.271.389, ganancia $5.176.031, DEVOLVER $120.954.815, DEVOLVER CLIENTE $114.736.070, intermediario $1.042.714. Respaldo pago $127.211.096,22 y certificado 13Aq8NrAA1JMMtaKIi-DzVZ-1KDMkfZ3X base $104.271.390,34: diferencias +$0,22 pago /+$1,34 base documentadas. Importes del cuadro primario conservados. Identidad distinta al archivo homonimo de diciembre. Movido noviembre->Enero 2027 conservando ID con cambio de acceso autorizado por Luciano.",
+  "move_authorization": "Autorizar ambos movimientos y cambios de acceso"
+}
