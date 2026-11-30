@@ -1,0 +1,21 @@
+{
+  "counts": {
+    "OK": 72,
+    "OK_FC_NETA": 87,
+    "OK_TRANSFERENCIA_1_2": 9,
+    "OK_MULTI_MONTH_SPLIT": 5,
+    "VALIDADO_SIN_FC_NETA": 1,
+    "DUPLICADO": 19,
+    "REVISION": 2,
+    "OK_INSTRUCTION_SUPPORT": 5,
+    "VALIDACION_PAGOS": 6,
+    "OK_PAGOS_SUPPORT": 265
+  },
+  "delta": {
+    "metadata_missing": 229,
+    "modified": 81,
+    "unchanged": 155,
+    "new": 6
+  },
+  "reviews": 6
+}

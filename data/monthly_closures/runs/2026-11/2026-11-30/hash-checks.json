@@ -1,0 +1,2530 @@
+[
+  {
+    "id": "108PudFC-4YE6bqv-kTdRHp4YdnBbsL9i",
+    "name": "PHOTO-2026-11-02-16-37-23.jpg",
+    "sha256": "8ea64bcaaaed9457580521524c85b7d94fe285867f47e6c6b226597d08305204",
+    "expected": "8ea64bcaaaed9457580521524c85b7d94fe285867f47e6c6b226597d08305204",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\108PudFC-4YE6bqv-kTdRHp4YdnBbsL9i.jpg"
+  },
+  {
+    "id": "1oWv9qz5d_VEtQHfZLuSxmxx1MCZRWGqu",
+    "name": "PHOTO-2026-11-02-16-37-24.jpg",
+    "sha256": "d8cd31f78f206014571e745032c698ddad8618077228df8e97690e21e6d67247",
+    "expected": "d8cd31f78f206014571e745032c698ddad8618077228df8e97690e21e6d67247",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1oWv9qz5d_VEtQHfZLuSxmxx1MCZRWGqu.jpg"
+  },
+  {
+    "id": "1RW-VgqHbfMSpEl0M9XRsxJ8bjJjj1vO0",
+    "name": "PHOTO-2026-11-02-15-58-29.jpg",
+    "sha256": "932167cf76e8e5e36b0a49aa32ced0c8963a4988949f41e2dba9ec1c806b844d",
+    "expected": "932167cf76e8e5e36b0a49aa32ced0c8963a4988949f41e2dba9ec1c806b844d",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1RW-VgqHbfMSpEl0M9XRsxJ8bjJjj1vO0.jpg"
+  },
+  {
+    "id": "1kD4G8ZavmIizAhQUnIoTyyPRBYPLMIdf",
+    "name": "PHOTO-2026-10-30-14-34-26.jpg",
+    "sha256": "34c6e91d99080b4d9bd99c9cf16b65f33b87f60b00e97933c8ebfd8ea8197634",
+    "expected": "34c6e91d99080b4d9bd99c9cf16b65f33b87f60b00e97933c8ebfd8ea8197634",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1kD4G8ZavmIizAhQUnIoTyyPRBYPLMIdf.jpg"
+  },
+  {
+    "id": "1q9tFZjktVt114UEnx2JtlMoNxRhX0IE8",
+    "name": "PHOTO-2026-10-30-14-23-35.jpg",
+    "sha256": "ddb20398ae058cefad46a9a78c315d51bbc9eac4130c5b313ed359edb7ccd2df",
+    "expected": "ddb20398ae058cefad46a9a78c315d51bbc9eac4130c5b313ed359edb7ccd2df",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1q9tFZjktVt114UEnx2JtlMoNxRhX0IE8.jpg"
+  },
+  {
+    "id": "1ocu_OJ5r6dsjW-zxHovkKXZshDM1PW1_",
+    "name": "PHOTO-2026-10-30-14-34-26.jpg",
+    "sha256": "f2b26126b51c20bffa46e6a866d7ae2b4d110752eb24e4a2ad6f3d2daacb2681",
+    "expected": "f2b26126b51c20bffa46e6a866d7ae2b4d110752eb24e4a2ad6f3d2daacb2681",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1ocu_OJ5r6dsjW-zxHovkKXZshDM1PW1_.jpg"
+  },
+  {
+    "id": "1y8oL9qz6rKTMK4wSPu5mINpYnt0NdcaO",
+    "name": "PHOTO-2026-10-30-14-58-08.jpg",
+    "sha256": "06568705748e5ee8bc8bf4f1cabfcbd375e1a73f7d84f8afcaba00a04abebdef",
+    "expected": "06568705748e5ee8bc8bf4f1cabfcbd375e1a73f7d84f8afcaba00a04abebdef",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1y8oL9qz6rKTMK4wSPu5mINpYnt0NdcaO.jpg"
+  },
+  {
+    "id": "1IEMWX0EALUAgaCDtBMz6amH8E9wplj7l",
+    "name": "PHOTO-2026-10-30-11-38-50.jpg",
+    "sha256": "bfa61d9f0964cd7c33ca4229b4e091a8f8ee99eee40de5e911d941baddf48455",
+    "expected": "bfa61d9f0964cd7c33ca4229b4e091a8f8ee99eee40de5e911d941baddf48455",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1IEMWX0EALUAgaCDtBMz6amH8E9wplj7l.jpg"
+  },
+  {
+    "id": "1uptl6lEr9davCOhn4tauyFs_JwdyoObb",
+    "name": "PHOTO-2026-10-30-14-34-23.jpg",
+    "sha256": "ebdf51702d0a69e70fb978b3d3ecd103705c82f49f781ba3d76b89e5eb5dea3f",
+    "expected": "ebdf51702d0a69e70fb978b3d3ecd103705c82f49f781ba3d76b89e5eb5dea3f",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1uptl6lEr9davCOhn4tauyFs_JwdyoObb.jpg"
+  },
+  {
+    "id": "1FdX6E4gGdhlyEWnJX8Mz8qNb8j3HOeY4",
+    "name": "PHOTO-2026-10-28-23-59-13.jpg",
+    "sha256": "e3b4c906400bd7782a83b9a9c4c4e317569450ce33d3c177df2fee3af1f7fe70",
+    "expected": "e3b4c906400bd7782a83b9a9c4c4e317569450ce33d3c177df2fee3af1f7fe70",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1FdX6E4gGdhlyEWnJX8Mz8qNb8j3HOeY4.jpg"
+  },
+  {
+    "id": "147dIXc9jXqZWVV9kUn6Ize1EGy5z8qH1",
+    "name": "PHOTO-2026-10-29-21-39-43.jpg",
+    "sha256": "0070a9e50b89a19df7e9264d618624666e9eedcf378bf6857679993e765ac4c9",
+    "expected": "0070a9e50b89a19df7e9264d618624666e9eedcf378bf6857679993e765ac4c9",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\147dIXc9jXqZWVV9kUn6Ize1EGy5z8qH1.jpg"
+  },
+  {
+    "id": "1vxMi7mY56CmMLIYDU8nGT4MuOZLzD8eK",
+    "name": "PHOTO-2026-10-29-21-59-38.jpg",
+    "sha256": "7790c8b3c8084adf09e96af42c485635f42398df43e0babfdb33b6e0dadf106b",
+    "expected": "7790c8b3c8084adf09e96af42c485635f42398df43e0babfdb33b6e0dadf106b",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1vxMi7mY56CmMLIYDU8nGT4MuOZLzD8eK.jpg"
+  },
+  {
+    "id": "1DtaJl8ao4Wu4gI3c2NbDFbnY9wVgXJeA",
+    "name": "PHOTO-2026-10-29-10-56-25.jpg",
+    "sha256": "f1691ae72e24699e6ca46e900d0ad59f10cce04a5a69a9275dde8623462e44cf",
+    "expected": "f1691ae72e24699e6ca46e900d0ad59f10cce04a5a69a9275dde8623462e44cf",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1DtaJl8ao4Wu4gI3c2NbDFbnY9wVgXJeA.jpg"
+  },
+  {
+    "id": "1VaBud4iSZOK2TR_u5uK5HSKd7fKilGyp",
+    "name": "PHOTO-2026-10-29-21-34-56.jpg",
+    "sha256": "55eda9e25486d4a2f65f4a0834e7dfaf969feb08a481d8cd6ad1f02face54bb6",
+    "expected": "55eda9e25486d4a2f65f4a0834e7dfaf969feb08a481d8cd6ad1f02face54bb6",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1VaBud4iSZOK2TR_u5uK5HSKd7fKilGyp.jpg"
+  },
+  {
+    "id": "18nzfzuFPZavnadJ5EKo3aEa6OooHd7uw",
+    "name": "PHOTO-2026-10-29-20-33-18.jpg",
+    "sha256": "d40dac246b78d762fc6607e6d9cafbdda1249591b879730f579c6210280c258b",
+    "expected": "d40dac246b78d762fc6607e6d9cafbdda1249591b879730f579c6210280c258b",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\18nzfzuFPZavnadJ5EKo3aEa6OooHd7uw.jpg"
+  },
+  {
+    "id": "1OnIstVaTlmTq3VO9bpG22T61n-QtBn8j",
+    "name": "PHOTO-2026-10-29-21-50-50.jpg",
+    "sha256": "1b3f0b2656709079c0a7c41064c8e4d8cc35704dec9c0d61e44440b4b5c1393a",
+    "expected": "1b3f0b2656709079c0a7c41064c8e4d8cc35704dec9c0d61e44440b4b5c1393a",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1OnIstVaTlmTq3VO9bpG22T61n-QtBn8j.jpg"
+  },
+  {
+    "id": "12C7XyU2xkwK5bEAPgGFBkg09WREYocSe",
+    "name": "PHOTO-2026-10-28-13-12-54.jpg",
+    "sha256": "9ecd9df9a45c10161fd06d7e6c905a98a0fab7207ab8e3b1123129f74e3a3c6b",
+    "expected": "9ecd9df9a45c10161fd06d7e6c905a98a0fab7207ab8e3b1123129f74e3a3c6b",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\12C7XyU2xkwK5bEAPgGFBkg09WREYocSe.jpg"
+  },
+  {
+    "id": "1eqDfIS4UAsrfgVXA0OfU33-w7oE_Fmsh",
+    "name": "PHOTO-2026-10-28-13-08-47.jpg",
+    "sha256": "7b59e7ae6c8d6cdf0333f7f3729a24a99c76599b75f5445766f90eb84dcf4099",
+    "expected": "7b59e7ae6c8d6cdf0333f7f3729a24a99c76599b75f5445766f90eb84dcf4099",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1eqDfIS4UAsrfgVXA0OfU33-w7oE_Fmsh.jpg"
+  },
+  {
+    "id": "1KM5gBpfP2dWn_Ul2fezRmN0LwSU4UI92",
+    "name": "PHOTO-2026-10-28-13-08-48.jpg",
+    "sha256": "64e3640c510df84c12b37461931c7de0ed4f69c3747e8f3ff0343d0fbef95c95",
+    "expected": "64e3640c510df84c12b37461931c7de0ed4f69c3747e8f3ff0343d0fbef95c95",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1KM5gBpfP2dWn_Ul2fezRmN0LwSU4UI92.jpg"
+  },
+  {
+    "id": "1aoZZgj8VubB-JfICCQyOykZyQq69byUP",
+    "name": "PHOTO-2026-10-27-10-19-07.jpg",
+    "sha256": "31ee6bc42ee2f431ac28928cc980f47251903d80aa875b50dad1740ff733451f",
+    "expected": "31ee6bc42ee2f431ac28928cc980f47251903d80aa875b50dad1740ff733451f",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1aoZZgj8VubB-JfICCQyOykZyQq69byUP.jpg"
+  },
+  {
+    "id": "1-4SsWeq-35cXs-dxu4IcnfwBKM17miCK",
+    "name": "PHOTO-2026-10-27-16-07-34.jpg",
+    "sha256": "1e1941cfbdb029bbbf00ec1bd98f966cda53023e2c624367a8161a7061e8de94",
+    "expected": "1e1941cfbdb029bbbf00ec1bd98f966cda53023e2c624367a8161a7061e8de94",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1-4SsWeq-35cXs-dxu4IcnfwBKM17miCK.jpg"
+  },
+  {
+    "id": "1JcHh5o4Ygn1C6e93xAUSeOoyTejXDvQp",
+    "name": "PHOTO-2026-10-26-14-57-45.jpg",
+    "sha256": "89fb0d30aa9d3d3a4e936e87c858bcad1e69a9088cc9e068ecd49d5d16badb54",
+    "expected": "89fb0d30aa9d3d3a4e936e87c858bcad1e69a9088cc9e068ecd49d5d16badb54",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1JcHh5o4Ygn1C6e93xAUSeOoyTejXDvQp.jpg"
+  },
+  {
+    "id": "10KyT9WMwJeM4m8WZv_BqD7v2BaJ4u7qH",
+    "name": "PHOTO-2026-10-26-15-14-44.jpg",
+    "sha256": "e14607d442c5839f1df57793e409bab12cecefd67d99718b39145e70aed2ca08",
+    "expected": "e14607d442c5839f1df57793e409bab12cecefd67d99718b39145e70aed2ca08",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\10KyT9WMwJeM4m8WZv_BqD7v2BaJ4u7qH.jpg"
+  },
+  {
+    "id": "1rFvHV8NaU-lYRFe60zQyUQ7znhiFxf0Z",
+    "name": "PHOTO-2026-10-26-11-59-35.jpg",
+    "sha256": "da6932d0f7d7bbfc30bc79ef6d57c0c5fdedc9e1bbd1edc09a072e80bf9875e7",
+    "expected": "da6932d0f7d7bbfc30bc79ef6d57c0c5fdedc9e1bbd1edc09a072e80bf9875e7",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1rFvHV8NaU-lYRFe60zQyUQ7znhiFxf0Z.jpg"
+  },
+  {
+    "id": "1SGvV4IIgEG60Yl6HI-WUNDfZHpbVAZvg",
+    "name": "PHOTO-2026-10-23-19-42-54.jpg",
+    "sha256": "2b813baf808a6b770c7825680ebb42d5fa075a5494d4e50cc0f310567a043803",
+    "expected": "2b813baf808a6b770c7825680ebb42d5fa075a5494d4e50cc0f310567a043803",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1SGvV4IIgEG60Yl6HI-WUNDfZHpbVAZvg.jpg"
+  },
+  {
+    "id": "1rrSDs12GkdRnzU43c8BouteLr3aooqZM",
+    "name": "PHOTO-2026-10-23-19-20-52.jpg",
+    "sha256": "2bcee94a84c6991e26701c2434379f06c32fbca74279a35bbeef12c8887f368a",
+    "expected": "2bcee94a84c6991e26701c2434379f06c32fbca74279a35bbeef12c8887f368a",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1rrSDs12GkdRnzU43c8BouteLr3aooqZM.jpg"
+  },
+  {
+    "id": "1AhR79RLllHqsCw_OAZRWtWAbtHZUNWRT",
+    "name": "PHOTO-2026-10-19-19-12-08.jpg",
+    "sha256": "784e150763f0ea1d51430776e07937ce53a33a3816b68a7acb3e62ef41e75809",
+    "expected": "784e150763f0ea1d51430776e07937ce53a33a3816b68a7acb3e62ef41e75809",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1AhR79RLllHqsCw_OAZRWtWAbtHZUNWRT.jpg"
+  },
+  {
+    "id": "1MRSdYhnJjZE4aKNYPC6ZVaPbnsWgE6YC",
+    "name": "PHOTO-2026-10-16-13-29-02.jpg",
+    "sha256": "58b74c76320191224c625c07149a71e42ebf3d36c00e5347192ae692210d21dc",
+    "expected": "58b74c76320191224c625c07149a71e42ebf3d36c00e5347192ae692210d21dc",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1MRSdYhnJjZE4aKNYPC6ZVaPbnsWgE6YC.jpg"
+  },
+  {
+    "id": "17RgnFbS0-6oPmn4JX7UFjSPrefQP7K0o",
+    "name": "PHOTO-2026-10-16-17-13-39.jpg",
+    "sha256": "d762fac1cc87623b150edbc9a00a68190821edb106792eef8aa91eea7778f41a",
+    "expected": "d762fac1cc87623b150edbc9a00a68190821edb106792eef8aa91eea7778f41a",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\17RgnFbS0-6oPmn4JX7UFjSPrefQP7K0o.jpg"
+  },
+  {
+    "id": "1J9JS94jtnYJVUHkWudiXj4yEvikoonVc",
+    "name": "PHOTO-2026-10-15-17-43-59.jpg",
+    "sha256": "e95daae1fb5cbeddfc99c0fa656ebac40e98065512243a60f0106c5e8d69d4a9",
+    "expected": "e95daae1fb5cbeddfc99c0fa656ebac40e98065512243a60f0106c5e8d69d4a9",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1J9JS94jtnYJVUHkWudiXj4yEvikoonVc.jpg"
+  },
+  {
+    "id": "1AENeGYKGPYdvxwEbaQ0oyNfkrTdapt5e",
+    "name": "PHOTO-2026-10-15-16-24-23.jpg",
+    "sha256": "19df2dbf9220954a6d339e1af98256cee198746732089c225f05240bf8fe2f73",
+    "expected": "19df2dbf9220954a6d339e1af98256cee198746732089c225f05240bf8fe2f73",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1AENeGYKGPYdvxwEbaQ0oyNfkrTdapt5e.jpg"
+  },
+  {
+    "id": "1uF2nyIhogo1JSUcG1W8pbB6pwDudA6gI",
+    "name": "PHOTO-2026-10-13-14-43-13.jpg",
+    "sha256": "1dbe0a54c59642c655de8e990a76fb5ca5956921653d374fafe333bcb76e1686",
+    "expected": "1dbe0a54c59642c655de8e990a76fb5ca5956921653d374fafe333bcb76e1686",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1uF2nyIhogo1JSUcG1W8pbB6pwDudA6gI.jpg"
+  },
+  {
+    "id": "1SBMZ4PlWXmteYkr8skYV-r0JZzHEry-I",
+    "name": "PHOTO-2026-10-08-13-44-03.jpg",
+    "sha256": "195ec79e8ab98148641c53bdd544d544664097887ff8646d9e4c706e76797c1c",
+    "expected": "195ec79e8ab98148641c53bdd544d544664097887ff8646d9e4c706e76797c1c",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1SBMZ4PlWXmteYkr8skYV-r0JZzHEry-I.jpg"
+  },
+  {
+    "id": "1gxbFHM2V70PpqYdjqA4q2TMmP4NXxQpQ",
+    "name": "PHOTO-2026-10-06-18-14-46.jpg",
+    "sha256": "76c254a72ddbb620e61b216a9b8bbca710758bca6a201acdd63a7ad97cf99618",
+    "expected": "76c254a72ddbb620e61b216a9b8bbca710758bca6a201acdd63a7ad97cf99618",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1gxbFHM2V70PpqYdjqA4q2TMmP4NXxQpQ.jpg"
+  },
+  {
+    "id": "1ZYRdzL7uRtAeuD3RP-5VLm0kYetWdlcg",
+    "name": "PHOTO-2026-10-02-15-36-54.jpg",
+    "sha256": "dc15054167ffece03c012f225bc174cc4ba365f6e4fe8cba113ca2e72d7ef547",
+    "expected": "dc15054167ffece03c012f225bc174cc4ba365f6e4fe8cba113ca2e72d7ef547",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1ZYRdzL7uRtAeuD3RP-5VLm0kYetWdlcg.jpg"
+  },
+  {
+    "id": "1sP-Fh47QpsK_mazOY-duQ9qN-B7QcLS9",
+    "name": "PHOTO-2026-09-24-13-36-37.jpg",
+    "sha256": "8be2087f74e6cd15fe855e54da0c740c59c2322fa2b716c98a907816db4d3800",
+    "expected": "8be2087f74e6cd15fe855e54da0c740c59c2322fa2b716c98a907816db4d3800",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1sP-Fh47QpsK_mazOY-duQ9qN-B7QcLS9.jpg"
+  },
+  {
+    "id": "137U8V-wWEpFhvZYbgzLiQTTqV4bljah1",
+    "name": "PHOTO-2026-11-27-16-28-31.jpg",
+    "sha256": "a985c91949ad0359890be3396c3cd9f2a647eb9b4439e8f35dd5c04aa2619bcf",
+    "expected": "a985c91949ad0359890be3396c3cd9f2a647eb9b4439e8f35dd5c04aa2619bcf",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\137U8V-wWEpFhvZYbgzLiQTTqV4bljah1.jpg"
+  },
+  {
+    "id": "1BnU1ZMDtqE2ARvuCSvaaU-c-8OFjyIQN",
+    "name": "PHOTO-2026-11-26-19-38-23.jpg",
+    "sha256": "d8eed31b26253b51902e66b6461233c93e3d616c91b9a4d5f693698e8cd92f4d",
+    "expected": "d8eed31b26253b51902e66b6461233c93e3d616c91b9a4d5f693698e8cd92f4d",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1BnU1ZMDtqE2ARvuCSvaaU-c-8OFjyIQN.jpg"
+  },
+  {
+    "id": "1v6r7AcmfFs-YHqIjHW4kfvIRKrwod_Xs",
+    "name": "PHOTO-2026-11-25-14-57-57.jpg",
+    "sha256": "f25d0990f3b0e978a9fa18c2c9dd0e5ad3407c1a9f6fe47952ba89c394c5e53b",
+    "expected": "f25d0990f3b0e978a9fa18c2c9dd0e5ad3407c1a9f6fe47952ba89c394c5e53b",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1v6r7AcmfFs-YHqIjHW4kfvIRKrwod_Xs.jpg"
+  },
+  {
+    "id": "1mc9k_wT3B2Yy49dgRoHqQRb8HgN2lmeQ",
+    "name": "PHOTO-2026-11-24-16-21-49.jpg",
+    "sha256": "faec505d252b11fb0b9ec5eee73f882e16ae260aecf634b78a890fa9ce7b28df",
+    "expected": "faec505d252b11fb0b9ec5eee73f882e16ae260aecf634b78a890fa9ce7b28df",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1mc9k_wT3B2Yy49dgRoHqQRb8HgN2lmeQ.jpg"
+  },
+  {
+    "id": "117G8_ELCRERHJ1owHW4gThygUz-1B2_d",
+    "name": "PHOTO-2026-11-24-16-26-38.jpg",
+    "sha256": "6b29f16735437b0752eb1366411e1593ee61e498510739b24f792751fab8c439",
+    "expected": "6b29f16735437b0752eb1366411e1593ee61e498510739b24f792751fab8c439",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\117G8_ELCRERHJ1owHW4gThygUz-1B2_d.jpg"
+  },
+  {
+    "id": "1szhNWB8xPEiJX4rkNzk7Zvx4VttyG9bj",
+    "name": "PHOTO-2026-11-20-21-53-19.jpg",
+    "sha256": "e98e87fcd998d9dabe506f33281bf9ebc177fa15ce352d9680baa639f5388480",
+    "expected": "e98e87fcd998d9dabe506f33281bf9ebc177fa15ce352d9680baa639f5388480",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1szhNWB8xPEiJX4rkNzk7Zvx4VttyG9bj.jpg"
+  },
+  {
+    "id": "1a6QEt6edICBcpyKrxubv6JmFjGUHgCgB",
+    "name": "PHOTO-2026-11-20-18-29-32.jpg",
+    "sha256": "3cc6fbd55ae8d17d04857ca799d66290515524f1e37ba28b66a2b3e75d73d4f5",
+    "expected": "3cc6fbd55ae8d17d04857ca799d66290515524f1e37ba28b66a2b3e75d73d4f5",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1a6QEt6edICBcpyKrxubv6JmFjGUHgCgB.jpg"
+  },
+  {
+    "id": "1gE7i6mpun4OcjhJp_jDeuQh_l6XCt2eD",
+    "name": "PHOTO-2026-11-20-17-26-22.jpg",
+    "sha256": "53ffac2b2d183300459f25537350771f1284453f370aa1990682ac6de5e32bd4",
+    "expected": "53ffac2b2d183300459f25537350771f1284453f370aa1990682ac6de5e32bd4",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1gE7i6mpun4OcjhJp_jDeuQh_l6XCt2eD.jpg"
+  },
+  {
+    "id": "1JA3dAyxbyNUN14Aip5u1QsiNS0csjNCi",
+    "name": "PHOTO-2026-11-20-17-26-43.jpg",
+    "sha256": "7867e4884a5842d631465b1a00e6d3a3ff9af8c8172653101583c2a8cc1dc957",
+    "expected": "7867e4884a5842d631465b1a00e6d3a3ff9af8c8172653101583c2a8cc1dc957",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1JA3dAyxbyNUN14Aip5u1QsiNS0csjNCi.jpg"
+  },
+  {
+    "id": "17gMDk-MS0X_H4u-A0veWU0P-ZPYJgiDT",
+    "name": "PHOTO-2026-11-20-17-27-12.jpg",
+    "sha256": "dcf91c82048b80ca53bce4470874fa53d7c51cf6e2dfe996b8077a3f70c6eff2",
+    "expected": "dcf91c82048b80ca53bce4470874fa53d7c51cf6e2dfe996b8077a3f70c6eff2",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\17gMDk-MS0X_H4u-A0veWU0P-ZPYJgiDT.jpg"
+  },
+  {
+    "id": "1fvh1ro7bk5VEitLmq2vsMi4x_wMhfpx4",
+    "name": "PHOTO-2026-11-20-17-59-22.jpg",
+    "sha256": "a95f20c0c2329bbfa8cc4633bd75756a93d842bc475f94fa59f981b9ec2d51e6",
+    "expected": "a95f20c0c2329bbfa8cc4633bd75756a93d842bc475f94fa59f981b9ec2d51e6",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1fvh1ro7bk5VEitLmq2vsMi4x_wMhfpx4.jpg"
+  },
+  {
+    "id": "1jsulmBVr1mW8-CKWw3hmA_al5AWXlq4x",
+    "name": "PHOTO-2026-11-20-16-36-51.jpg",
+    "sha256": "5ae2462ea75a589ec287a4ad150db2ba47342be64e262f1d4861baac3809a207",
+    "expected": "5ae2462ea75a589ec287a4ad150db2ba47342be64e262f1d4861baac3809a207",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1jsulmBVr1mW8-CKWw3hmA_al5AWXlq4x.jpg"
+  },
+  {
+    "id": "1lJCWdMyM_XwC66UPsXXwhiTB51VFTto-",
+    "name": "PHOTO-2026-11-20-09-56-11.jpg",
+    "sha256": "7f1a31f56570d86b85dabd30403a15c010d23e3aba0fe288d770d4dbf527de56",
+    "expected": "7f1a31f56570d86b85dabd30403a15c010d23e3aba0fe288d770d4dbf527de56",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1lJCWdMyM_XwC66UPsXXwhiTB51VFTto-.jpg"
+  },
+  {
+    "id": "1HwO1jWOS6iEAQwozc-K9yduCnG3uJISJ",
+    "name": "PHOTO-2026-11-20-16-36-27.jpg",
+    "sha256": "5b889b70ffe900c01bed92c9d94c02ee1346e451b302e1836e9d8c1d3d370646",
+    "expected": "5b889b70ffe900c01bed92c9d94c02ee1346e451b302e1836e9d8c1d3d370646",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1HwO1jWOS6iEAQwozc-K9yduCnG3uJISJ.jpg"
+  },
+  {
+    "id": "1a78ewkeVIJFVvWr01PpT2L6J48UnqaIX",
+    "name": "PHOTO-2026-11-20-18-16-55.jpg",
+    "sha256": "dda487c3aeba364dbbe54583a29297977bf66de83d9d3566dbbf5a1d84f5daf8",
+    "expected": "dda487c3aeba364dbbe54583a29297977bf66de83d9d3566dbbf5a1d84f5daf8",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1a78ewkeVIJFVvWr01PpT2L6J48UnqaIX.jpg"
+  },
+  {
+    "id": "1qgnvIHap9cnyIWCledmeJD9-FCbNazz5",
+    "name": "PHOTO-2026-11-20-17-26-59.jpg",
+    "sha256": "96c9b55574a00eae63ace84eb421a5be1ad74b723a433681e2aa5f76bb80b0c9",
+    "expected": "96c9b55574a00eae63ace84eb421a5be1ad74b723a433681e2aa5f76bb80b0c9",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1qgnvIHap9cnyIWCledmeJD9-FCbNazz5.jpg"
+  },
+  {
+    "id": "1ekZ9soKBqCiVGA64GNOUHAXKRKAKdwSn",
+    "name": "PHOTO-2026-11-20-16-36-13.jpg",
+    "sha256": "d4e784e341256b8c2be0997706b62a164dcda31c73d9ae9825fca03833b701cb",
+    "expected": "d4e784e341256b8c2be0997706b62a164dcda31c73d9ae9825fca03833b701cb",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1ekZ9soKBqCiVGA64GNOUHAXKRKAKdwSn.jpg"
+  },
+  {
+    "id": "1EOwGF278SMA516-v6XWzJ371houtBHJh",
+    "name": "IMG_7502.PNG",
+    "sha256": "d445563dbb3a30770b589a1f73e8b2b6070a43e47e60171e6ef465fdc1573a94",
+    "expected": "d445563dbb3a30770b589a1f73e8b2b6070a43e47e60171e6ef465fdc1573a94",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1EOwGF278SMA516-v6XWzJ371houtBHJh.PNG"
+  },
+  {
+    "id": "1azs_UZ8pPIrCLviJATaRzTjEJfPq6dRp",
+    "name": "IMG_7504.jpg",
+    "sha256": "b5aeaa3daa245581d8da9388c92a210c9cb6d0f25e0679b92be163c52a543198",
+    "expected": "b5aeaa3daa245581d8da9388c92a210c9cb6d0f25e0679b92be163c52a543198",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1azs_UZ8pPIrCLviJATaRzTjEJfPq6dRp.jpg"
+  },
+  {
+    "id": "1VUzFpmK52dwGISOXcuXi5e-CNHBYktfi",
+    "name": "IMG_7503.jpg",
+    "sha256": "6b268cd30c2909f40166a39f439a1174d14ad02db3a80ce335efd6b476cb7ad7",
+    "expected": "6b268cd30c2909f40166a39f439a1174d14ad02db3a80ce335efd6b476cb7ad7",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1VUzFpmK52dwGISOXcuXi5e-CNHBYktfi.jpg"
+  },
+  {
+    "id": "1EN7ymhet7jY5VfL9Os3FHG7vkvLLwqiY",
+    "name": "IMG_7505.jpg",
+    "sha256": "dd59646a262e8d240dc2498effa6f27a1ea5865a1042552e8e5b57b92ddd5dc6",
+    "expected": "dd59646a262e8d240dc2498effa6f27a1ea5865a1042552e8e5b57b92ddd5dc6",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1EN7ymhet7jY5VfL9Os3FHG7vkvLLwqiY.jpg"
+  },
+  {
+    "id": "1gFXCwUm4djPl__Nq-ciLGQG5YDEjOFOb",
+    "name": "PHOTO-2026-11-19-02-39-15.jpg",
+    "sha256": "c20fbb4361b4827dc83c87e4fd1f01ec9b823b158bc069a0ce267098e3571cac",
+    "expected": "c20fbb4361b4827dc83c87e4fd1f01ec9b823b158bc069a0ce267098e3571cac",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1gFXCwUm4djPl__Nq-ciLGQG5YDEjOFOb.jpg"
+  },
+  {
+    "id": "1ugW-zwyguSmY6S-C8_65vItM6wAorRyw",
+    "name": "PHOTO-2026-11-19-16-40-43.jpg",
+    "sha256": "7d8ec311641ae784522f32f1e7204a365e8baf0bbc7ecc8b3b750219834065e2",
+    "expected": "7d8ec311641ae784522f32f1e7204a365e8baf0bbc7ecc8b3b750219834065e2",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1ugW-zwyguSmY6S-C8_65vItM6wAorRyw.jpg"
+  },
+  {
+    "id": "1JKsK1Oo7qk2tB15F7LcujOfo1ujuCfRn",
+    "name": "PHOTO-2026-11-19-16-40-43.jpg",
+    "sha256": "120ef0607164bb1e4a598114daede48bed6cd1a7a2e769765fcaab3f9cc2b5c7",
+    "expected": "120ef0607164bb1e4a598114daede48bed6cd1a7a2e769765fcaab3f9cc2b5c7",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1JKsK1Oo7qk2tB15F7LcujOfo1ujuCfRn.jpg"
+  },
+  {
+    "id": "1ubuXmSK4cn83Je6FsvD239ovM0eKjwIF",
+    "name": "PHOTO-2026-11-19-15-22-49.jpg",
+    "sha256": "abdbde445890e26ed6f20df516a4db3d4af9eb0de129dad2b9fe020771a42842",
+    "expected": "abdbde445890e26ed6f20df516a4db3d4af9eb0de129dad2b9fe020771a42842",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1ubuXmSK4cn83Je6FsvD239ovM0eKjwIF.jpg"
+  },
+  {
+    "id": "1u7dZEa4lhRXZ3jY9bySqOu8-bcUD6gEl",
+    "name": "PHOTO-2026-11-19-15-33-57.jpg",
+    "sha256": "00bb6d2452a37b2274c00ba748ebae20a62dfd7d544b5c96ee2ac153dc910cad",
+    "expected": "00bb6d2452a37b2274c00ba748ebae20a62dfd7d544b5c96ee2ac153dc910cad",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1u7dZEa4lhRXZ3jY9bySqOu8-bcUD6gEl.jpg"
+  },
+  {
+    "id": "125TJkMMGnooFSILRWzl9CVx7CC-8EXnT",
+    "name": "PHOTO-2026-11-19-15-01-40.jpg",
+    "sha256": "0f9af2c3fc698421e37ada18e5c6644787c457f62e4b0604ec09207632c83ceb",
+    "expected": "0f9af2c3fc698421e37ada18e5c6644787c457f62e4b0604ec09207632c83ceb",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\125TJkMMGnooFSILRWzl9CVx7CC-8EXnT.jpg"
+  },
+  {
+    "id": "1anQrK8qevhHQi9-F41iIiy4ihmtvGwwn",
+    "name": "PHOTO-2026-11-19-15-59-53.jpg",
+    "sha256": "d921583b699efc0b02949e0af362f6488be5d60a0a1b1b21113c714e189b2531",
+    "expected": "d921583b699efc0b02949e0af362f6488be5d60a0a1b1b21113c714e189b2531",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1anQrK8qevhHQi9-F41iIiy4ihmtvGwwn.jpg"
+  },
+  {
+    "id": "13SO24_s58-a0HpRf7Ct3GIi9ZzhSuZIB",
+    "name": "PHOTO-2026-11-19-15-24-30.jpg",
+    "sha256": "cd3b6848c6807c4aec26c128a62093d20f51db5170d1bdd7f804871e80f7aaa7",
+    "expected": "cd3b6848c6807c4aec26c128a62093d20f51db5170d1bdd7f804871e80f7aaa7",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\13SO24_s58-a0HpRf7Ct3GIi9ZzhSuZIB.jpg"
+  },
+  {
+    "id": "178ykmWPkTiZTdxZ5ggvzwLYz5d-YKkke",
+    "name": "Dottori tambien va a mi favor\n.txt",
+    "sha256": "80d800408207bdd11b7e7956da620643182c921d71dc5f5fda24dfc29a98d810",
+    "expected": "80d800408207bdd11b7e7956da620643182c921d71dc5f5fda24dfc29a98d810",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\178ykmWPkTiZTdxZ5ggvzwLYz5d-YKkke.txt"
+  },
+  {
+    "id": "1lrjV5klV9Y4i2G5uSy3f4wag1dcujJYX",
+    "name": "PHOTO-2026-11-18-16-12-16.jpg",
+    "sha256": "6602a61fd4fe110bfbbc84a332181174716b4e8231cb83c613061462d82834d0",
+    "expected": "6602a61fd4fe110bfbbc84a332181174716b4e8231cb83c613061462d82834d0",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1lrjV5klV9Y4i2G5uSy3f4wag1dcujJYX.jpg"
+  },
+  {
+    "id": "10rjCyAI_sqInET_zCfMntA8VHShqX0sX",
+    "name": "PHOTO-2026-11-18-16-02-18.jpg",
+    "sha256": "77ea95a79b24d0e32be44f7852351bdb65fc47a49c699c94469b8e9352900076",
+    "expected": "77ea95a79b24d0e32be44f7852351bdb65fc47a49c699c94469b8e9352900076",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\10rjCyAI_sqInET_zCfMntA8VHShqX0sX.jpg"
+  },
+  {
+    "id": "1tAWHvhg9hUO9qJglbjDvyTrZSHp40g-0",
+    "name": "PHOTO-2026-11-18-16-47-57.jpg",
+    "sha256": "ad433042259512713ea8a9dbd8fafcf2b85bd5dad4c1eb808f854f05468ce179",
+    "expected": "ad433042259512713ea8a9dbd8fafcf2b85bd5dad4c1eb808f854f05468ce179",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1tAWHvhg9hUO9qJglbjDvyTrZSHp40g-0.jpg"
+  },
+  {
+    "id": "14gt0I1JNnqHpZKGWfgYI3WerPthQKlTR",
+    "name": "PHOTO-2026-11-18-11-37-56.jpg",
+    "sha256": "744fa4dbf154bf8591cc066ab0d25d86c951dce225f5dae8d6100b10d2f2fa20",
+    "expected": "744fa4dbf154bf8591cc066ab0d25d86c951dce225f5dae8d6100b10d2f2fa20",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\14gt0I1JNnqHpZKGWfgYI3WerPthQKlTR.jpg"
+  },
+  {
+    "id": "1QEfJiCtI4jYFW9ol2BO8tx0qNVJWq6O7",
+    "name": "PHOTO-2026-11-18-11-35-55.jpg",
+    "sha256": "d25277c6ab75e45c71eef83786f59be33cce3a6ae987a2669395cfcc092f1ed0",
+    "expected": "d25277c6ab75e45c71eef83786f59be33cce3a6ae987a2669395cfcc092f1ed0",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1QEfJiCtI4jYFW9ol2BO8tx0qNVJWq6O7.jpg"
+  },
+  {
+    "id": "1G_-llYxL5itHhQceL84tPrQBWg-YRC-G",
+    "name": "PHOTO-2026-11-18-12-19-20.jpg",
+    "sha256": "319d37a3afdecdfd333a4c47330fab31a30036b8bd0093a2c904c1c28a6dc9dd",
+    "expected": "319d37a3afdecdfd333a4c47330fab31a30036b8bd0093a2c904c1c28a6dc9dd",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1G_-llYxL5itHhQceL84tPrQBWg-YRC-G.jpg"
+  },
+  {
+    "id": "1HivXtRbGZJ3LjCUkOTM0e4PiuXXCAKP-",
+    "name": "PHOTO-2026-11-18-11-48-54.jpg",
+    "sha256": "1dccc90cc435932d29895d4d2de6d6d77e55e8856e5ec1f55ca65336c86c48d1",
+    "expected": "1dccc90cc435932d29895d4d2de6d6d77e55e8856e5ec1f55ca65336c86c48d1",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1HivXtRbGZJ3LjCUkOTM0e4PiuXXCAKP-.jpg"
+  },
+  {
+    "id": "1QUCY4VLBHcO1NMOxhhpxNRA4AJP6VEB9",
+    "name": "PHOTO-2026-11-18-14-15-19.jpg",
+    "sha256": "d7324a687f1eae49ea1916549be5b90c324001c78ece2d01667a2e960168361c",
+    "expected": "d7324a687f1eae49ea1916549be5b90c324001c78ece2d01667a2e960168361c",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1QUCY4VLBHcO1NMOxhhpxNRA4AJP6VEB9.jpg"
+  },
+  {
+    "id": "1Wb_O4PnzKeCoHAP6C3F2NnuWgePHsIrz",
+    "name": "PHOTO-2026-11-17-19-59-19.jpg",
+    "sha256": "2c9fc2a351fa016bd3bad4e39a0a22463fcdd8af385062e8ec90c0959d678bce",
+    "expected": "2c9fc2a351fa016bd3bad4e39a0a22463fcdd8af385062e8ec90c0959d678bce",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1Wb_O4PnzKeCoHAP6C3F2NnuWgePHsIrz.jpg"
+  },
+  {
+    "id": "1v4OEZDQbbe4HsbRGG6swYMqKHZQhcbPm",
+    "name": "PHOTO-2026-11-17-19-28-47.jpg",
+    "sha256": "f87f35eae6a1a1a84063377fa3399ed00f771a5e3272be29c984a26443afaa9b",
+    "expected": "f87f35eae6a1a1a84063377fa3399ed00f771a5e3272be29c984a26443afaa9b",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1v4OEZDQbbe4HsbRGG6swYMqKHZQhcbPm.jpg"
+  },
+  {
+    "id": "1yD1lqdkoNsi6CE_sqRsWlEm-8mR8YTEJ",
+    "name": "PHOTO-2026-11-17-19-30-31.jpg",
+    "sha256": "b205409a905a11e6583beba34f50d72496ca00ab5e0362013fbf84f49dadd431",
+    "expected": "b205409a905a11e6583beba34f50d72496ca00ab5e0362013fbf84f49dadd431",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1yD1lqdkoNsi6CE_sqRsWlEm-8mR8YTEJ.jpg"
+  },
+  {
+    "id": "1x0-jdfQRfJ25S1vqB6kZia5FIF2VO3-7",
+    "name": "PHOTO-2026-11-17-11-47-21.jpg",
+    "sha256": "54eac39a6a970e3276bc59151d6195b2df062e0a0705e94994935fd1eb359981",
+    "expected": "54eac39a6a970e3276bc59151d6195b2df062e0a0705e94994935fd1eb359981",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1x0-jdfQRfJ25S1vqB6kZia5FIF2VO3-7.jpg"
+  },
+  {
+    "id": "1pHGTp8MdSnptjGpg1If8BklYDrg7_Qz_",
+    "name": "PHOTO-2026-11-17-11-57-14.jpg",
+    "sha256": "dfab26b0d6fa0aeb350efb0635e302f3ae673ab684a4af0e96d9670a4c4965d9",
+    "expected": "dfab26b0d6fa0aeb350efb0635e302f3ae673ab684a4af0e96d9670a4c4965d9",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1pHGTp8MdSnptjGpg1If8BklYDrg7_Qz_.jpg"
+  },
+  {
+    "id": "10RQJLMf9lO9IjRbSxtegPQgzad-HYF0D",
+    "name": "PHOTO-2026-11-17-15-43-06.jpg",
+    "sha256": "b8e2e65ddfa2b504ef09ce1de472697b3b21c2065d9d8e7d3a6669544ce20f4b",
+    "expected": "b8e2e65ddfa2b504ef09ce1de472697b3b21c2065d9d8e7d3a6669544ce20f4b",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\10RQJLMf9lO9IjRbSxtegPQgzad-HYF0D.jpg"
+  },
+  {
+    "id": "1V0wYvKDe_D5kp-iRKXKl4oSGG4WJvny1",
+    "name": "PHOTO-2026-11-17-11-47-21.jpg",
+    "sha256": "bf01afeb2c98daaeb11d095c18d1a1260e4a8c308c28c6cc7ee5fc3f759af787",
+    "expected": "bf01afeb2c98daaeb11d095c18d1a1260e4a8c308c28c6cc7ee5fc3f759af787",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1V0wYvKDe_D5kp-iRKXKl4oSGG4WJvny1.jpg"
+  },
+  {
+    "id": "1EPKi1pgn2jXjf0tr0pZr2Sw3_DS1cP9V",
+    "name": "PHOTO-2026-11-16-11-17-35.jpg",
+    "sha256": "c20da0b5c536dcd89aa0861b11d4b7daf8be92feb6f930625fc6146e3276265f",
+    "expected": "c20da0b5c536dcd89aa0861b11d4b7daf8be92feb6f930625fc6146e3276265f",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1EPKi1pgn2jXjf0tr0pZr2Sw3_DS1cP9V.jpg"
+  },
+  {
+    "id": "1WHdyEg4z-Ou8VZ5CKqDLXKJIFe4Jpd9V",
+    "name": "PHOTO-2026-11-13-18-16-31.jpg",
+    "sha256": "e8d0d564c6d36404c49f2476d05277377f6da333d25651895ff9cc9f9b3126e2",
+    "expected": "e8d0d564c6d36404c49f2476d05277377f6da333d25651895ff9cc9f9b3126e2",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1WHdyEg4z-Ou8VZ5CKqDLXKJIFe4Jpd9V.jpg"
+  },
+  {
+    "id": "1-FPFJYPpwxqvHMIwvb3IWKNhiCr5I_wj",
+    "name": "PHOTO-2026-11-13-17-48-26.jpg",
+    "sha256": "6e8596146c0d3e3e14f1751915fc3507494f618676a3335ffa6876d24e19672c",
+    "expected": "6e8596146c0d3e3e14f1751915fc3507494f618676a3335ffa6876d24e19672c",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1-FPFJYPpwxqvHMIwvb3IWKNhiCr5I_wj.jpg"
+  },
+  {
+    "id": "1S3DeU2a7aZ28-tq9Hm1SmYofqZV6eNwv",
+    "name": "PHOTO-2026-11-13-19-15-12.jpg",
+    "sha256": "2168afb460d378cd3206b09ad142ea4b14881d3233c2d3d8d85952afd6193b99",
+    "expected": "2168afb460d378cd3206b09ad142ea4b14881d3233c2d3d8d85952afd6193b99",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1S3DeU2a7aZ28-tq9Hm1SmYofqZV6eNwv.jpg"
+  },
+  {
+    "id": "1QuNXXdyUaWb-rW6xtXlejCPIiF82bcxn",
+    "name": "PHOTO-2026-11-13-18-10-07.jpg",
+    "sha256": "0c892a8ccc3f23cebd565bed1dc83a0c7ad3b5398f89a5b524a9b71053443a5b",
+    "expected": "0c892a8ccc3f23cebd565bed1dc83a0c7ad3b5398f89a5b524a9b71053443a5b",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1QuNXXdyUaWb-rW6xtXlejCPIiF82bcxn.jpg"
+  },
+  {
+    "id": "1x9eBPM15kLtSc2-X-JWoNY4CTyd74V3W",
+    "name": "PHOTO-2026-11-13-16-01-57.jpg",
+    "sha256": "0a64aa6ff4652c146dc34630290a7a2ea9784d5cfa30ee7ecaafd18238c47ec1",
+    "expected": "0a64aa6ff4652c146dc34630290a7a2ea9784d5cfa30ee7ecaafd18238c47ec1",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1x9eBPM15kLtSc2-X-JWoNY4CTyd74V3W.jpg"
+  },
+  {
+    "id": "1GDUWK1TdwCcoogETPa7wRDbU5rdNIDWD",
+    "name": "PHOTO-2026-11-13-16-06-29.jpg",
+    "sha256": "e92bec6bf9263bc3664205d79712a304071f8b52f46268e5bc1746152eba98ab",
+    "expected": "e92bec6bf9263bc3664205d79712a304071f8b52f46268e5bc1746152eba98ab",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1GDUWK1TdwCcoogETPa7wRDbU5rdNIDWD.jpg"
+  },
+  {
+    "id": "1bXHr3jYEIwu7fF0G4njbO-SsTOlNTvTv",
+    "name": "PHOTO-2026-11-13-15-36-43.jpg",
+    "sha256": "369e232e0d7386c2e9c1aae50078ae8fa8624eba294baaf48c0234c9daf3d0c7",
+    "expected": "369e232e0d7386c2e9c1aae50078ae8fa8624eba294baaf48c0234c9daf3d0c7",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1bXHr3jYEIwu7fF0G4njbO-SsTOlNTvTv.jpg"
+  },
+  {
+    "id": "1ypDujxssyBsCMwZQ45Z3hG-dHAM8Mlgp",
+    "name": "PHOTO-2026-11-13-14-51-48.jpg",
+    "sha256": "ae7c0207204d73fb2d7bbff2cf30dbbd4e1e57ff3d021456f7190224ed8dff93",
+    "expected": "ae7c0207204d73fb2d7bbff2cf30dbbd4e1e57ff3d021456f7190224ed8dff93",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1ypDujxssyBsCMwZQ45Z3hG-dHAM8Mlgp.jpg"
+  },
+  {
+    "id": "1ItlPVpzdNjm0lSmum4ECOaKdFKCmR5P7",
+    "name": "PHOTO-2026-11-13-13-41-55.jpg",
+    "sha256": "76deb89daead964834cff06450d30aecfa03354dcbe1fc55a8f1dd7ae6cd515b",
+    "expected": "76deb89daead964834cff06450d30aecfa03354dcbe1fc55a8f1dd7ae6cd515b",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1ItlPVpzdNjm0lSmum4ECOaKdFKCmR5P7.jpg"
+  },
+  {
+    "id": "1m_6muDCbu3FpMqV5MrNXu8-SfB-H9Z1i",
+    "name": "PHOTO-2026-11-13-14-52-57.jpg",
+    "sha256": "58a086ca4c39a3c03f38ea0f5066404fbe47ccdfdbb2f55abedb9d9ae395f807",
+    "expected": "58a086ca4c39a3c03f38ea0f5066404fbe47ccdfdbb2f55abedb9d9ae395f807",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1m_6muDCbu3FpMqV5MrNXu8-SfB-H9Z1i.jpg"
+  },
+  {
+    "id": "1lcxOgATrkYjgTkx8EqwXEUmRnkUMwOwL",
+    "name": "PHOTO-2026-11-13-12-55-56.jpg",
+    "sha256": "3cd6e9a4e2896d347577b3ef311f3878face6239d54daafd644b67aa6f6b7cdd",
+    "expected": "3cd6e9a4e2896d347577b3ef311f3878face6239d54daafd644b67aa6f6b7cdd",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1lcxOgATrkYjgTkx8EqwXEUmRnkUMwOwL.jpg"
+  },
+  {
+    "id": "1kA_vS3ctAIncK1vXAHHDSXJDzSpwJiKn",
+    "name": "PHOTO-2026-11-13-12-55-56.jpg",
+    "sha256": "3b08c265f29007b7897582ae6beb8ef61d88baab8590a2b0cb3e5bb43569231b",
+    "expected": "3b08c265f29007b7897582ae6beb8ef61d88baab8590a2b0cb3e5bb43569231b",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1kA_vS3ctAIncK1vXAHHDSXJDzSpwJiKn.jpg"
+  },
+  {
+    "id": "1jfdsODAe2qQWefeZYCHYHJwsw3R_arkk",
+    "name": "PHOTO-2026-11-13-10-48-15.jpg",
+    "sha256": "938bd00f71cd910d828dde656518066ce549b595014f8c7177e09e17b8bafc0a",
+    "expected": "938bd00f71cd910d828dde656518066ce549b595014f8c7177e09e17b8bafc0a",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1jfdsODAe2qQWefeZYCHYHJwsw3R_arkk.jpg"
+  },
+  {
+    "id": "1VRjDSyhwj3wJiHlgKutRvTC_huH6Ui4n",
+    "name": "PHOTO-2026-11-13-13-41-55.jpg",
+    "sha256": "19a7eefbb376f1cb60ec8a1ea33f73c24254af4c1033a77f2e8f960f1fde6993",
+    "expected": "19a7eefbb376f1cb60ec8a1ea33f73c24254af4c1033a77f2e8f960f1fde6993",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1VRjDSyhwj3wJiHlgKutRvTC_huH6Ui4n.jpg"
+  },
+  {
+    "id": "1aOPwoNT8lmRXAVN-gtogm0Io3ylCnxvV",
+    "name": "PHOTO-2026-11-12-20-19-14.jpg",
+    "sha256": "163cedd2368a8b5def93947c4adb2a6818c9f3324f7ed4c7e6ce4e9a14601500",
+    "expected": "163cedd2368a8b5def93947c4adb2a6818c9f3324f7ed4c7e6ce4e9a14601500",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1aOPwoNT8lmRXAVN-gtogm0Io3ylCnxvV.jpg"
+  },
+  {
+    "id": "1b7T--Lw6P65tzMfxM3P6kXxA5iIu-Tmv",
+    "name": "PHOTO-2026-11-12-20-09-25.jpg",
+    "sha256": "c21a98b179e494448363e2a246a2589785459d765a544b7b880eee9bb01a642d",
+    "expected": "c21a98b179e494448363e2a246a2589785459d765a544b7b880eee9bb01a642d",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1b7T--Lw6P65tzMfxM3P6kXxA5iIu-Tmv.jpg"
+  },
+  {
+    "id": "1WjOqxzm9SInRTcGAXp1QEPEzGVCylT32",
+    "name": "PHOTO-2026-11-12-21-23-16.jpg",
+    "sha256": "5fa55dbcb661511fb156b0557cfe3af8146c6180b402aee8a4707d01f513ab1e",
+    "expected": "5fa55dbcb661511fb156b0557cfe3af8146c6180b402aee8a4707d01f513ab1e",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1WjOqxzm9SInRTcGAXp1QEPEzGVCylT32.jpg"
+  },
+  {
+    "id": "12Von-rOYj1zLAg9RiPuSIzjrn5Oox8CT",
+    "name": "PHOTO-2026-11-12-21-35-35.jpg",
+    "sha256": "9f4209c2ea440ca0b8915371bd378f87cca7c15da709808b06cc06682090c0f1",
+    "expected": "9f4209c2ea440ca0b8915371bd378f87cca7c15da709808b06cc06682090c0f1",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\12Von-rOYj1zLAg9RiPuSIzjrn5Oox8CT.jpg"
+  },
+  {
+    "id": "1ILxqcLFRjx7TdmYsZKpZH-KwYs5pgZb0",
+    "name": "PHOTO-2026-11-11-13-05-07.jpg",
+    "sha256": "f0b94b1e4ea0b1c3aa541dd61e52810fcb782029370c0611ccc111b3aece12a9",
+    "expected": "f0b94b1e4ea0b1c3aa541dd61e52810fcb782029370c0611ccc111b3aece12a9",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1ILxqcLFRjx7TdmYsZKpZH-KwYs5pgZb0.jpg"
+  },
+  {
+    "id": "11AFj3jXgpk2wSGjEQWxOcCDYXXUTtyuJ",
+    "name": "PHOTO-2026-11-08-20-23-32.jpg",
+    "sha256": "17d65edd0914886e65a2186b9cc2b2aa2808cc5ca3f077982ae8b8fda0898c5e",
+    "expected": "17d65edd0914886e65a2186b9cc2b2aa2808cc5ca3f077982ae8b8fda0898c5e",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\11AFj3jXgpk2wSGjEQWxOcCDYXXUTtyuJ.jpg"
+  },
+  {
+    "id": "1Zv9xBhAiHdlxu_2XrUkvp_ie7eEUUxVh",
+    "name": "PHOTO-2026-11-08-20-00-12.jpg",
+    "sha256": "1a74fa56a194013d6fcd93932ac7ecc0c4e367cda0e846dd46ec74d8519c3f3d",
+    "expected": "1a74fa56a194013d6fcd93932ac7ecc0c4e367cda0e846dd46ec74d8519c3f3d",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1Zv9xBhAiHdlxu_2XrUkvp_ie7eEUUxVh.jpg"
+  },
+  {
+    "id": "1S5FaBMOUcWNhfLQ86AiY-j_IBVho-zET",
+    "name": "PHOTO-2026-11-08-21-07-14.jpg",
+    "sha256": "89a78d6f5b15fb7075f824c4423421602b57f37daa84c25651be675510696f0c",
+    "expected": "89a78d6f5b15fb7075f824c4423421602b57f37daa84c25651be675510696f0c",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1S5FaBMOUcWNhfLQ86AiY-j_IBVho-zET.jpg"
+  },
+  {
+    "id": "1ihyyPQsXizrnkrfbanVJX_Iyn-bNqdFd",
+    "name": "PHOTO-2026-11-08-19-52-04.jpg",
+    "sha256": "c0b865af317c84287e3a846bc89f562c0e89df1266691ef4575859ae39dedd8f",
+    "expected": "c0b865af317c84287e3a846bc89f562c0e89df1266691ef4575859ae39dedd8f",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1ihyyPQsXizrnkrfbanVJX_Iyn-bNqdFd.jpg"
+  },
+  {
+    "id": "123HgUsAWoIAZQmNAMkDYUXACraVzA3mH",
+    "name": "PHOTO-2026-11-08-19-52-03.jpg",
+    "sha256": "e0de5ed07d805697a340ea7666299bbb221e4f863a2bc35a4aead000b259e1f6",
+    "expected": "e0de5ed07d805697a340ea7666299bbb221e4f863a2bc35a4aead000b259e1f6",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\123HgUsAWoIAZQmNAMkDYUXACraVzA3mH.jpg"
+  },
+  {
+    "id": "1nI7aUz_indf-8R9mzLXDtYhMV8TZzfdP",
+    "name": "PHOTO-2026-11-08-21-07-14.jpg",
+    "sha256": "08014d7415a5ba61230860df9da7673f7d881b10688ef994b5362c92d6c92203",
+    "expected": "08014d7415a5ba61230860df9da7673f7d881b10688ef994b5362c92d6c92203",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1nI7aUz_indf-8R9mzLXDtYhMV8TZzfdP.jpg"
+  },
+  {
+    "id": "1hQhFnUolvDexW--OZ1FxRIM1KqFUr4qE",
+    "name": "PHOTO-2026-11-08-20-15-36.jpg",
+    "sha256": "4df1df28bf49b32e4b8a0a2c33ed2bb12f38c766db64ff4537bbe7fa88527f89",
+    "expected": "4df1df28bf49b32e4b8a0a2c33ed2bb12f38c766db64ff4537bbe7fa88527f89",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1hQhFnUolvDexW--OZ1FxRIM1KqFUr4qE.jpg"
+  },
+  {
+    "id": "1YaFJnZBOYm_6xZrt027EmtToM7c0NfK9",
+    "name": "PHOTO-2026-11-08-22-23-06.jpg",
+    "sha256": "0d2a6c9bbb05f04d375f6abf0a0e001d19256375393778013ee46d7091319e09",
+    "expected": "0d2a6c9bbb05f04d375f6abf0a0e001d19256375393778013ee46d7091319e09",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1YaFJnZBOYm_6xZrt027EmtToM7c0NfK9.jpg"
+  },
+  {
+    "id": "1rUUBaQahpcRFjsp98vvi8dp4vMOQI191",
+    "name": "PHOTO-2026-11-06-12-23-40.jpg",
+    "sha256": "3679c32295d3bb8f1c7cf7b81b76dd638be7b1bb25b4a298839e52f5520c3a4e",
+    "expected": "3679c32295d3bb8f1c7cf7b81b76dd638be7b1bb25b4a298839e52f5520c3a4e",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1rUUBaQahpcRFjsp98vvi8dp4vMOQI191.jpg"
+  },
+  {
+    "id": "1rrV-lZRNW4uNZzGiJUmSoJcLNhFRskt_",
+    "name": "PHOTO-2026-11-04-10-33-33.jpg",
+    "sha256": "e32f7a1f49f54ce9dbf74ef78bea943e9a7866e23644e1ec552a071c84920bbb",
+    "expected": "e32f7a1f49f54ce9dbf74ef78bea943e9a7866e23644e1ec552a071c84920bbb",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1rrV-lZRNW4uNZzGiJUmSoJcLNhFRskt_.jpg"
+  },
+  {
+    "id": "12Uhf33VW-_b3p45c9tupWJMiXwSf2xOW",
+    "name": "PHOTO-2026-11-04-10-33-34.jpg",
+    "sha256": "b83f39bad413ee8be68023802d2435d2e5074e3675df0ba575ce64a134629927",
+    "expected": "b83f39bad413ee8be68023802d2435d2e5074e3675df0ba575ce64a134629927",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\12Uhf33VW-_b3p45c9tupWJMiXwSf2xOW.jpg"
+  },
+  {
+    "id": "1xiShmGWmBOPCHVZvPLFkLgUPThvVt99Y",
+    "name": "PHOTO-2026-11-04-10-33-33.jpg",
+    "sha256": "37f8a39d7a3ee2ac28059c3192791e4fd586f9b10362b0aa904c5857d6a62d8d",
+    "expected": "37f8a39d7a3ee2ac28059c3192791e4fd586f9b10362b0aa904c5857d6a62d8d",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1xiShmGWmBOPCHVZvPLFkLgUPThvVt99Y.jpg"
+  },
+  {
+    "id": "1BQyMM3ccJnVaHGk--Eb0G9NPYC0elQ9k",
+    "name": "PHOTO-2026-11-03-17-50-40.jpg",
+    "sha256": "1f365a2c8010ccba7231f62f20613babfdaad9374138fe6c5c64412dc8b75f3c",
+    "expected": "1f365a2c8010ccba7231f62f20613babfdaad9374138fe6c5c64412dc8b75f3c",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1BQyMM3ccJnVaHGk--Eb0G9NPYC0elQ9k.jpg"
+  },
+  {
+    "id": "1EDE3yrsZoQyXZ8lx_l3uGtSB53q-3DP0",
+    "name": "PHOTO-2026-11-03-17-50-40.jpg",
+    "sha256": "2774078e82675c0d43881d93166e01c8bf05e3092f4268761e975adce912819e",
+    "expected": "2774078e82675c0d43881d93166e01c8bf05e3092f4268761e975adce912819e",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1EDE3yrsZoQyXZ8lx_l3uGtSB53q-3DP0.jpg"
+  },
+  {
+    "id": "1NohIhlI_twfcg_OQOSJzEZsWdvgDiqsg",
+    "name": "PHOTO-2026-10-28-17-06-49.jpg",
+    "sha256": "e7a8a78d52f63a0b6f418c809c1ea1678d739aa539d15d467889760dcddb2f56",
+    "expected": "e7a8a78d52f63a0b6f418c809c1ea1678d739aa539d15d467889760dcddb2f56",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1NohIhlI_twfcg_OQOSJzEZsWdvgDiqsg.jpg"
+  },
+  {
+    "id": "1wklfn02Uy8raCvwqUfMkI0g6X6rJCAme",
+    "name": "PHOTO-2026-11-27-11-37-18.jpg",
+    "sha256": "acc72e675a55cc06203ce1b7c76f9e55d0596fe32e6801d15a53e19bfc8dceb7",
+    "expected": "acc72e675a55cc06203ce1b7c76f9e55d0596fe32e6801d15a53e19bfc8dceb7",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1wklfn02Uy8raCvwqUfMkI0g6X6rJCAme.jpg"
+  },
+  {
+    "id": "1KMHHBekGaipnfW9ExQ-RP-2e7MyODzEo",
+    "name": "PHOTO-2026-11-27-14-21-09.jpg",
+    "sha256": "9047076a7e4be60fc79acdc7ecd8f2a898db9165b0c2d8b336d5bd221ad62562",
+    "expected": "9047076a7e4be60fc79acdc7ecd8f2a898db9165b0c2d8b336d5bd221ad62562",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1KMHHBekGaipnfW9ExQ-RP-2e7MyODzEo.jpg"
+  },
+  {
+    "id": "1g7sr-9IZz_3XLYw1OoFtbknm93nzv7KP",
+    "name": "PHOTO-2026-11-26-14-25-53.jpg",
+    "sha256": "53e50bb8e9ed060e1924a689993373282ca1e12c40af97c211df8e4243c4cb3e",
+    "expected": "53e50bb8e9ed060e1924a689993373282ca1e12c40af97c211df8e4243c4cb3e",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1g7sr-9IZz_3XLYw1OoFtbknm93nzv7KP.jpg"
+  },
+  {
+    "id": "1Wp_1YFCQHEy_HmuZ541RunOVdp02iwL-",
+    "name": "EMITIDOS_JWV9JP786339QMD_00000032_20261103_042058.pdf",
+    "sha256": "f70dfefd7e080c4af26e80230181a93feed68a138b7fa334102031350262c50e",
+    "expected": null,
+    "match": null,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1Wp_1YFCQHEy_HmuZ541RunOVdp02iwL-.pdf"
+  },
+  {
+    "id": "16aU9WwkPn__NxYKZKz_hlXflLvpqU1nk",
+    "name": "A_El_Faro_Dieciocho_De_Tandil_RG_20261103.pdf",
+    "sha256": "b093356a7f794aa0229ec0c325c59c28b73f6fbe457595b8590a7536466b4df7",
+    "expected": null,
+    "match": null,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\16aU9WwkPn__NxYKZKz_hlXflLvpqU1nk.pdf"
+  },
+  {
+    "id": "1eTy6CT-2UYrGr-TBx3URYSXHj5fbrnlw",
+    "name": "A_ECHEQ EMITIDO A EL FARO DIECIOCHO DE TANDIL SRL No. 247 03.11.26.png",
+    "sha256": "5edbfe0722f98394429b24b18b8e4596e358a1051a653b994d3c3d776529f1a4",
+    "expected": null,
+    "match": null,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1eTy6CT-2UYrGr-TBx3URYSXHj5fbrnlw.png"
+  },
+  {
+    "id": "1ClWDEaTP042PrYJj1YO2TRhxN19mp3U6",
+    "name": "A_El_Faro_Dieciocho_De_Tandil_OP_20261103.pdf",
+    "sha256": "ca78be317bfff06ca84c3f0f4f555639db5e35be293f30ec9fe8d32bb658be55",
+    "expected": null,
+    "match": null,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1ClWDEaTP042PrYJj1YO2TRhxN19mp3U6.pdf"
+  },
+  {
+    "id": "1Dwneu3jXXV1Hk0TufnAXqOkXlvsXsRB2",
+    "name": "Ordenes de Pago EL FARO DIECIOCHO DE TANDIL S. R. L. CMA 3-11-26.pdf",
+    "sha256": "c5f3d0f412eaf5a345eef82980510dcc9fd110b611c523b42c3ed287679bbdf9",
+    "expected": null,
+    "match": null,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1Dwneu3jXXV1Hk0TufnAXqOkXlvsXsRB2.pdf"
+  },
+  {
+    "id": "1iICrRtOg39xtLPJA8WegFxEl7ajO0S3A",
+    "name": "Ordenes de Pago DISTRIBUIDORA ESPORA SRL CMA 3-11-26.pdf",
+    "sha256": "00661d251ab0619bf02408034bc895a952030589efcc93ade9c88bf7e316a4db",
+    "expected": null,
+    "match": null,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1iICrRtOg39xtLPJA8WegFxEl7ajO0S3A.pdf"
+  },
+  {
+    "id": "1r02diEP3BHwdCGl8CBkYfJUkfilXMURX",
+    "name": "RET HyF Distribuciones MAS METROS CATAMARCA S.R.L.-FCVTA-A-5-63408.pdf",
+    "sha256": "dc2ea0e06906f393bfa490d7e7f9e76297267d6c5dad875c67f80f74dcfb2a9f",
+    "expected": "dc2ea0e06906f393bfa490d7e7f9e76297267d6c5dad875c67f80f74dcfb2a9f",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1r02diEP3BHwdCGl8CBkYfJUkfilXMURX.pdf"
+  },
+  {
+    "id": "12UF6TAenAEwVm6ZYKixVI_0GoyyxmkBs",
+    "name": "PHOTO-2026-10-29-10-50-10.jpg",
+    "sha256": "efa1df788fc427987c05f85d9029a9dc2018e5ce2eee3d189a0fcc721abafa95",
+    "expected": "efa1df788fc427987c05f85d9029a9dc2018e5ce2eee3d189a0fcc721abafa95",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\12UF6TAenAEwVm6ZYKixVI_0GoyyxmkBs.jpg"
+  },
+  {
+    "id": "1EYTwttr91yoLEa32DIkZlaje5CHEXaoh",
+    "name": "Pagos efectuados_20261028_104009.pdf",
+    "sha256": "42279c180914fcf5e7ed733812daeab6aa8b573624741469678e80fcd8ccfee4",
+    "expected": "42279c180914fcf5e7ed733812daeab6aa8b573624741469678e80fcd8ccfee4",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1EYTwttr91yoLEa32DIkZlaje5CHEXaoh.pdf"
+  },
+  {
+    "id": "1nhySPxlwiO0Ht7Ft4wUWESEdiXaDltFj",
+    "name": "PHOTO-2026-10-28-12-52-45.jpg",
+    "sha256": "0fd542ebec6f55d6a622a79e5192b99883848e8f9c706c8cbc77ccc06ea0b771",
+    "expected": "0fd542ebec6f55d6a622a79e5192b99883848e8f9c706c8cbc77ccc06ea0b771",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1nhySPxlwiO0Ht7Ft4wUWESEdiXaDltFj.jpg"
+  },
+  {
+    "id": "1ITnCfnrH4xamOVhowHLuACUxJkrpVSlW",
+    "name": "PHOTO-2026-10-28-12-52-45.jpg",
+    "sha256": "efbfbbb082141d3de2408a5cff2aa9d69b6d0a08da7efffa492c09a12e0f1085",
+    "expected": "efbfbbb082141d3de2408a5cff2aa9d69b6d0a08da7efffa492c09a12e0f1085",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1ITnCfnrH4xamOVhowHLuACUxJkrpVSlW.jpg"
+  },
+  {
+    "id": "17uy9_0h6cCxmmfBHis3M5vZn7hBfj434",
+    "name": "PHOTO-2026-10-28-12-52-45.jpg",
+    "sha256": "e5b9821645e7508e6b07191634d9286847c3e416e262709b695668ae0d2a862c",
+    "expected": "e5b9821645e7508e6b07191634d9286847c3e416e262709b695668ae0d2a862c",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\17uy9_0h6cCxmmfBHis3M5vZn7hBfj434.jpg"
+  },
+  {
+    "id": "1RT-fFGtfbW-Hc0o6DgUaiVC0XgK1-Ssg",
+    "name": "Detalles_operacion_nroLRAT8nF900.pdf",
+    "sha256": "960b657e4227afc97fd7ca3b435396f900c1941cbb37ba36ce085dcb145f440f",
+    "expected": "960b657e4227afc97fd7ca3b435396f900c1941cbb37ba36ce085dcb145f440f",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1RT-fFGtfbW-Hc0o6DgUaiVC0XgK1-Ssg.pdf"
+  },
+  {
+    "id": "1DYCDdPvvij5cshT8jb3Zy6AvY8xpBvkK",
+    "name": "PHOTO-2026-10-26-17-37-42.jpg",
+    "sha256": "323f760b5a74f01af81ab23dc0227984009680f4ede8c0372ccf735f175e5b1a",
+    "expected": "323f760b5a74f01af81ab23dc0227984009680f4ede8c0372ccf735f175e5b1a",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1DYCDdPvvij5cshT8jb3Zy6AvY8xpBvkK.jpg"
+  },
+  {
+    "id": "1-QH871Tu3Yv681jFlSj0RdtvglJuT-8G",
+    "name": "PHOTO-2026-10-27-16-13-26.jpg",
+    "sha256": "39993f71e488685f7ec0915e554fe63d7b81b7956eac37af0fdad16d48633194",
+    "expected": "39993f71e488685f7ec0915e554fe63d7b81b7956eac37af0fdad16d48633194",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1-QH871Tu3Yv681jFlSj0RdtvglJuT-8G.jpg"
+  },
+  {
+    "id": "1OuVcZQ4wgbPib2tCCLTfn_ToSrEJ0r83",
+    "name": "CHEQUES ALIMENTARIA HYF.xlsm",
+    "sha256": "0bf477e37cd6f8b8fb882f382774ab47e4a12e08e97c9587655e0d440824020d",
+    "expected": "0bf477e37cd6f8b8fb882f382774ab47e4a12e08e97c9587655e0d440824020d",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1OuVcZQ4wgbPib2tCCLTfn_ToSrEJ0r83.xlsm"
+  },
+  {
+    "id": "1HX61iHS0FnDYudEsnOYMGL7yU4pYFFbk",
+    "name": "CHEQUES ESPORA ALIMENTARIA.xlsm",
+    "sha256": "86c80701f8c043a5fe7b8653eb5135687e9fe9ee6a3ea39882570fdd850eeb59",
+    "expected": "86c80701f8c043a5fe7b8653eb5135687e9fe9ee6a3ea39882570fdd850eeb59",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1HX61iHS0FnDYudEsnOYMGL7yU4pYFFbk.xlsm"
+  },
+  {
+    "id": "1Zy_ROet8GV2wmUF_XvfONcQPSByWClMb",
+    "name": "PHOTO-2026-10-26-17-37-41.jpg",
+    "sha256": "9efa74728a4018f060a5d4c916ab4a1fcd9b4f3d7d196699c4d53a68d78c26d3",
+    "expected": "9efa74728a4018f060a5d4c916ab4a1fcd9b4f3d7d196699c4d53a68d78c26d3",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1Zy_ROet8GV2wmUF_XvfONcQPSByWClMb.jpg"
+  },
+  {
+    "id": "1pVS0JlxYXOOC0E-p68EyQGBc5CNWD8bH",
+    "name": "PHOTO-2026-10-27-10-18-29.jpg",
+    "sha256": "1fc548db6e0b3abdca82ad2d3197a5cd10ab2431b05a5caff35b3059fced44f4",
+    "expected": "1fc548db6e0b3abdca82ad2d3197a5cd10ab2431b05a5caff35b3059fced44f4",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1pVS0JlxYXOOC0E-p68EyQGBc5CNWD8bH.jpg"
+  },
+  {
+    "id": "1ISc0DxhusjaTK-AdKdvbhtw7bxgFBXss",
+    "name": "PHOTO-2026-10-26-17-37-08.jpg",
+    "sha256": "26199260043f46a74a69815b227a944393ecd50a3cde4da5a7b634dbb0d613c3",
+    "expected": "26199260043f46a74a69815b227a944393ecd50a3cde4da5a7b634dbb0d613c3",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1ISc0DxhusjaTK-AdKdvbhtw7bxgFBXss.jpg"
+  },
+  {
+    "id": "1bOWlrru2UOwDjfUN2mO8VtWeBF-BGAEW",
+    "name": "PHOTO-2026-10-26-17-37-41.jpg",
+    "sha256": "3e05db557894935654760f423582715e5007d4e8b30c7bad7a833daed7e860cf",
+    "expected": "3e05db557894935654760f423582715e5007d4e8b30c7bad7a833daed7e860cf",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1bOWlrru2UOwDjfUN2mO8VtWeBF-BGAEW.jpg"
+  },
+  {
+    "id": "1j3-uY4Bse34eZI_LIWKWf4p-xwC2YlKx",
+    "name": "PHOTO-2026-10-26-17-37-08.jpg",
+    "sha256": "cc2f5bef892c38f6667418c04c354b3ad9b246d9cbb6754a6b7b382c17105ce4",
+    "expected": "cc2f5bef892c38f6667418c04c354b3ad9b246d9cbb6754a6b7b382c17105ce4",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1j3-uY4Bse34eZI_LIWKWf4p-xwC2YlKx.jpg"
+  },
+  {
+    "id": "1OEhWAeOgAhQE4LHDzjWUHMD1UqswI6le",
+    "name": "Ordenes de Pago DISTRIBUIDORA ESPORA SRL CMA 26-10-26.pdf",
+    "sha256": "4984c268165d656de703daf489d2a5e875cf4a7af77cca0450b72c0e9fcfa345",
+    "expected": "4984c268165d656de703daf489d2a5e875cf4a7af77cca0450b72c0e9fcfa345",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1OEhWAeOgAhQE4LHDzjWUHMD1UqswI6le.pdf"
+  },
+  {
+    "id": "15wKWInd5pDXzdg8ubkjxoCpOI10ciVCS",
+    "name": "Ordenes de Pago HYF DISTRIBUCIONES SA CMA 26-10-26.pdf",
+    "sha256": "b1371f3cb605af863a23ccbcc3b43f0c21779e660cd2726ab81efead27ab68fe",
+    "expected": "b1371f3cb605af863a23ccbcc3b43f0c21779e660cd2726ab81efead27ab68fe",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\15wKWInd5pDXzdg8ubkjxoCpOI10ciVCS.pdf"
+  },
+  {
+    "id": "1ybzZgll4YXpzPKkadrBwOrZ1b7U-kths",
+    "name": "OP HYF.pdf",
+    "sha256": "2d544d519dcfa49662008aa6824abef07040a37a80a6863be108596fff6a7b6c",
+    "expected": "2d544d519dcfa49662008aa6824abef07040a37a80a6863be108596fff6a7b6c",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1ybzZgll4YXpzPKkadrBwOrZ1b7U-kths.pdf"
+  },
+  {
+    "id": "1liG41BeZbeyyuJgb2xoKDLY6GH_L_faA",
+    "name": "TT - HYF DISTRIBUCIONES S.A. ECHEQ.pdf",
+    "sha256": "36335aedbf5e68c2291a6d194ee7bd2e7ea48b3f4c441e2eea8244ba0093ef32",
+    "expected": "36335aedbf5e68c2291a6d194ee7bd2e7ea48b3f4c441e2eea8244ba0093ef32",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1liG41BeZbeyyuJgb2xoKDLY6GH_L_faA.pdf"
+  },
+  {
+    "id": "1tQdYAl7PCkBR3Ui6mNqIdFDRUFFeTedc",
+    "name": "Ordenes de Pago DISTRIBUIDORA ESPORA SRL CMA 26-10-26.pdf",
+    "sha256": "4984c268165d656de703daf489d2a5e875cf4a7af77cca0450b72c0e9fcfa345",
+    "expected": "4984c268165d656de703daf489d2a5e875cf4a7af77cca0450b72c0e9fcfa345",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1tQdYAl7PCkBR3Ui6mNqIdFDRUFFeTedc.pdf"
+  },
+  {
+    "id": "1RnWFHuOYyUJYI-xkH7X1iq8tAOxak1FS",
+    "name": "Ordenes de Pago HYF DISTRIBUCIONES SA CMA 26-10-26.pdf",
+    "sha256": "b1371f3cb605af863a23ccbcc3b43f0c21779e660cd2726ab81efead27ab68fe",
+    "expected": "b1371f3cb605af863a23ccbcc3b43f0c21779e660cd2726ab81efead27ab68fe",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1RnWFHuOYyUJYI-xkH7X1iq8tAOxak1FS.pdf"
+  },
+  {
+    "id": "1ycf7v8yCYPhtWiSeoCjUHmzXd6YmniFx",
+    "name": "PHOTO-2026-10-26-14-36-15.jpg",
+    "sha256": "d6df985e201f3bb511417cc1e8be10ec547d733c33e1d439fb173ad0dfb75cbf",
+    "expected": "d6df985e201f3bb511417cc1e8be10ec547d733c33e1d439fb173ad0dfb75cbf",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1ycf7v8yCYPhtWiSeoCjUHmzXd6YmniFx.jpg"
+  },
+  {
+    "id": "1cXGLP23ZzVvQrU3C3Mi06JFD1dxIWKsm",
+    "name": "OP HYF.pdf",
+    "sha256": "2d544d519dcfa49662008aa6824abef07040a37a80a6863be108596fff6a7b6c",
+    "expected": "2d544d519dcfa49662008aa6824abef07040a37a80a6863be108596fff6a7b6c",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1cXGLP23ZzVvQrU3C3Mi06JFD1dxIWKsm.pdf"
+  },
+  {
+    "id": "1Gmwh_8fy7QHaLYD9unakCVe0_jsdN_Dw",
+    "name": "TT - HYF DISTRIBUCIONES S.A. ECHEQ.pdf",
+    "sha256": "36335aedbf5e68c2291a6d194ee7bd2e7ea48b3f4c441e2eea8244ba0093ef32",
+    "expected": "36335aedbf5e68c2291a6d194ee7bd2e7ea48b3f4c441e2eea8244ba0093ef32",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1Gmwh_8fy7QHaLYD9unakCVe0_jsdN_Dw.pdf"
+  },
+  {
+    "id": "1wHv4YGHrZUPyO-yA6TEbGJtSPv_2U9rG",
+    "name": "MAGTIK- DIST. ESPORA- O.PAGO 22-10.pdf",
+    "sha256": "dd69b30763927dd2956ba8db0e4e862f52e08b1a3c9d9e3553ab46f1a63eef23",
+    "expected": "dd69b30763927dd2956ba8db0e4e862f52e08b1a3c9d9e3553ab46f1a63eef23",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1wHv4YGHrZUPyO-yA6TEbGJtSPv_2U9rG.pdf"
+  },
+  {
+    "id": "19fxTCURxCmPm0-FtQzDBdy22scuLSKaz",
+    "name": "MAGTIK- DIST. ESPORA- COMP RET  GCIAS PAGO 22-10.pdf",
+    "sha256": "8ee92b3803fa1bd08fe917fff9b20da49d8ab8bc19a830a39d3b4f3a86c32030",
+    "expected": "8ee92b3803fa1bd08fe917fff9b20da49d8ab8bc19a830a39d3b4f3a86c32030",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\19fxTCURxCmPm0-FtQzDBdy22scuLSKaz.pdf"
+  },
+  {
+    "id": "15bB9yxBFflN4DbcVFI5dCULoKBwLITHt",
+    "name": "PHOTO-2026-10-16-13-14-14.jpg",
+    "sha256": "eb4d6ce4e63ab0ca51352aea05a363473f52d59cc6910b73fcaeb1a1ec34d68e",
+    "expected": "eb4d6ce4e63ab0ca51352aea05a363473f52d59cc6910b73fcaeb1a1ec34d68e",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\15bB9yxBFflN4DbcVFI5dCULoKBwLITHt.jpg"
+  },
+  {
+    "id": "1twI6mJOm-IpjmutwawSoWCkCXabzXYUO",
+    "name": "A_El_Faro_Dieciocho_De_Tandil_OP_20261016.pdf",
+    "sha256": "bd63316df279105ee3c083b2f94f41d2a64df7f9b24ccec063606fdd94894e73",
+    "expected": "bd63316df279105ee3c083b2f94f41d2a64df7f9b24ccec063606fdd94894e73",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1twI6mJOm-IpjmutwawSoWCkCXabzXYUO.pdf"
+  },
+  {
+    "id": "1drScdogQiMPKcw4969NjSEncwHQ450aw",
+    "name": "30711398356_LRA8Dha476_2.pdf.pdf",
+    "sha256": "87f58b3698425d36ec6e445ac70b0b493c77dd4c565b0c14d41f49c730525a63",
+    "expected": "87f58b3698425d36ec6e445ac70b0b493c77dd4c565b0c14d41f49c730525a63",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1drScdogQiMPKcw4969NjSEncwHQ450aw.pdf"
+  },
+  {
+    "id": "1XAZgT-H2bFQhYMr-t7d92VdplwCR_53W",
+    "name": "PHOTO-2026-11-26-19-56-11.jpg",
+    "sha256": "a8efc6eaaf03a486bb0dc8b4fc1146884e88d6fbd3cd1a36edfe95adb9a96940",
+    "expected": "a8efc6eaaf03a486bb0dc8b4fc1146884e88d6fbd3cd1a36edfe95adb9a96940",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1XAZgT-H2bFQhYMr-t7d92VdplwCR_53W.jpg"
+  },
+  {
+    "id": "1N0GMS8U-TAccmR992WsXnSDUDT6dPXaI",
+    "name": "PHOTO-2026-11-26-19-56-11.jpg",
+    "sha256": "fec145a0e0839e452975968e0838d52cbc479bc03ec2c9ef44f3f62b987b8b2e",
+    "expected": "fec145a0e0839e452975968e0838d52cbc479bc03ec2c9ef44f3f62b987b8b2e",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1N0GMS8U-TAccmR992WsXnSDUDT6dPXaI.jpg"
+  },
+  {
+    "id": "16AAqbE4cXgluAg-GA78BV2nM-5lKe0sj",
+    "name": "PHOTO-2026-11-26-19-56-10.jpg",
+    "sha256": "a66e74dc5a02dc4a6c83367874090d510df53e2e8f6dae4f95b54b6da9078013",
+    "expected": "a66e74dc5a02dc4a6c83367874090d510df53e2e8f6dae4f95b54b6da9078013",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\16AAqbE4cXgluAg-GA78BV2nM-5lKe0sj.jpg"
+  },
+  {
+    "id": "1hg2DPzI6zAIy8iV6cujcyGPYdaPHfGIs",
+    "name": "PHOTO-2026-11-26-09-48-22.jpg",
+    "sha256": "d5bbe1db51e583a796fd15e58bfd79a287ab670f9a3bc855ca80240aa47e1c6b",
+    "expected": "d5bbe1db51e583a796fd15e58bfd79a287ab670f9a3bc855ca80240aa47e1c6b",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1hg2DPzI6zAIy8iV6cujcyGPYdaPHfGIs.jpg"
+  },
+  {
+    "id": "1xPXNHrDGi1S1C_jgpVz6_Yv9N-Bxu5Ew",
+    "name": "Certificados de retencio\u0301n - Pago N\u00b0 C-0401-00011328.pdf",
+    "sha256": "d957327241d2d71fb34621b2268f2fbf00627d2b02b817d44c02749311df4413",
+    "expected": "d957327241d2d71fb34621b2268f2fbf00627d2b02b817d44c02749311df4413",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1xPXNHrDGi1S1C_jgpVz6_Yv9N-Bxu5Ew.pdf"
+  },
+  {
+    "id": "13Aq8NrAA1JMMtaKIi-DzVZ-1KDMkfZ3X",
+    "name": "Certificado de retencio\u0301n - Pago N\u00b0 C-0401-00011330.pdf",
+    "sha256": "afef6bfc8a20826ee61c19d97ba1f9c66bf0bf97405b408347c6a3a65a3c538c",
+    "expected": "afef6bfc8a20826ee61c19d97ba1f9c66bf0bf97405b408347c6a3a65a3c538c",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\13Aq8NrAA1JMMtaKIi-DzVZ-1KDMkfZ3X.pdf"
+  },
+  {
+    "id": "13ZlhsyyPmI5wKFV6jZ_EOsTPYuV_SFXT",
+    "name": "Certificado de retencio\u0301n - Pago N\u00b0 C-0401-00011325.pdf",
+    "sha256": "ee705cb1010f42dd041ff9541188402e6df7fae2f65cc7c67bc692f4245a2239",
+    "expected": "ee705cb1010f42dd041ff9541188402e6df7fae2f65cc7c67bc692f4245a2239",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\13ZlhsyyPmI5wKFV6jZ_EOsTPYuV_SFXT.pdf"
+  },
+  {
+    "id": "1-LTPZYsr14iXa9GOWA7NDx_rcHm1J_Bu",
+    "name": "OP 126 DISTRIBUIDORA ESPORA SRL FC VARIAS OCT.pdf",
+    "sha256": "63541d6c67b579a57987862fc6af5b4f509f9a94fef7694ce5b4ce00ce812f18",
+    "expected": "63541d6c67b579a57987862fc6af5b4f509f9a94fef7694ce5b4ce00ce812f18",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1-LTPZYsr14iXa9GOWA7NDx_rcHm1J_Bu.pdf"
+  },
+  {
+    "id": "1fE1rIrQS8A1aa3-zGpYnAqwDZXXNc6ru",
+    "name": "ORDEN_DE_PAGO_13540.pdf",
+    "sha256": "03bd7dffc4b9136ec706f12c1a6eaea00ff9b8bd44f4e82c1031c972bf0fed6e",
+    "expected": "03bd7dffc4b9136ec706f12c1a6eaea00ff9b8bd44f4e82c1031c972bf0fed6e",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1fE1rIrQS8A1aa3-zGpYnAqwDZXXNc6ru.pdf"
+  },
+  {
+    "id": "1chbK0SCEuNNNUePLcNwK5pnVRJBZgfEX",
+    "name": "ORDEN_DE_PAGO_13539.pdf",
+    "sha256": "4b81d1b5a3ef838b19e74c5b6b4e8cc4dfd8c4baa9149ed09214d7ff7612109a",
+    "expected": "4b81d1b5a3ef838b19e74c5b6b4e8cc4dfd8c4baa9149ed09214d7ff7612109a",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1chbK0SCEuNNNUePLcNwK5pnVRJBZgfEX.pdf"
+  },
+  {
+    "id": "1snfgK2NlXmkzfYD-8A6Ze3DtTpKoIxoe",
+    "name": "PHOTO-2026-11-22-19-11-15.jpg",
+    "sha256": "83c78ad5e998f507c953bff2cac1c5144fa7b90dd2d3013750006e3fff5b2431",
+    "expected": "83c78ad5e998f507c953bff2cac1c5144fa7b90dd2d3013750006e3fff5b2431",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1snfgK2NlXmkzfYD-8A6Ze3DtTpKoIxoe.jpg"
+  },
+  {
+    "id": "1bxqjBamo6m4liIR6O9l9IjWnL6xt4JMY",
+    "name": "PHOTO-2026-11-22-19-09-22.jpg",
+    "sha256": "66823c19e513988a05229505936747e89de182d60f95c5a4050e379c3d60b25d",
+    "expected": "66823c19e513988a05229505936747e89de182d60f95c5a4050e379c3d60b25d",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1bxqjBamo6m4liIR6O9l9IjWnL6xt4JMY.jpg"
+  },
+  {
+    "id": "1jg56i4bcN6whHqeuY7pA__GrmLfjNDHP",
+    "name": "PHOTO-2026-11-22-19-10-12.jpg",
+    "sha256": "69f237f235359c392264022b13189dd6a19d8375dc71b541986e3721c6e9eca9",
+    "expected": "69f237f235359c392264022b13189dd6a19d8375dc71b541986e3721c6e9eca9",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1jg56i4bcN6whHqeuY7pA__GrmLfjNDHP.jpg"
+  },
+  {
+    "id": "1vhEvkxrK4-x1UIyuMVAmONtqX2XnQSPZ",
+    "name": "PHOTO-2026-11-20-17-26-38.jpg",
+    "sha256": "2c1c420962d9d49f50a2d0837801a4fab7c1ae450c567757b73d7b177681915a",
+    "expected": "2c1c420962d9d49f50a2d0837801a4fab7c1ae450c567757b73d7b177681915a",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1vhEvkxrK4-x1UIyuMVAmONtqX2XnQSPZ.jpg"
+  },
+  {
+    "id": "1g5u_z5NL5_7Eat-CQQ2fwfc8kuDFpcyJ",
+    "name": "PHOTO-2026-11-20-16-37-52.jpg",
+    "sha256": "4e03c654ecac9b2e962c3246bb3aaf63e184bebbc3c700c58cbc90f842450413",
+    "expected": "4e03c654ecac9b2e962c3246bb3aaf63e184bebbc3c700c58cbc90f842450413",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1g5u_z5NL5_7Eat-CQQ2fwfc8kuDFpcyJ.jpg"
+  },
+  {
+    "id": "1EgP0NwBc5LtL7u4TLbVOS2WO0izFYarw",
+    "name": "ESPORA_OP_0202600001310.pdf",
+    "sha256": "07acd19d659dd9b9621ede28b90c409d7462768ced08ae13fe1692164ad54207",
+    "expected": "07acd19d659dd9b9621ede28b90c409d7462768ced08ae13fe1692164ad54207",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1EgP0NwBc5LtL7u4TLbVOS2WO0izFYarw.pdf"
+  },
+  {
+    "id": "1K6L5D8cyQx-MDUia4_ncG6pp8tsSJ-Ae",
+    "name": "certret mc espora 112026.pdf",
+    "sha256": "c65010dea88f3db81f02b1664dd49535b790ecdafd7c5f51e26d5e2b650bb772",
+    "expected": "c65010dea88f3db81f02b1664dd49535b790ecdafd7c5f51e26d5e2b650bb772",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1K6L5D8cyQx-MDUia4_ncG6pp8tsSJ-Ae.pdf"
+  },
+  {
+    "id": "104aGPZkDcEwi4oskncxqW9VfrHpAgsQO",
+    "name": "PHOTO-2026-11-20-16-36-38.jpg",
+    "sha256": "bceaa9efc2934fb8f68ab091f5f5932aa748a52ad14f50ff2acb70c0e3704287",
+    "expected": "bceaa9efc2934fb8f68ab091f5f5932aa748a52ad14f50ff2acb70c0e3704287",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\104aGPZkDcEwi4oskncxqW9VfrHpAgsQO.jpg"
+  },
+  {
+    "id": "1FUiJdKnjSFrSDroDNZQnfLNEkPaJaZXD",
+    "name": "PHOTO-2026-11-20-16-35-47.jpg",
+    "sha256": "10dfbceca8b6c00181e83780c315061d6dfba61346471123a4640889e4f1b23b",
+    "expected": "10dfbceca8b6c00181e83780c315061d6dfba61346471123a4640889e4f1b23b",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1FUiJdKnjSFrSDroDNZQnfLNEkPaJaZXD.jpg"
+  },
+  {
+    "id": "1fq8QS55UX94o_7PX5m4Yfb2ekupqTHmw",
+    "name": "certret mp espora 112026.pdf",
+    "sha256": "762266fe422ec65cc7c21ce1a282c23ad5dac9a951d2a68af5300d94be44504e",
+    "expected": "762266fe422ec65cc7c21ce1a282c23ad5dac9a951d2a68af5300d94be44504e",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1fq8QS55UX94o_7PX5m4Yfb2ekupqTHmw.pdf"
+  },
+  {
+    "id": "1tWcgOSOEi24Z4v5T71dmHBYJJxTQmeHA",
+    "name": "certret espora cemair 112026.pdf",
+    "sha256": "756ba34adb5f06cd6352f2b3aa926276450a4f1e914346c5b7df58f24093e245",
+    "expected": "756ba34adb5f06cd6352f2b3aa926276450a4f1e914346c5b7df58f24093e245",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1tWcgOSOEi24Z4v5T71dmHBYJJxTQmeHA.pdf"
+  },
+  {
+    "id": "18km5ufebknGG3_VJXb1CIIhjN1tDkwKQ",
+    "name": "ESPORA_202611_0248.pdf",
+    "sha256": "f956618f6b4571d4d1faae4732408f1d24e7337632bb3cfb65efdfa7be34c222",
+    "expected": "f956618f6b4571d4d1faae4732408f1d24e7337632bb3cfb65efdfa7be34c222",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\18km5ufebknGG3_VJXb1CIIhjN1tDkwKQ.pdf"
+  },
+  {
+    "id": "1jDLIiDWkm33yekvbpUS1C11hPKyWikuV",
+    "name": "PHOTO-2026-11-20-11-08-08.jpg",
+    "sha256": "bdd3d34c0ebaa300d0d7c4277646d31453dabbc165727d9c4960af9fcc989d47",
+    "expected": "bdd3d34c0ebaa300d0d7c4277646d31453dabbc165727d9c4960af9fcc989d47",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1jDLIiDWkm33yekvbpUS1C11hPKyWikuV.jpg"
+  },
+  {
+    "id": "1NO7GULB0RNcpfLqepTRa9N0TfumT3vg-",
+    "name": "O_P_0000000051253 (2).pdf",
+    "sha256": "c3d3c63cb904ff5b70d7adb14fca27fdd0cfd17f12ac57b3356dddeb0ef76cfb",
+    "expected": "c3d3c63cb904ff5b70d7adb14fca27fdd0cfd17f12ac57b3356dddeb0ef76cfb",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1NO7GULB0RNcpfLqepTRa9N0TfumT3vg-.pdf"
+  },
+  {
+    "id": "1QTXZcqnjyh-GMNPGOkl0UThRdLPMD5Xa",
+    "name": "O_P_0000000051253_G00019693.pdf",
+    "sha256": "343627c8032dbd650791a750dcd6188ef76de6b982b1ac30414d9d439a4a503c",
+    "expected": "343627c8032dbd650791a750dcd6188ef76de6b982b1ac30414d9d439a4a503c",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1QTXZcqnjyh-GMNPGOkl0UThRdLPMD5Xa.pdf"
+  },
+  {
+    "id": "17lFj_WJTVuweWFzY7IIA8ltV6uBkIWJP",
+    "name": "PHOTO-2026-11-19-15-28-21.jpg",
+    "sha256": "2ebf0ab856213163e8ffe1f9f244795f629a742afe49853c8dd529e764cec5f5",
+    "expected": "2ebf0ab856213163e8ffe1f9f244795f629a742afe49853c8dd529e764cec5f5",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\17lFj_WJTVuweWFzY7IIA8ltV6uBkIWJP.jpg"
+  },
+  {
+    "id": "1FPoSVPVH5BRNLQu9zIpz0B6hPRGm_IUB",
+    "name": "PHOTO-2026-11-19-15-23-07.jpg",
+    "sha256": "912e509f33e4523cb3d97d350c3279a13286a261b5fd04f15fbd47f06eb6b071",
+    "expected": "912e509f33e4523cb3d97d350c3279a13286a261b5fd04f15fbd47f06eb6b071",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1FPoSVPVH5BRNLQu9zIpz0B6hPRGm_IUB.jpg"
+  },
+  {
+    "id": "1Hwhgf1YWNKp0UCAzQ-LssoZq6mvPn1bZ",
+    "name": "PHOTO-2026-11-19-15-34-20.jpg",
+    "sha256": "6a3cf4f4dc168e8979c346e9cb27bfb6ebe5800670367a15db181c9e5bc0180e",
+    "expected": "6a3cf4f4dc168e8979c346e9cb27bfb6ebe5800670367a15db181c9e5bc0180e",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1Hwhgf1YWNKp0UCAzQ-LssoZq6mvPn1bZ.jpg"
+  },
+  {
+    "id": "1lB6N-PvTJOZivCSoTxEU-IfToDJaefNF",
+    "name": "Retenciones - Pago N\u00b0 C-0401-00011320.pdf",
+    "sha256": "b7a58c4205c9ab9ec6c9a75fc0a92d001e85e2b78f782be61ec1e460e5307707",
+    "expected": "b7a58c4205c9ab9ec6c9a75fc0a92d001e85e2b78f782be61ec1e460e5307707",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1lB6N-PvTJOZivCSoTxEU-IfToDJaefNF.pdf"
+  },
+  {
+    "id": "1gzr6v4hAAh_zSRd0n69pyB8dVkw7d7N0",
+    "name": "HYF DISTRIBUCIONES SA RET GCIAS ECHEQ 27.11.pdf",
+    "sha256": "054065aa6a78926aa3fd518c47bd8cc496306edae19d42a696115ebb02996f93",
+    "expected": "054065aa6a78926aa3fd518c47bd8cc496306edae19d42a696115ebb02996f93",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1gzr6v4hAAh_zSRd0n69pyB8dVkw7d7N0.pdf"
+  },
+  {
+    "id": "1TTY81qdydK1KWOCf90WeGV2ocspnpaWi",
+    "name": "DISTRIBUIDORA ESPORA SRL OP CMF ECHEQ 25.11.26.pdf",
+    "sha256": "0a1d6fa5411be49ea5fcc9c820330365abf2138fb0bcebdf8b98297fa516a775",
+    "expected": "0a1d6fa5411be49ea5fcc9c820330365abf2138fb0bcebdf8b98297fa516a775",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1TTY81qdydK1KWOCf90WeGV2ocspnpaWi.pdf"
+  },
+  {
+    "id": "1mDhwORWxFRLnBzg2lmyeCscdZiHef0O7",
+    "name": "HYF DISTRIBUCIONES SA OP CMF ECHEQ 27.11.pdf",
+    "sha256": "b3c46754d7e1a867e93023d3efa8b59fc778fbd3aeb807a501cb6716517820ba",
+    "expected": "b3c46754d7e1a867e93023d3efa8b59fc778fbd3aeb807a501cb6716517820ba",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1mDhwORWxFRLnBzg2lmyeCscdZiHef0O7.pdf"
+  },
+  {
+    "id": "18iOyJmxT1pCTrS2u7A5SEtYySM7JVUUa",
+    "name": "certret mc hyf 112026.pdf",
+    "sha256": "0192b009a512c687873ec8502249d625bbf75b0b0e604dca303ba44688adfaf6",
+    "expected": "0192b009a512c687873ec8502249d625bbf75b0b0e604dca303ba44688adfaf6",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\18iOyJmxT1pCTrS2u7A5SEtYySM7JVUUa.pdf"
+  },
+  {
+    "id": "1HpsJQC9WQCSKVpV1V41M-kmqLukcLCEc",
+    "name": "certret mp hyf 112026.pdf",
+    "sha256": "9792b060f35cd1eedfbd7ae43ffd82681fca4e2b9fe07de9f4ae282dd94576c2",
+    "expected": "9792b060f35cd1eedfbd7ae43ffd82681fca4e2b9fe07de9f4ae282dd94576c2",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1HpsJQC9WQCSKVpV1V41M-kmqLukcLCEc.pdf"
+  },
+  {
+    "id": "1wkX7wFlw9MHdbAc77CJI1hlXOx-iuhij",
+    "name": "PAGO EL FARO DIECHIOCHO ECHEQ.pdf",
+    "sha256": "0ce903f75b5bfda0ee91b61a5c997753e67242fefa9a2cf2a82df761aabae26b",
+    "expected": "0ce903f75b5bfda0ee91b61a5c997753e67242fefa9a2cf2a82df761aabae26b",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1wkX7wFlw9MHdbAc77CJI1hlXOx-iuhij.pdf"
+  },
+  {
+    "id": "11ClyIiFK3vB7MfmlmYoVLDY7u4rHwEo1",
+    "name": "DISTRIBUIDORA ESPORA SRL RET GCIAS ECHEQ 25.11.26.pdf",
+    "sha256": "e68360e2d72801c2108e9177309388b4dcc259be09200cf3cb89a40dd4e1c98b",
+    "expected": "e68360e2d72801c2108e9177309388b4dcc259be09200cf3cb89a40dd4e1c98b",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\11ClyIiFK3vB7MfmlmYoVLDY7u4rHwEo1.pdf"
+  },
+  {
+    "id": "1KUeuW0J5zw2ZRD6P9ve-1VwzlZHnZqBr",
+    "name": "19112026_emitir_echeq.pdf",
+    "sha256": "ee769b032453a9f7afdc0cfc8c398322fdc4190136e358d15892a4099e3129e2",
+    "expected": "ee769b032453a9f7afdc0cfc8c398322fdc4190136e358d15892a4099e3129e2",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1KUeuW0J5zw2ZRD6P9ve-1VwzlZHnZqBr.pdf"
+  },
+  {
+    "id": "1Hr5VZ29zViAqOCoALkTIcc29X2Zk4BAl",
+    "name": "comprobante50057218019261119.pdf",
+    "sha256": "206f2b6e429f82d6ac8e70d5464377f04972f301a1c89f8182d7dc5b1884f49a",
+    "expected": "206f2b6e429f82d6ac8e70d5464377f04972f301a1c89f8182d7dc5b1884f49a",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1Hr5VZ29zViAqOCoALkTIcc29X2Zk4BAl.pdf"
+  },
+  {
+    "id": "1w2c1-NpHMVtpFS5NYl2x8K1zKDPURl1E",
+    "name": "certret cemair h yf 112026.pdf",
+    "sha256": "933ac1c0628a8a4d61140d67c7578f2a0dd0bee4376222a4c5372d89de0e262f",
+    "expected": "933ac1c0628a8a4d61140d67c7578f2a0dd0bee4376222a4c5372d89de0e262f",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1w2c1-NpHMVtpFS5NYl2x8K1zKDPURl1E.pdf"
+  },
+  {
+    "id": "1yvYtbfITv8F-gyFbsDkVsYvELRzuP37m",
+    "name": "PHOTO-2026-11-18-15-10-08.jpg",
+    "sha256": "fa075615ad7aaf2275b14ff439c561a2acfecd0d1f27382513273e7ba590e374",
+    "expected": "fa075615ad7aaf2275b14ff439c561a2acfecd0d1f27382513273e7ba590e374",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1yvYtbfITv8F-gyFbsDkVsYvELRzuP37m.jpg"
+  },
+  {
+    "id": "1trwrRBcknZjkSuQZBVl3Q-7j-rdTALcg",
+    "name": "PHOTO-2026-11-18-15-10-08.jpg",
+    "sha256": "76a83c0861c16854529ffc4e6a9f84433107bdb7eea30ac17ad4cdb632b34c1e",
+    "expected": "76a83c0861c16854529ffc4e6a9f84433107bdb7eea30ac17ad4cdb632b34c1e",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1trwrRBcknZjkSuQZBVl3Q-7j-rdTALcg.jpg"
+  },
+  {
+    "id": "1bi0Ei0istIHn1CghQlBx8wjjGOr-mYD0",
+    "name": "PHOTO-2026-11-18-15-10-08.jpg",
+    "sha256": "2a89d8a5eaf15315bce113cc42ef9de8cd89e09bc38452bd1df3f0b320c749b7",
+    "expected": "2a89d8a5eaf15315bce113cc42ef9de8cd89e09bc38452bd1df3f0b320c749b7",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1bi0Ei0istIHn1CghQlBx8wjjGOr-mYD0.jpg"
+  },
+  {
+    "id": "19eHBEc-0XPBXuVxYwRO38_YkahFLDS6j",
+    "name": "PHOTO-2026-11-18-15-10-07.jpg",
+    "sha256": "9b5933e1afdea6d0f017196744011702a5b102ac0dd38aa90bb3ec45e3776e9e",
+    "expected": "9b5933e1afdea6d0f017196744011702a5b102ac0dd38aa90bb3ec45e3776e9e",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\19eHBEc-0XPBXuVxYwRO38_YkahFLDS6j.jpg"
+  },
+  {
+    "id": "1e8rFpyXKBqUTPLc7mxwO69XaVVcy7aLJ",
+    "name": "PHOTO-2026-11-18-15-10-07.jpg",
+    "sha256": "8ddcee14af71bf6bc1a57186967035afecc894dd61cbb49e001f07e5e8955ec0",
+    "expected": "8ddcee14af71bf6bc1a57186967035afecc894dd61cbb49e001f07e5e8955ec0",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1e8rFpyXKBqUTPLc7mxwO69XaVVcy7aLJ.jpg"
+  },
+  {
+    "id": "1z5aAZtXXD7HQ4rcTndB8akl7QkLv6KRK",
+    "name": "PHOTO-2026-11-18-15-10-08.jpg",
+    "sha256": "9f7232b046d694ed513a4841ba983e7c9e8e2afa04e5e19ca6960d57129c7752",
+    "expected": "9f7232b046d694ed513a4841ba983e7c9e8e2afa04e5e19ca6960d57129c7752",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1z5aAZtXXD7HQ4rcTndB8akl7QkLv6KRK.jpg"
+  },
+  {
+    "id": "1U7AHtbw-DOVdjQXDmzIdhjKOUSDB9c6k",
+    "name": "PHOTO-2026-11-18-15-07-13.jpg",
+    "sha256": "c97d07abcddf744ea2a7fb7c856ea486cb315d5a76baae9bf20d5ffde607d863",
+    "expected": "c97d07abcddf744ea2a7fb7c856ea486cb315d5a76baae9bf20d5ffde607d863",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1U7AHtbw-DOVdjQXDmzIdhjKOUSDB9c6k.jpg"
+  },
+  {
+    "id": "1vz8XQOQyJtNrlIH31DDPPOMRTILjZEav",
+    "name": "PHOTO-2026-11-18-15-07-13.jpg",
+    "sha256": "a4264b699e54379482bf2b6abe86c84400fcbccfc98a48fea10282ee5a0be24e",
+    "expected": "a4264b699e54379482bf2b6abe86c84400fcbccfc98a48fea10282ee5a0be24e",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1vz8XQOQyJtNrlIH31DDPPOMRTILjZEav.jpg"
+  },
+  {
+    "id": "1uO102NIRiyWxl7TPTFqbDAhmGPok2pwq",
+    "name": "PHOTO-2026-11-18-15-07-13.jpg",
+    "sha256": "0288d357bbec724bf05e1a05b373e7178ed8faef48db17a1869bc96aa4eda566",
+    "expected": "0288d357bbec724bf05e1a05b373e7178ed8faef48db17a1869bc96aa4eda566",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1uO102NIRiyWxl7TPTFqbDAhmGPok2pwq.jpg"
+  },
+  {
+    "id": "1_tRfuEn-SmCdhFriiGwMEpK51oF1drwW",
+    "name": "PHOTO-2026-11-18-15-07-12.jpg",
+    "sha256": "1e4477daf2b85cdc8e16154fc6173ce8c104712da66da8f67baa1fe5d974d3b8",
+    "expected": "1e4477daf2b85cdc8e16154fc6173ce8c104712da66da8f67baa1fe5d974d3b8",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1_tRfuEn-SmCdhFriiGwMEpK51oF1drwW.jpg"
+  },
+  {
+    "id": "1KCfJtu4muk1TEOfAS-g-FDcU8VFFGTRO",
+    "name": "PHOTO-2026-11-18-15-07-12.jpg",
+    "sha256": "b15e52ce0dfb56bf6e43d9d0616d707d82f5e807677a624f6f8fa98ad2310125",
+    "expected": "b15e52ce0dfb56bf6e43d9d0616d707d82f5e807677a624f6f8fa98ad2310125",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1KCfJtu4muk1TEOfAS-g-FDcU8VFFGTRO.jpg"
+  },
+  {
+    "id": "1qCig_VVK7SwqMXRfoMzFj9NCwooWCCf6",
+    "name": "Retencion_IIBB_Arba_2026-00001-00008861.pdf",
+    "sha256": "b44e053b8a8faceea700ddbf9a9a37ef99fa21612d551e313884c58a97663442",
+    "expected": "b44e053b8a8faceea700ddbf9a9a37ef99fa21612d551e313884c58a97663442",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1qCig_VVK7SwqMXRfoMzFj9NCwooWCCf6.pdf"
+  },
+  {
+    "id": "1s5QBxRZ_kVL-oqc3OlISEHftdK6Jp--r",
+    "name": "O_P_0201500033644.pdf",
+    "sha256": "ea6d6ad9fee1ae5c3b94b49cc983e595eb461214bb5b46a8663feb08a2ce46ad",
+    "expected": "ea6d6ad9fee1ae5c3b94b49cc983e595eb461214bb5b46a8663feb08a2ce46ad",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1s5QBxRZ_kVL-oqc3OlISEHftdK6Jp--r.pdf"
+  },
+  {
+    "id": "1bOO4g2u6G1MulwrZKp9YdzaSJQoV0klI",
+    "name": "O_P_0201500033644_G00009380.pdf",
+    "sha256": "d51a3af7015009cdbbae4c0ce2e96ce7895694c7f99df8e8961cafbeaef6ee32",
+    "expected": "d51a3af7015009cdbbae4c0ce2e96ce7895694c7f99df8e8961cafbeaef6ee32",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1bOO4g2u6G1MulwrZKp9YdzaSJQoV0klI.pdf"
+  },
+  {
+    "id": "1iMe25kP7ujFrG4EeyOI0ajgqAIKDEIX-",
+    "name": "PHOTO-2026-11-17-18-48-49.jpg",
+    "sha256": "e4f21aa98467efec70d16a0c74aa82b0baf8fec21d8bb92036f05005fe93a1fe",
+    "expected": "e4f21aa98467efec70d16a0c74aa82b0baf8fec21d8bb92036f05005fe93a1fe",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1iMe25kP7ujFrG4EeyOI0ajgqAIKDEIX-.jpg"
+  },
+  {
+    "id": "1zWBPtOmmAExjpHMzjZ6UUn7JoWV-8Rqd",
+    "name": "Download - 2026-11-17T144816.774.pdf",
+    "sha256": "1e96b096bab99e58df537f5a6dda4544b811ff40f55610d0c8a4d4345c5f86b4",
+    "expected": "1e96b096bab99e58df537f5a6dda4544b811ff40f55610d0c8a4d4345c5f86b4",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1zWBPtOmmAExjpHMzjZ6UUn7JoWV-8Rqd.pdf"
+  },
+  {
+    "id": "1uJszy7T07tjPXn-gjFWonu9vuxnHBzzr",
+    "name": "RET HyF Distribuciones Fc 64361.pdf",
+    "sha256": "93c6c7487e5414d4f82cef2555ba0ce8f76faa72886491257c5405d240bd17ce",
+    "expected": "93c6c7487e5414d4f82cef2555ba0ce8f76faa72886491257c5405d240bd17ce",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1uJszy7T07tjPXn-gjFWonu9vuxnHBzzr.pdf"
+  },
+  {
+    "id": "1FrwyahoctO_zt8N3FidiZ0N1UgKGKyqZ",
+    "name": "Retenciones - Pago N\u00b0 C-0401-00011287.pdf",
+    "sha256": "771baa262544304e356f1bf2343347cae2af2807dc737ae6ba463fc36a909ef0",
+    "expected": "771baa262544304e356f1bf2343347cae2af2807dc737ae6ba463fc36a909ef0",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1FrwyahoctO_zt8N3FidiZ0N1UgKGKyqZ.pdf"
+  },
+  {
+    "id": "1Ud-AI13xTgK9W0KELDJEDdBIf6TC9s75",
+    "name": "Cheque423_HYFDISTRIBUCIONESS.A._33711676789.pdf",
+    "sha256": "1a768df3938f9bf6e7e8c94be85bae0d623c2c8c336d0f1df1b974bdf6e1cfcc",
+    "expected": "1a768df3938f9bf6e7e8c94be85bae0d623c2c8c336d0f1df1b974bdf6e1cfcc",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1Ud-AI13xTgK9W0KELDJEDdBIf6TC9s75.pdf"
+  },
+  {
+    "id": "1py0dmOW5J-74dnmMcatKSyNP1PbB9EF8",
+    "name": "RET HyF Distribuciones Fc 64361.pdf",
+    "sha256": "93c6c7487e5414d4f82cef2555ba0ce8f76faa72886491257c5405d240bd17ce",
+    "expected": "93c6c7487e5414d4f82cef2555ba0ce8f76faa72886491257c5405d240bd17ce",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1py0dmOW5J-74dnmMcatKSyNP1PbB9EF8.pdf"
+  },
+  {
+    "id": "1mZ-s2VgegdYD7fYZls5mpMSP1ntDk85E",
+    "name": "30708609982_CIB_00003458_11-11-2026_DISTRIBUIDORAESPORASRL.pdf",
+    "sha256": "72ad3395afbf01fd79ee00ddbfde131ea475c8b11440a6450f3a8dc7e289b912",
+    "expected": "72ad3395afbf01fd79ee00ddbfde131ea475c8b11440a6450f3a8dc7e289b912",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1mZ-s2VgegdYD7fYZls5mpMSP1ntDk85E.pdf"
+  },
+  {
+    "id": "1cvuooLZ-tNqcuR6nH1u5HgUGg4Uv3pi1",
+    "name": "30708609982_OP_00028084_11-11-2026_DISTRIBUIDORAESPORASRL.pdf",
+    "sha256": "6f933b0ecbf4b8ea5b39900ea57874c73728b9883d37abe8d200b34e75ef64e0",
+    "expected": "6f933b0ecbf4b8ea5b39900ea57874c73728b9883d37abe8d200b34e75ef64e0",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1cvuooLZ-tNqcuR6nH1u5HgUGg4Uv3pi1.pdf"
+  },
+  {
+    "id": "1o9o5ZmiSNMa6lZi8QUERsrQUnpO-tHTj",
+    "name": "30718086481_OP_00028085_11-11-2026_ELFARODIECIOCHODETANDILSRL.pdf",
+    "sha256": "339fee763f217d2210d591d5344c34669a7903dd8512f62d203fffda87050788",
+    "expected": "339fee763f217d2210d591d5344c34669a7903dd8512f62d203fffda87050788",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1o9o5ZmiSNMa6lZi8QUERsrQUnpO-tHTj.pdf"
+  },
+  {
+    "id": "1wkmy9cg-DHENTc517lyKVJ37TL33I1u1",
+    "name": "30718086481_CIB_00003459_11-11-2026_ELFARODIECIOCHODETANDILSRL.pdf",
+    "sha256": "ae0edea8f920d43ca6aa55c12a3fb1b66df85b90c4593024b5e131404751ea90",
+    "expected": "ae0edea8f920d43ca6aa55c12a3fb1b66df85b90c4593024b5e131404751ea90",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1wkmy9cg-DHENTc517lyKVJ37TL33I1u1.pdf"
+  },
+  {
+    "id": "1BX5dTSTA7RjbKxTRJlJGvwvRVGDEK8i0",
+    "name": "cert 2026-000137 - retencion fc distr espora.pdf",
+    "sha256": "6b01cc621995355fb94a3fe7a3bb7e229064137db3f26abf9ce010e409cf474f",
+    "expected": "6b01cc621995355fb94a3fe7a3bb7e229064137db3f26abf9ce010e409cf474f",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1BX5dTSTA7RjbKxTRJlJGvwvRVGDEK8i0.pdf"
+  },
+  {
+    "id": "1E7Y5rnv9mE8LjNe_1i-ulIh5KjSgibK9",
+    "name": "cert 2026-000136 - retencion fc el faro.pdf",
+    "sha256": "2f64db322f6cf701b03c3135f61d7ce50a0cb79215e8d7da4789631ff79aba1a",
+    "expected": "2f64db322f6cf701b03c3135f61d7ce50a0cb79215e8d7da4789631ff79aba1a",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1E7Y5rnv9mE8LjNe_1i-ulIh5KjSgibK9.pdf"
+  },
+  {
+    "id": "1AWZRE0f7kvzcfS0v2ZuWlyXKFP16zuGZ",
+    "name": "ESPORA_OP_0202600001236.pdf",
+    "sha256": "60015f4331f3d945ef124f62ba7073dde718671903d6b6dd00e9299ed7dea8ec",
+    "expected": "60015f4331f3d945ef124f62ba7073dde718671903d6b6dd00e9299ed7dea8ec",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1AWZRE0f7kvzcfS0v2ZuWlyXKFP16zuGZ.pdf"
+  },
+  {
+    "id": "1XIPOidCrfekjXgdVki2danLId514fzFy",
+    "name": "ESPORA_202611_0245.pdf",
+    "sha256": "5f2e523a115ad28b0e862bc85515c1fc09a8e54045651e4937527c3641ec6612",
+    "expected": "5f2e523a115ad28b0e862bc85515c1fc09a8e54045651e4937527c3641ec6612",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1XIPOidCrfekjXgdVki2danLId514fzFy.pdf"
+  },
+  {
+    "id": "1WrS1vnwEdMX6DxskIsFXqdpCNcrP0Lep",
+    "name": "PHOTO-2026-11-13-15-39-39.jpg",
+    "sha256": "8de1afa133dab86bd7c3c089919846f6c658ba0e3b9b07cb9b89e4225eef856a",
+    "expected": "8de1afa133dab86bd7c3c089919846f6c658ba0e3b9b07cb9b89e4225eef856a",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1WrS1vnwEdMX6DxskIsFXqdpCNcrP0Lep.jpg"
+  },
+  {
+    "id": "142F8FVOYgxxz19jR4DM-jXRWJHvrReAl",
+    "name": "PHOTO-2026-11-13-15-39-39.jpg",
+    "sha256": "8841c95b68c90a3cf9c8cd688f2fd20bf8ea1f7d6d276b7daf1895901ce0939e",
+    "expected": "8841c95b68c90a3cf9c8cd688f2fd20bf8ea1f7d6d276b7daf1895901ce0939e",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\142F8FVOYgxxz19jR4DM-jXRWJHvrReAl.jpg"
+  },
+  {
+    "id": "1NesI3vRSG2Py44SblfUXdMScZJSRVUAH",
+    "name": "A_ECHEQ EMITIDO A HYF DISTRIBUCIONES No.259 13.11.26.png",
+    "sha256": "c8d607b32615864ed1384754578e17c09a621cd4f78f1153846096d2b374f690",
+    "expected": "c8d607b32615864ed1384754578e17c09a621cd4f78f1153846096d2b374f690",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1NesI3vRSG2Py44SblfUXdMScZJSRVUAH.png"
+  },
+  {
+    "id": "15HOpcsKxhpC609U7XHIYQKOTnFtgvpty",
+    "name": "A_Distribuidora_Espora_OP_20261113.pdf",
+    "sha256": "30d1f929aa9a13febaada0319914793dc5e7cbcf269ca2a19b6a40603b2c0f72",
+    "expected": "30d1f929aa9a13febaada0319914793dc5e7cbcf269ca2a19b6a40603b2c0f72",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\15HOpcsKxhpC609U7XHIYQKOTnFtgvpty.pdf"
+  },
+  {
+    "id": "1iJr15xJ_ULtRcgS6UwM6ryFYjxg-thVR",
+    "name": "ESPORA_OP_0202600001227.pdf",
+    "sha256": "d9efdd5505ff704469f35814f0e47bb82382241914a7ba1867ee795f374f05c5",
+    "expected": "d9efdd5505ff704469f35814f0e47bb82382241914a7ba1867ee795f374f05c5",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1iJr15xJ_ULtRcgS6UwM6ryFYjxg-thVR.pdf"
+  },
+  {
+    "id": "1sv000cablmLpIhxlTKqA8dJO_iGdI-kJ",
+    "name": "A_Distribuidora_Espora_RG_20261113.pdf",
+    "sha256": "24f0432b2dfa031094fe346c646f9d291361179bbd17f99d0096327b787a3fc9",
+    "expected": "24f0432b2dfa031094fe346c646f9d291361179bbd17f99d0096327b787a3fc9",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1sv000cablmLpIhxlTKqA8dJO_iGdI-kJ.pdf"
+  },
+  {
+    "id": "1PjbcBaaxIbht8HlACFJOnS0fB4Y99I7L",
+    "name": "HyF_202611_0243.pdf",
+    "sha256": "b8fea2bcc059e8ab99f75184273437933fef5d76abb213475ddf172413c907d5",
+    "expected": "b8fea2bcc059e8ab99f75184273437933fef5d76abb213475ddf172413c907d5",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1PjbcBaaxIbht8HlACFJOnS0fB4Y99I7L.pdf"
+  },
+  {
+    "id": "1t77wbo0lgHiZyGMUpl5a_2de_ZmbCD7e",
+    "name": "A_ECHEQ EMITIDO A DISTRIBUIDORA ESPORA SRL No. 258 13.11.26.png",
+    "sha256": "2271aa6b8106caf2154c8bd88cafe60cbec90325a4d423a7e6bc2800320098b7",
+    "expected": "2271aa6b8106caf2154c8bd88cafe60cbec90325a4d423a7e6bc2800320098b7",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1t77wbo0lgHiZyGMUpl5a_2de_ZmbCD7e.png"
+  },
+  {
+    "id": "1iEmx0E_Qdi8IZ9BvnHom5_pdlsxijwDr",
+    "name": "A_HYF_Distribuciones_RG_20261113.pdf",
+    "sha256": "469a6cdb2da83b531457e1f2cbb91397bac358c1ffad98aa739f3a47febc4554",
+    "expected": "469a6cdb2da83b531457e1f2cbb91397bac358c1ffad98aa739f3a47febc4554",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1iEmx0E_Qdi8IZ9BvnHom5_pdlsxijwDr.pdf"
+  },
+  {
+    "id": "16IPgI7b4sIHjCNgXinlQmyoeHBhemojj",
+    "name": "A_HYF_Distribuciones_OP_20261113.pdf",
+    "sha256": "230e3a36cdb51a78d9f4881f9e0a3a257e47afd3df85c9a06441c95d0082fe75",
+    "expected": "230e3a36cdb51a78d9f4881f9e0a3a257e47afd3df85c9a06441c95d0082fe75",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\16IPgI7b4sIHjCNgXinlQmyoeHBhemojj.pdf"
+  },
+  {
+    "id": "12-Uj0Xk9QsRr5Lq5js1Os8V6xWxTwARg",
+    "name": "HyF_OP_0202600001226.pdf",
+    "sha256": "dfe035d4e88fd083e9384e575ef0930b6e129a9f18229a5994cb084a5c563f26",
+    "expected": "dfe035d4e88fd083e9384e575ef0930b6e129a9f18229a5994cb084a5c563f26",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\12-Uj0Xk9QsRr5Lq5js1Os8V6xWxTwARg.pdf"
+  },
+  {
+    "id": "1cV0_tBxH7zESDaAnJRef-KdmmEnZri9J",
+    "name": "ESPORA_202611_0244.pdf",
+    "sha256": "358fcfebcf635ede90057e94c37a782f89f8aa3470d97def1f9c83f58f317c17",
+    "expected": "358fcfebcf635ede90057e94c37a782f89f8aa3470d97def1f9c83f58f317c17",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1cV0_tBxH7zESDaAnJRef-KdmmEnZri9J.pdf"
+  },
+  {
+    "id": "1FCiEW_ulduG7X4dbof3wUzdCmjs4JRdb",
+    "name": "Detalles_operacion_nroLRBDFCM458.pdf",
+    "sha256": "8d58f9077ed2fc571e54b8cbd03df15f6eb184ac51051976e4d3cd0ef5cb7271",
+    "expected": "8d58f9077ed2fc571e54b8cbd03df15f6eb184ac51051976e4d3cd0ef5cb7271",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1FCiEW_ulduG7X4dbof3wUzdCmjs4JRdb.pdf"
+  },
+  {
+    "id": "1sOKresmLj0YbkrikcNqqDyd8Pqw2-C-O",
+    "name": "comprobante11160885013261112.pdf",
+    "sha256": "d42979b938cd32ad348d68657b255a28966296580b10710f80f8669a101c707a",
+    "expected": "d42979b938cd32ad348d68657b255a28966296580b10710f80f8669a101c707a",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1sOKresmLj0YbkrikcNqqDyd8Pqw2-C-O.pdf"
+  },
+  {
+    "id": "1euy4FowYXn8riqfTK9zqib0p_MitOVmI",
+    "name": "cheque clan est.pdf",
+    "sha256": "d7b53ee8d429cf5198c4765a7899134240251c7ccadd982c77d58780058f4ee8",
+    "expected": "d7b53ee8d429cf5198c4765a7899134240251c7ccadd982c77d58780058f4ee8",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1euy4FowYXn8riqfTK9zqib0p_MitOVmI.pdf"
+  },
+  {
+    "id": "1ukRuk5wBiVG-15dcxYGNXCsv1-cPG6qf",
+    "name": "cheque nueva charcas.pdf",
+    "sha256": "83d317fb2cc36a6e75b7c8821b26696487e187420cd89075050b6c4ed912aae0",
+    "expected": "83d317fb2cc36a6e75b7c8821b26696487e187420cd89075050b6c4ed912aae0",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1ukRuk5wBiVG-15dcxYGNXCsv1-cPG6qf.pdf"
+  },
+  {
+    "id": "1GBW8kEW0XIzOQQ58ebhHLBxp6OwG4rd5",
+    "name": "PHOTO-2026-11-11-15-26-07.jpg",
+    "sha256": "c9d68b3d0966ab3c1497091b7606cfd097f60538c635ea62acb282341f6e2fc9",
+    "expected": "c9d68b3d0966ab3c1497091b7606cfd097f60538c635ea62acb282341f6e2fc9",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1GBW8kEW0XIzOQQ58ebhHLBxp6OwG4rd5.jpg"
+  },
+  {
+    "id": "12tZ314HMp2BdIBJMVdRIbdfCxQboReV6",
+    "name": "PHOTO-2026-11-11-11-31-03.jpg",
+    "sha256": "8361f584fb86aa61a14798d6a055b8b1be09fd3eb383fdd60bcf3054cf797c88",
+    "expected": "8361f584fb86aa61a14798d6a055b8b1be09fd3eb383fdd60bcf3054cf797c88",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\12tZ314HMp2BdIBJMVdRIbdfCxQboReV6.jpg"
+  },
+  {
+    "id": "1JodzcrZ-YP7-GZeFytU_A0iJTCyOyIeK",
+    "name": "HYF DISTRIBUCIONES (1).pdf",
+    "sha256": "ad3851a5f48b03ea76fd60d1e241055ecba15e9a5aa36bbb52183a452eb90368",
+    "expected": "ad3851a5f48b03ea76fd60d1e241055ecba15e9a5aa36bbb52183a452eb90368",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1JodzcrZ-YP7-GZeFytU_A0iJTCyOyIeK.pdf"
+  },
+  {
+    "id": "1Emv_ze0ojZYfJrf3aNzHysluRu0FkFcm",
+    "name": "PHOTO-2026-11-06-15-49-08.jpg",
+    "sha256": "7ff5079027215ce5b28428addc12735696cfb073845c657bd8e94742a9766ce8",
+    "expected": "7ff5079027215ce5b28428addc12735696cfb073845c657bd8e94742a9766ce8",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1Emv_ze0ojZYfJrf3aNzHysluRu0FkFcm.jpg"
+  },
+  {
+    "id": "1n5KoFJFwaEF9FjAWMx3lmGIT99PZvXIT",
+    "name": "espora MINUTA_DE_RETENCIO\u0301N_I.B._100081463.pdf",
+    "sha256": "65dddc474f0752dd918b88f160b1e8038d8e2d7815c740d8bc76a67b369816eb",
+    "expected": "65dddc474f0752dd918b88f160b1e8038d8e2d7815c740d8bc76a67b369816eb",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1n5KoFJFwaEF9FjAWMx3lmGIT99PZvXIT.pdf"
+  },
+  {
+    "id": "1dCspihxMo7QCf8pvE8fipyES8akKy9aW",
+    "name": "certret fc 74489 d espora.pdf",
+    "sha256": "ad62d98396f523bbd80fd0be4adc7757e61266eb8b2b8fe8c7f05a8530d1db0d",
+    "expected": "ad62d98396f523bbd80fd0be4adc7757e61266eb8b2b8fe8c7f05a8530d1db0d",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1dCspihxMo7QCf8pvE8fipyES8akKy9aW.pdf"
+  },
+  {
+    "id": "1V8JyKpt8xpgzBqDFIMQFCijBs4M3RRdQ",
+    "name": "hyf MINUTA_DE_RETENCIO\u0301N_I.B._100081464.pdf",
+    "sha256": "927b139d2e9bb69630217dd7d67f84cfaccfeea46133f435a417106c07d01564",
+    "expected": "927b139d2e9bb69630217dd7d67f84cfaccfeea46133f435a417106c07d01564",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1V8JyKpt8xpgzBqDFIMQFCijBs4M3RRdQ.pdf"
+  },
+  {
+    "id": "1nyLmjpNYk2TDlTGmtBxiV6GTvP5kQHME",
+    "name": "hyf MINUTA_DE_PAGO_100190559.pdf",
+    "sha256": "803f2ce26a515901211c5cc3c189b9725bb9a635d666c28103616e3871f61819",
+    "expected": "803f2ce26a515901211c5cc3c189b9725bb9a635d666c28103616e3871f61819",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1nyLmjpNYk2TDlTGmtBxiV6GTvP5kQHME.pdf"
+  },
+  {
+    "id": "16r9h3wF8V94cgid_R3Sb_0oiWEhtO-fa",
+    "name": "espora MINUTA_DE_PAGO_100190558.pdf",
+    "sha256": "9e3484e6e9fd78bfd87ba602ca0c8b99a06bdb96eb6864673eb2fd36c039c991",
+    "expected": "9e3484e6e9fd78bfd87ba602ca0c8b99a06bdb96eb6864673eb2fd36c039c991",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\16r9h3wF8V94cgid_R3Sb_0oiWEhtO-fa.pdf"
+  },
+  {
+    "id": "1MG0kC03sspHo1IV8DWf-FeDm8OKm1xFR",
+    "name": "PHOTO-2026-11-06-15-49-08.jpg",
+    "sha256": "0ca7b5bc5770f224fa12453be2f61c7d8c6b2cf23d75b3585429df3e20704d4e",
+    "expected": "0ca7b5bc5770f224fa12453be2f61c7d8c6b2cf23d75b3585429df3e20704d4e",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1MG0kC03sspHo1IV8DWf-FeDm8OKm1xFR.jpg"
+  },
+  {
+    "id": "112GB87Q-r1yqtKaeuKjSxoS5glSahIzj",
+    "name": "certret fc 70 el faro 18.pdf",
+    "sha256": "1ac8f5a6f7397c1054ba9e2a692c7aa77d71c56a0f5e2cf4397b3cc7ac9e4e54",
+    "expected": "1ac8f5a6f7397c1054ba9e2a692c7aa77d71c56a0f5e2cf4397b3cc7ac9e4e54",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\112GB87Q-r1yqtKaeuKjSxoS5glSahIzj.pdf"
+  },
+  {
+    "id": "1dMULPcDl1gMfB4DKSPfJE37RZD8jaToS",
+    "name": "hyf MINUTA_DE_RETENCIO\u0301N_GANANCIAS_50133.pdf",
+    "sha256": "1b257897a9ce795883a23575cd3ebf60d6f97c96e15c04252b60e9d8d08d71aa",
+    "expected": "1b257897a9ce795883a23575cd3ebf60d6f97c96e15c04252b60e9d8d08d71aa",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1dMULPcDl1gMfB4DKSPfJE37RZD8jaToS.pdf"
+  },
+  {
+    "id": "1N20TzBZSS7dZy6fFhgT8gfGlfIcH1-tm",
+    "name": "certret fc 63854 hyf.pdf",
+    "sha256": "13f5deea4a195c6c5bbea7f220e644d2bc9da925814a103e10bb0be0d6eaf149",
+    "expected": "13f5deea4a195c6c5bbea7f220e644d2bc9da925814a103e10bb0be0d6eaf149",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1N20TzBZSS7dZy6fFhgT8gfGlfIcH1-tm.pdf"
+  },
+  {
+    "id": "1QGYswJ2ZTC4WApDuWxRqMYj4YP_M2Axf",
+    "name": "espora MINUTA_DE_RETENCIO\u0301N_GANANCIAS_50132.pdf",
+    "sha256": "f116809dee9cfacc1aca8715b8a8c448b48e213d760886dc73f8deba06c3bfa2",
+    "expected": "f116809dee9cfacc1aca8715b8a8c448b48e213d760886dc73f8deba06c3bfa2",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1QGYswJ2ZTC4WApDuWxRqMYj4YP_M2Axf.pdf"
+  },
+  {
+    "id": "19dMAOioEVXacG9V0aWhcxfkjAwKY-Kyq",
+    "name": "Ordenes de Pago HYF.pdf",
+    "sha256": "e9dd3aa0ffb076756fe8dfe26cf459dfb6f7d9b9c08895bfbb912cafd7c8cb1a",
+    "expected": "e9dd3aa0ffb076756fe8dfe26cf459dfb6f7d9b9c08895bfbb912cafd7c8cb1a",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\19dMAOioEVXacG9V0aWhcxfkjAwKY-Kyq.pdf"
+  },
+  {
+    "id": "1-eJ0H5TOi6YUUr89cj-wkVswQ6OenrJR",
+    "name": "HYF.pdf",
+    "sha256": "767f42c3cb72526a1ab6d28829408323ff25e8c562d38c6ed0b37b50ac699b84",
+    "expected": "767f42c3cb72526a1ab6d28829408323ff25e8c562d38c6ed0b37b50ac699b84",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1-eJ0H5TOi6YUUr89cj-wkVswQ6OenrJR.pdf"
+  },
+  {
+    "id": "1s_D4vF5E17N1iMWKTlmfNjg354MUscCZ",
+    "name": "TT - HYF DISTRIBUCIONES S.A E-CHEQ.pdf",
+    "sha256": "eb78c6552a091549c091630583534348123a66589a428f50474ca05a8f0ad83c",
+    "expected": "eb78c6552a091549c091630583534348123a66589a428f50474ca05a8f0ad83c",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1s_D4vF5E17N1iMWKTlmfNjg354MUscCZ.pdf"
+  },
+  {
+    "id": "1ngSAChIq-khr1xkD3vPXQUGvOcDnGYep",
+    "name": "Cheque33_DISTRIBUIDORA ESPORA SRL_30708609982.pdf",
+    "sha256": "689edc14e2feaa125fe6ac8ed66ad326870b21ef19bcb83274ffdff9ff3e7a3c",
+    "expected": "689edc14e2feaa125fe6ac8ed66ad326870b21ef19bcb83274ffdff9ff3e7a3c",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1ngSAChIq-khr1xkD3vPXQUGvOcDnGYep.pdf"
+  },
+  {
+    "id": "10qY5fsUSll66g4fxl6AjyieG-Lfcxkwf",
+    "name": "Comprobante de transferencia inmediata.pdf",
+    "sha256": "2735b93a8e7fa365a4c443c72f446cd7d8bf47662698db0fbf2f6f2af5e2c855",
+    "expected": "2735b93a8e7fa365a4c443c72f446cd7d8bf47662698db0fbf2f6f2af5e2c855",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\10qY5fsUSll66g4fxl6AjyieG-Lfcxkwf.pdf"
+  },
+  {
+    "id": "19cmMmF2ulzjI4sjV7H7UMcG9oe9J5mJn",
+    "name": "PHOTO-2026-11-02-17-42-16.jpg",
+    "sha256": "d0dfe0bd678459a51a28600623752e18100d31f79c275fb6efa2dd5fdea5b2e1",
+    "expected": "d0dfe0bd678459a51a28600623752e18100d31f79c275fb6efa2dd5fdea5b2e1",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\19cmMmF2ulzjI4sjV7H7UMcG9oe9J5mJn.jpg"
+  },
+  {
+    "id": "1Nlvt8t_Qd9lhCDbmO817H0MQu4Q79zis",
+    "name": "PHOTO-2026-11-02-17-42-15.jpg",
+    "sha256": "1ac96fa2815365223a9934ac4108e864f9fccbb05aa82a9bea5a0f1481af79e2",
+    "expected": "1ac96fa2815365223a9934ac4108e864f9fccbb05aa82a9bea5a0f1481af79e2",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1Nlvt8t_Qd9lhCDbmO817H0MQu4Q79zis.jpg"
+  },
+  {
+    "id": "1zSVO5xlkdOvffKFyrDieTqorbFFLz2ni",
+    "name": "PHOTO-2026-11-02-17-42-15.jpg",
+    "sha256": "d147830c11a58b618896ff6e4c4c9180856f10100c90b0b5d3ab30db54a111e3",
+    "expected": "d147830c11a58b618896ff6e4c4c9180856f10100c90b0b5d3ab30db54a111e3",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1zSVO5xlkdOvffKFyrDieTqorbFFLz2ni.jpg"
+  },
+  {
+    "id": "1k3mcvFXHZIlm_ufDqjH1ImoGtQCEJ1Ed",
+    "name": "PHOTO-2026-11-02-17-42-15.jpg",
+    "sha256": "22e83cac53f105fc27360a7e0d5ce21fe0f2dfa6b34b18519b4a5af7d8b73388",
+    "expected": "22e83cac53f105fc27360a7e0d5ce21fe0f2dfa6b34b18519b4a5af7d8b73388",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1k3mcvFXHZIlm_ufDqjH1ImoGtQCEJ1Ed.jpg"
+  },
+  {
+    "id": "11_N1u1ajRAMGaeabMnqznLeqolJzg47q",
+    "name": "PHOTO-2026-11-02-17-42-15.jpg",
+    "sha256": "7195de71f4935e7ebe5b4883e61bb740d81a16f6506144826b5a1df418646a6c",
+    "expected": "7195de71f4935e7ebe5b4883e61bb740d81a16f6506144826b5a1df418646a6c",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\11_N1u1ajRAMGaeabMnqznLeqolJzg47q.jpg"
+  },
+  {
+    "id": "1PSfwAp5gxeNAV2pkq8nc6E0p_jyvWlFd",
+    "name": "PHOTO-2026-11-02-17-41-22.jpg",
+    "sha256": "4e00864d8339afb48246c2453cb3c768ee47901f5ecc25eb4704ac36fabf41c2",
+    "expected": "4e00864d8339afb48246c2453cb3c768ee47901f5ecc25eb4704ac36fabf41c2",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1PSfwAp5gxeNAV2pkq8nc6E0p_jyvWlFd.jpg"
+  },
+  {
+    "id": "1BZsi2ZZmdS6x-VD6P65Ct93WWO8CB_6R",
+    "name": "PHOTO-2026-11-02-17-41-22.jpg",
+    "sha256": "93ed142dc9cfa737213b192e684c45b14b99750b20dd824ba3632cc36a906a58",
+    "expected": "93ed142dc9cfa737213b192e684c45b14b99750b20dd824ba3632cc36a906a58",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1BZsi2ZZmdS6x-VD6P65Ct93WWO8CB_6R.jpg"
+  },
+  {
+    "id": "19VIKVgoFKX0zTyLfBhYbYUTcJ6vsBUL5",
+    "name": "PHOTO-2026-11-02-17-41-21.jpg",
+    "sha256": "a03ee08d68ff29d829556890925140047f3afd6f2cf9086f9f04689b708dfd9a",
+    "expected": "a03ee08d68ff29d829556890925140047f3afd6f2cf9086f9f04689b708dfd9a",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\19VIKVgoFKX0zTyLfBhYbYUTcJ6vsBUL5.jpg"
+  },
+  {
+    "id": "1ERWfcQLfrxg1VLna93An1pSl57QQ6Ika",
+    "name": "PHOTO-2026-11-02-17-41-21.jpg",
+    "sha256": "f02d1e7d51c117369edfa8e2c2b85e3e5c35fa172c2d8b3a30d67dabab42cdd1",
+    "expected": "f02d1e7d51c117369edfa8e2c2b85e3e5c35fa172c2d8b3a30d67dabab42cdd1",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1ERWfcQLfrxg1VLna93An1pSl57QQ6Ika.jpg"
+  },
+  {
+    "id": "1xdKf9FbrAToQjNYARxd1VpOYKRk4IDqx",
+    "name": "PHOTO-2026-11-02-17-40-20.jpg",
+    "sha256": "3b780f6c9e4cc251657e3aceaea108d1f680bc221724c8af2e93c038f2f71da7",
+    "expected": "3b780f6c9e4cc251657e3aceaea108d1f680bc221724c8af2e93c038f2f71da7",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1xdKf9FbrAToQjNYARxd1VpOYKRk4IDqx.jpg"
+  },
+  {
+    "id": "1cFkIepG7oK-PvE_jVS8e0HerlbpZXGfI",
+    "name": "PHOTO-2026-11-02-17-40-20.jpg",
+    "sha256": "40d0ac9a66867cce3f35c9c1922e0308c04df0309e2586b57976dfe23d33e189",
+    "expected": "40d0ac9a66867cce3f35c9c1922e0308c04df0309e2586b57976dfe23d33e189",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1cFkIepG7oK-PvE_jVS8e0HerlbpZXGfI.jpg"
+  },
+  {
+    "id": "1KDtiweOKa-xn837hxmaqahiaR4TsHmfQ",
+    "name": "PHOTO-2026-11-02-17-40-19.jpg",
+    "sha256": "f7ba24c5fca39faa314a9e43f4f3807562793b0d6b8e9a792897be1b64c1475f",
+    "expected": "f7ba24c5fca39faa314a9e43f4f3807562793b0d6b8e9a792897be1b64c1475f",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1KDtiweOKa-xn837hxmaqahiaR4TsHmfQ.jpg"
+  },
+  {
+    "id": "1knuMXUL-lC_mmPI6BMfvPdwrfF-qkLPU",
+    "name": "PHOTO-2026-11-02-17-40-20.jpg",
+    "sha256": "35a75f85068420d66a85cca7fe31445fb41b50960a084709055ac5ff57269d05",
+    "expected": "35a75f85068420d66a85cca7fe31445fb41b50960a084709055ac5ff57269d05",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1knuMXUL-lC_mmPI6BMfvPdwrfF-qkLPU.jpg"
+  },
+  {
+    "id": "1CUSwju9rlCpqT5c6vrFc2PeZZabolt0M",
+    "name": "PHOTO-2026-11-02-17-38-53.jpg",
+    "sha256": "2b1099df7bd62fb3572f51bc19c8edb62394f38bfc0d707c86aa26e7ec468811",
+    "expected": "2b1099df7bd62fb3572f51bc19c8edb62394f38bfc0d707c86aa26e7ec468811",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1CUSwju9rlCpqT5c6vrFc2PeZZabolt0M.jpg"
+  },
+  {
+    "id": "1-AAnsJmeojZC7qkDLWI6m62cY6Y6k6bb",
+    "name": "PHOTO-2026-11-02-17-38-52.jpg",
+    "sha256": "3043febb170a2d90f7285907579c78898070edab48ecaac65fa3fe7c6ddbaca4",
+    "expected": "3043febb170a2d90f7285907579c78898070edab48ecaac65fa3fe7c6ddbaca4",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1-AAnsJmeojZC7qkDLWI6m62cY6Y6k6bb.jpg"
+  },
+  {
+    "id": "1T-wPTJLIb0ejeBOCMzOwO1BTBJ9FFrn_",
+    "name": "PHOTO-2026-11-02-17-38-52.jpg",
+    "sha256": "7e874c49128dc9d09b7f41d8774ce9074e39cd90afe3ac724de1b0f696ada837",
+    "expected": "7e874c49128dc9d09b7f41d8774ce9074e39cd90afe3ac724de1b0f696ada837",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1T-wPTJLIb0ejeBOCMzOwO1BTBJ9FFrn_.jpg"
+  },
+  {
+    "id": "1TGo_f-YQxWeZWRexs4et56CUP6RoexwN",
+    "name": "PHOTO-2026-11-02-17-38-53.jpg",
+    "sha256": "85581f86f7b0288b9c4d62e8e2c65a9935fd0ba150c544638aa97e527370b5a0",
+    "expected": "85581f86f7b0288b9c4d62e8e2c65a9935fd0ba150c544638aa97e527370b5a0",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1TGo_f-YQxWeZWRexs4et56CUP6RoexwN.jpg"
+  },
+  {
+    "id": "1DqH3JXPEsRev323jYSqW_OUKgps-jgMz",
+    "name": "PHOTO-2026-11-02-17-38-53.jpg",
+    "sha256": "85581f86f7b0288b9c4d62e8e2c65a9935fd0ba150c544638aa97e527370b5a0",
+    "expected": "85581f86f7b0288b9c4d62e8e2c65a9935fd0ba150c544638aa97e527370b5a0",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1DqH3JXPEsRev323jYSqW_OUKgps-jgMz.jpg"
+  },
+  {
+    "id": "1JBUPX0I2OCO58G8_s968zUiuby5LwKzA",
+    "name": "PHOTO-2026-11-02-17-38-52.jpg",
+    "sha256": "3043febb170a2d90f7285907579c78898070edab48ecaac65fa3fe7c6ddbaca4",
+    "expected": "3043febb170a2d90f7285907579c78898070edab48ecaac65fa3fe7c6ddbaca4",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1JBUPX0I2OCO58G8_s968zUiuby5LwKzA.jpg"
+  },
+  {
+    "id": "1FtL8kUmWAvIxRiraNF8OvuJAQYd6u4Ur",
+    "name": "PHOTO-2026-11-02-17-38-53.jpg",
+    "sha256": "2b1099df7bd62fb3572f51bc19c8edb62394f38bfc0d707c86aa26e7ec468811",
+    "expected": "2b1099df7bd62fb3572f51bc19c8edb62394f38bfc0d707c86aa26e7ec468811",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1FtL8kUmWAvIxRiraNF8OvuJAQYd6u4Ur.jpg"
+  },
+  {
+    "id": "1y-oCHmqHb1Wzeqs9NgFOwjQrUEhWlUXR",
+    "name": "PHOTO-2026-11-02-17-38-52.jpg",
+    "sha256": "7e874c49128dc9d09b7f41d8774ce9074e39cd90afe3ac724de1b0f696ada837",
+    "expected": "7e874c49128dc9d09b7f41d8774ce9074e39cd90afe3ac724de1b0f696ada837",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1y-oCHmqHb1Wzeqs9NgFOwjQrUEhWlUXR.jpg"
+  },
+  {
+    "id": "1vW-KMRPCtm2m8uvp5-E2U9EyaOZQsD0G",
+    "name": "PHOTO-2026-11-02-17-37-12.jpg",
+    "sha256": "3aa284d0bdfe29acb88fd7fad0f95c0baff548fb1d83e523faf06aa10cb3c76f",
+    "expected": "3aa284d0bdfe29acb88fd7fad0f95c0baff548fb1d83e523faf06aa10cb3c76f",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1vW-KMRPCtm2m8uvp5-E2U9EyaOZQsD0G.jpg"
+  },
+  {
+    "id": "1Tv5edp5XTbpTxx02PrFJXP6coWDL6gwc",
+    "name": "PHOTO-2026-11-02-17-37-12.jpg",
+    "sha256": "5eb6f4833cd50d7f9ec4356bcf0122c9914dd3e471640afcbd8998ff4a4140aa",
+    "expected": "5eb6f4833cd50d7f9ec4356bcf0122c9914dd3e471640afcbd8998ff4a4140aa",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1Tv5edp5XTbpTxx02PrFJXP6coWDL6gwc.jpg"
+  },
+  {
+    "id": "1Q4ll2HpnyC5JYYVJyME_GSPtzeM92XMY",
+    "name": "PHOTO-2026-11-02-17-37-12.jpg",
+    "sha256": "fd79af36d97f171fd4a565dc48d66a7c2a1466604b40b0f04cc9051b9e105ba0",
+    "expected": "fd79af36d97f171fd4a565dc48d66a7c2a1466604b40b0f04cc9051b9e105ba0",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1Q4ll2HpnyC5JYYVJyME_GSPtzeM92XMY.jpg"
+  },
+  {
+    "id": "11z_BWFu_sLtoQR7v7sjo_wXqZgOaenL6",
+    "name": "PHOTO-2026-11-02-17-37-12.jpg",
+    "sha256": "7d85cf7329ebbebd0922d63fe8c49c6f7cb19844fea1a23fa193d1c884832647",
+    "expected": "7d85cf7329ebbebd0922d63fe8c49c6f7cb19844fea1a23fa193d1c884832647",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\11z_BWFu_sLtoQR7v7sjo_wXqZgOaenL6.jpg"
+  },
+  {
+    "id": "1mKPAP_rDfSqPrwqAJd-A1_aqG0CFaaOH",
+    "name": "PHOTO-2026-11-02-17-35-34.jpg",
+    "sha256": "73b65299b90fc6ec99fb48fd67089b2151bf011ce715c011b9445604ba3d3b36",
+    "expected": "73b65299b90fc6ec99fb48fd67089b2151bf011ce715c011b9445604ba3d3b36",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1mKPAP_rDfSqPrwqAJd-A1_aqG0CFaaOH.jpg"
+  },
+  {
+    "id": "1FhtfHdaW9EJ9nGZQGutr4EySVKGP9igD",
+    "name": "PHOTO-2026-11-02-17-35-34.jpg",
+    "sha256": "e410fbecb9ce389f1980bdc23752cd1fcb7ac0034766429cfbb06032a3388f73",
+    "expected": "e410fbecb9ce389f1980bdc23752cd1fcb7ac0034766429cfbb06032a3388f73",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1FhtfHdaW9EJ9nGZQGutr4EySVKGP9igD.jpg"
+  },
+  {
+    "id": "1LZ8v-Hcoi6PP_5kQ_H_e5Nbz6LO9IQfj",
+    "name": "PHOTO-2026-11-02-17-35-33.jpg",
+    "sha256": "31691d005a988722c847254340874ec8955c7cb31960e0688fade71af635e3d8",
+    "expected": "31691d005a988722c847254340874ec8955c7cb31960e0688fade71af635e3d8",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1LZ8v-Hcoi6PP_5kQ_H_e5Nbz6LO9IQfj.jpg"
+  },
+  {
+    "id": "1lZS-RcZ3ueOTS6z8UMQ26FAe3at7eGf7",
+    "name": "PHOTO-2026-11-02-17-35-33.jpg",
+    "sha256": "d4637cb083a6376dc8a20c43332ffa17344328953fc2a4b95ce235e1e59cf89d",
+    "expected": "d4637cb083a6376dc8a20c43332ffa17344328953fc2a4b95ce235e1e59cf89d",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1lZS-RcZ3ueOTS6z8UMQ26FAe3at7eGf7.jpg"
+  },
+  {
+    "id": "12EZAW-aWndUWg_TXxPagIVZ_jlvdt1cs",
+    "name": "PHOTO-2026-11-02-17-34-28.jpg",
+    "sha256": "537ac7be6d00ed1d7ded763c94541eda863c965829e9b1a5f924fc0cff492522",
+    "expected": "537ac7be6d00ed1d7ded763c94541eda863c965829e9b1a5f924fc0cff492522",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\12EZAW-aWndUWg_TXxPagIVZ_jlvdt1cs.jpg"
+  },
+  {
+    "id": "1Vgj1P89-XmOveq-ERUfC9JxUpgc0hrOC",
+    "name": "PHOTO-2026-11-02-17-34-28.jpg",
+    "sha256": "11e485fe989072128c27204a49f798543d34cb159d05cdae62761a7a74e8ffb0",
+    "expected": "11e485fe989072128c27204a49f798543d34cb159d05cdae62761a7a74e8ffb0",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1Vgj1P89-XmOveq-ERUfC9JxUpgc0hrOC.jpg"
+  },
+  {
+    "id": "1m3_ChBAHVs6rFh_A8BpcP9mhIZHuhd0V",
+    "name": "PHOTO-2026-11-02-17-34-29.jpg",
+    "sha256": "e384fc9c95a35362e02f4ce45dc193a23b405f95b0194c36ebc392437cf285bd",
+    "expected": "e384fc9c95a35362e02f4ce45dc193a23b405f95b0194c36ebc392437cf285bd",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1m3_ChBAHVs6rFh_A8BpcP9mhIZHuhd0V.jpg"
+  },
+  {
+    "id": "1oBukSgThyBDcREyyJqiA4243Odqx3iUE",
+    "name": "PHOTO-2026-11-02-17-34-28.jpg",
+    "sha256": "94a4a2f356632d13e0c7a610967b077d51965b9eb351ee69cf55120a304a89ba",
+    "expected": "94a4a2f356632d13e0c7a610967b077d51965b9eb351ee69cf55120a304a89ba",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1oBukSgThyBDcREyyJqiA4243Odqx3iUE.jpg"
+  },
+  {
+    "id": "17mgDrrmwBZRxfpOHYVIAGqzGBH47fR2b",
+    "name": "PHOTO-2026-11-02-17-31-28.jpg",
+    "sha256": "0f523dbe38aab38e4698f85c9d6d368ab7baa883d38304e970bdbb6a67ffbbd1",
+    "expected": "0f523dbe38aab38e4698f85c9d6d368ab7baa883d38304e970bdbb6a67ffbbd1",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\17mgDrrmwBZRxfpOHYVIAGqzGBH47fR2b.jpg"
+  },
+  {
+    "id": "147M20VnlUGA5S8Khpjxfy9lmgS7Zsme-",
+    "name": "PHOTO-2026-11-02-17-31-29.jpg",
+    "sha256": "a1ca010589996f1e7a597af0e6dc9d0d9e22c43cbad466b6b4e6baff12b288db",
+    "expected": "a1ca010589996f1e7a597af0e6dc9d0d9e22c43cbad466b6b4e6baff12b288db",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\147M20VnlUGA5S8Khpjxfy9lmgS7Zsme-.jpg"
+  },
+  {
+    "id": "11Syy-Qvo5BDpWcsJcJotVYE_htPsxeO2",
+    "name": "PHOTO-2026-11-02-17-31-28.jpg",
+    "sha256": "14838f3593e1b0186b103f9a6a98c7a8679b5ad601a1e00534742291f1e5c99e",
+    "expected": "14838f3593e1b0186b103f9a6a98c7a8679b5ad601a1e00534742291f1e5c99e",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\11Syy-Qvo5BDpWcsJcJotVYE_htPsxeO2.jpg"
+  },
+  {
+    "id": "1IhFNPvqpxesL_pVaOeyRi7ZTe0Z_ltSy",
+    "name": "PHOTO-2026-11-02-17-31-28.jpg",
+    "sha256": "33503322808bbcb0c1f7a79d54824ad951d786671168692bd06f733fc8bc25ae",
+    "expected": "33503322808bbcb0c1f7a79d54824ad951d786671168692bd06f733fc8bc25ae",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1IhFNPvqpxesL_pVaOeyRi7ZTe0Z_ltSy.jpg"
+  },
+  {
+    "id": "1W0VbOJ1sXYRZXQP-aXpotmE_b42a54IJ",
+    "name": "PHOTO-2026-11-02-17-30-05.jpg",
+    "sha256": "2dd3d5b1a5b44f38fea6b5d918cf6de252e7a282709cee524ab4f05b7e83b663",
+    "expected": "2dd3d5b1a5b44f38fea6b5d918cf6de252e7a282709cee524ab4f05b7e83b663",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1W0VbOJ1sXYRZXQP-aXpotmE_b42a54IJ.jpg"
+  },
+  {
+    "id": "1oNxwth_IlZmVliwkdiTK6ZUVCaJCZbaC",
+    "name": "PHOTO-2026-11-02-17-30-05.jpg",
+    "sha256": "71a0bd69135b2deb2761c37d7619af0f07faffdcd4db49c32e898358065246ce",
+    "expected": "71a0bd69135b2deb2761c37d7619af0f07faffdcd4db49c32e898358065246ce",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1oNxwth_IlZmVliwkdiTK6ZUVCaJCZbaC.jpg"
+  },
+  {
+    "id": "11PpRrwCMu0kQcMidU7obRy3caYygv-ym",
+    "name": "PHOTO-2026-11-02-17-30-04.jpg",
+    "sha256": "115e47c73bf76669418660d2b9934ab857388d8761e19d4e5c70cac55cde3a9c",
+    "expected": "115e47c73bf76669418660d2b9934ab857388d8761e19d4e5c70cac55cde3a9c",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\11PpRrwCMu0kQcMidU7obRy3caYygv-ym.jpg"
+  },
+  {
+    "id": "1k81XaUuFRJNtCVJmfJpmuvavBsW3KGzs",
+    "name": "PHOTO-2026-11-02-17-30-04.jpg",
+    "sha256": "0e649baa33817c9e12632979deffa15915651768e767324a3c8ffa46a4468b5a",
+    "expected": "0e649baa33817c9e12632979deffa15915651768e767324a3c8ffa46a4468b5a",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1k81XaUuFRJNtCVJmfJpmuvavBsW3KGzs.jpg"
+  },
+  {
+    "id": "1qdlHrJJqyVZiQRI-Ow48Ee_sYstdSLa0",
+    "name": "PHOTO-2026-11-02-17-29-00.jpg",
+    "sha256": "90fa0bffee7ee317a2e1affc040c2ed6882f8076c8119dc7db4d6ab64c45e03d",
+    "expected": "90fa0bffee7ee317a2e1affc040c2ed6882f8076c8119dc7db4d6ab64c45e03d",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1qdlHrJJqyVZiQRI-Ow48Ee_sYstdSLa0.jpg"
+  },
+  {
+    "id": "1TH2XdUu3M5uuCSaK8-bPMro9qEF8Jsz8",
+    "name": "PHOTO-2026-11-02-17-28-59.jpg",
+    "sha256": "b53af538a26c66d870f22ea2cdd289fdd8cc59fce77088b3290fccf21eaef337",
+    "expected": "b53af538a26c66d870f22ea2cdd289fdd8cc59fce77088b3290fccf21eaef337",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1TH2XdUu3M5uuCSaK8-bPMro9qEF8Jsz8.jpg"
+  },
+  {
+    "id": "1wZZR0zIeuXUYSImHe7nrun-2oe9F6Dun",
+    "name": "PHOTO-2026-11-02-17-29-00.jpg",
+    "sha256": "d59356ca9c0c4a481a2a0e76b023cd9db0275f583dc1d6aee34b76f3aa218622",
+    "expected": "d59356ca9c0c4a481a2a0e76b023cd9db0275f583dc1d6aee34b76f3aa218622",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1wZZR0zIeuXUYSImHe7nrun-2oe9F6Dun.jpg"
+  },
+  {
+    "id": "1Rw70st81TMTEX8JifR-858lctbX88YEh",
+    "name": "PHOTO-2026-11-02-17-29-00.jpg",
+    "sha256": "bc8e350782e2a03323e1b29da1b968d2d761a20e53c7b977029d6260fb1181dd",
+    "expected": "bc8e350782e2a03323e1b29da1b968d2d761a20e53c7b977029d6260fb1181dd",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1Rw70st81TMTEX8JifR-858lctbX88YEh.jpg"
+  },
+  {
+    "id": "1914TG8y3Y8-YNwZau4JykOK09tJCMtjx",
+    "name": "ORDEN_DE_PAGO_13280.pdf",
+    "sha256": "3453a43260239582917ebb57eb81477fdc8138915f002df8993eff07867edd93",
+    "expected": "3453a43260239582917ebb57eb81477fdc8138915f002df8993eff07867edd93",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1914TG8y3Y8-YNwZau4JykOK09tJCMtjx.pdf"
+  },
+  {
+    "id": "1KlAdEYbKl2LLhq43NWtFeoJQhHhFvksb",
+    "name": "ORDEN_DE_PAGO_13281 (1).pdf",
+    "sha256": "c34f45b320b2a20eb7ef7becb7dcddf371194331eb30d4a8de761c5896755e91",
+    "expected": "c34f45b320b2a20eb7ef7becb7dcddf371194331eb30d4a8de761c5896755e91",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1KlAdEYbKl2LLhq43NWtFeoJQhHhFvksb.pdf"
+  },
+  {
+    "id": "1OJh4kGkJ8f4ekpTsr8BhXaSeQbP_bISF",
+    "name": "PHOTO-2026-11-02-12-13-11.jpg",
+    "sha256": "6ad1c0393c8741210cc0d5441e217fd60366076df8a042cc761ebb0e25ba17c2",
+    "expected": "6ad1c0393c8741210cc0d5441e217fd60366076df8a042cc761ebb0e25ba17c2",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1OJh4kGkJ8f4ekpTsr8BhXaSeQbP_bISF.jpg"
+  },
+  {
+    "id": "1bohTcYlmOfK6mlw_tmaoEXo7-hSKnfnL",
+    "name": "PHOTO-2026-11-02-12-12-31.jpg",
+    "sha256": "9e1a762523ffff36045b0d663bd7500cfbc886d98907e86dfb1d0179ea17ded7",
+    "expected": "9e1a762523ffff36045b0d663bd7500cfbc886d98907e86dfb1d0179ea17ded7",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1bohTcYlmOfK6mlw_tmaoEXo7-hSKnfnL.jpg"
+  },
+  {
+    "id": "19s_uykpw7AhpOJodw8gLeo2F89i-fjqP",
+    "name": "PHOTO-2026-10-30-10-50-22.jpg",
+    "sha256": "7fc18feaba950468e635a7aa98ffbf720909ec9d4303046fcbf08b3729f07ef6",
+    "expected": "7fc18feaba950468e635a7aa98ffbf720909ec9d4303046fcbf08b3729f07ef6",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\19s_uykpw7AhpOJodw8gLeo2F89i-fjqP.jpg"
+  },
+  {
+    "id": "1NqTJivpgUetLhCLS-ZH6H_DvpPZLQbS0",
+    "name": "DISTRIBUIDORA ESPORA S.R.L..pdf",
+    "sha256": "a8ef82f91ab38e3d959f36f8a85dd606a264b52ef5d94edb821b6f64c4a4fb88",
+    "expected": "a8ef82f91ab38e3d959f36f8a85dd606a264b52ef5d94edb821b6f64c4a4fb88",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1NqTJivpgUetLhCLS-ZH6H_DvpPZLQbS0.pdf"
+  },
+  {
+    "id": "1bnD0L6IKizQT1iwrPWA3PCsNvYdmeTW7",
+    "name": "PHOTO-2026-10-30-11-21-14.jpg",
+    "sha256": "0ea9fb1cfac0ca218198e4d92e70cb233f46530ec85d0e6122771bef5bd628db",
+    "expected": "0ea9fb1cfac0ca218198e4d92e70cb233f46530ec85d0e6122771bef5bd628db",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1bnD0L6IKizQT1iwrPWA3PCsNvYdmeTW7.jpg"
+  },
+  {
+    "id": "1NCvZzbVL-cvrqO-0KPnVrYirIiHfcbRc",
+    "name": "MAGTIK- DIST. ESPORA- O. PAGO 29-10-2026.pdf",
+    "sha256": "5b46e65e663d9df4ce6b7ab2a7f2e24fd4d07997de41e596c87489440be5ab62",
+    "expected": "5b46e65e663d9df4ce6b7ab2a7f2e24fd4d07997de41e596c87489440be5ab62",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1NCvZzbVL-cvrqO-0KPnVrYirIiHfcbRc.pdf"
+  },
+  {
+    "id": "1UzLAaPFdcXW9Qao-uXionKnTf2h5VrUJ",
+    "name": "MAGTIK- DIST. ESPORA- Comp Ret. PAGO 29-10-2026.pdf",
+    "sha256": "a1145b8b8fab06342b8848f1d40c6ed4aa810f0070e7eee61219dd4d627228cd",
+    "expected": "a1145b8b8fab06342b8848f1d40c6ed4aa810f0070e7eee61219dd4d627228cd",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1UzLAaPFdcXW9Qao-uXionKnTf2h5VrUJ.pdf"
+  },
+  {
+    "id": "1KfMmL2wRCilUqbk2c7kcGo8JV3E7k5R6",
+    "name": "PHOTO-2026-10-30-10-50-20.jpg",
+    "sha256": "9c98fec52cc024db55d9cef484a52205221a5761e6f68c39fe5eaee8769d3862",
+    "expected": "9c98fec52cc024db55d9cef484a52205221a5761e6f68c39fe5eaee8769d3862",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1KfMmL2wRCilUqbk2c7kcGo8JV3E7k5R6.jpg"
+  },
+  {
+    "id": "1cE8jOWCy_nAwQO1DM91n4GRlwwAR_Y1J",
+    "name": "PHOTO-2026-10-30-10-50-22.jpg",
+    "sha256": "0e857746b694bc13518873762d379753b6f4b08f15f4d41541c1ad3346906b47",
+    "expected": "0e857746b694bc13518873762d379753b6f4b08f15f4d41541c1ad3346906b47",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1cE8jOWCy_nAwQO1DM91n4GRlwwAR_Y1J.jpg"
+  },
+  {
+    "id": "1pMZUBr04pXZ7L4J2QeWRXQ1-1Y4Y-mvz",
+    "name": "PHOTO-2026-10-30-10-50-22.jpg",
+    "sha256": "bae667258562a08a5ddb480482d338e7d5dfb44510a32194f1418dc61f30824c",
+    "expected": "bae667258562a08a5ddb480482d338e7d5dfb44510a32194f1418dc61f30824c",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1pMZUBr04pXZ7L4J2QeWRXQ1-1Y4Y-mvz.jpg"
+  },
+  {
+    "id": "1eoiQrwckyeGA9oMbE_Gl3jwvGgCQb8UK",
+    "name": "PHOTO-2026-10-30-10-50-21.jpg",
+    "sha256": "e32b1435c0c8f13c3f1303021b8aa2c8647e5712e0a565f0e0e48356d44f79bc",
+    "expected": "e32b1435c0c8f13c3f1303021b8aa2c8647e5712e0a565f0e0e48356d44f79bc",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1eoiQrwckyeGA9oMbE_Gl3jwvGgCQb8UK.jpg"
+  },
+  {
+    "id": "1p0Dg7FtLun81AIrLmc27XXiXtkGYS6QM",
+    "name": "PHOTO-2026-10-30-10-50-20.jpg",
+    "sha256": "f82ff910370d812f13900dee6f2483000ece62f6d8689f9998647ce29b1b6af3",
+    "expected": "f82ff910370d812f13900dee6f2483000ece62f6d8689f9998647ce29b1b6af3",
+    "match": true,
+    "path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\outputs\\monthly_closure_2026-11\\downloads\\1p0Dg7FtLun81AIrLmc27XXiXtkGYS6QM.jpg"
+  }
+]
