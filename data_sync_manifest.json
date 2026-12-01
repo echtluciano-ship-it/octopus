@@ -1,14 +1,14 @@
 {
-  "database_sha256": "7724f138b2a2867fb4119a7ca7f97e8c54a99f68d385389fe6e202168d99999e",
+  "database_sha256": "62d6118a6cfea45cc871a2536b033f900da8080e32bef23749234160c1cc42d2",
   "source_sha256": {
-    "data/FACTURACION OCTOPUS.xlsx": "103e7a16a87119a92a3358e3cd84190bdcb7b4cd764a32135abc8707c7bbbb42",
-    "data/billing_source.json": "a293019e441ae639d628bf5c62b7fab59a8970abccef1c88235b2582cc1cbdcc",
+    "data/FACTURACION OCTOPUS.xlsx": "8bb00908f15dd1489e54a38e3e5c445dbdda7d8dc7072e0feea938b16c7be349",
+    "data/billing_source.json": "320b94bf04e33759776bd2640cfb0270ad928ad103423be6894c01bd336c6893",
     "manual_rentability_operations.csv": "4a3f2135e360caced92dda132a5032ced8a10fb83c72542ebe472f38a5716b93",
     "client_aliases.csv": "f0d17526d75f91bd23de4be98a0c78266868fb2c6a801df0acddcd5857acb343",
-    "source_documents.csv": "f38cf090f0fddb2f9ecdc796469e840b2ff19ee6720a3879a82d77b688f3d565"
+    "source_documents.csv": "9765f79fceba149a062696db50dc81ae456d70c9a4db78bc505eb0d099dc4157"
   },
   "controls": {
-    "as_of": "2026-11-27",
+    "as_of": "2026-12-01",
     "months": {
       "2025-01": {
         "billing_total": 1734932092.47,
@@ -3537,12 +3537,12 @@
         ]
       },
       "2026-11": {
-        "billing_total": 3255371670.4,
-        "billing_records": 187,
-        "validated_net": 2169751080.0,
-        "profit": 134325966.0,
-        "profitability": 0.061908468320707094,
-        "valid_operations": 76,
+        "billing_total": 4047789033.98,
+        "billing_records": 258,
+        "validated_net": 2397653523.1,
+        "profit": 149190976.24,
+        "profitability": 0.06222374283966868,
+        "valid_operations": 78,
         "rentability_ranking": [
           {
             "client_name": "DGSAPIENS S.A.S",
@@ -3721,8 +3721,14 @@
           {
             "client_name": "LABORATORIOS JAYOR S.R.L.",
             "client_key": "LABORATORIOS JAYOR",
-            "facturacion": 297783996.62,
-            "registros": 18
+            "facturacion": 369878062.77,
+            "registros": 21
+          },
+          {
+            "client_name": "Ovniplast",
+            "client_key": "OVNIPLAST",
+            "facturacion": 250938995.64,
+            "registros": 12
           },
           {
             "client_name": "TEYLEM SA",
@@ -3755,6 +3761,12 @@
             "registros": 10
           },
           {
+            "client_name": "Centro Médico Amenabar",
+            "client_key": "CENTRO MEDICO AMENABAR",
+            "facturacion": 100051494.1,
+            "registros": 12
+          },
+          {
             "client_name": "Vega y Camji",
             "client_key": "VEGA Y CAMJI",
             "facturacion": 86748110.2,
@@ -3767,10 +3779,22 @@
             "registros": 4
           },
           {
+            "client_name": "AEQUALIS S A",
+            "client_key": "AEQUALIS",
+            "facturacion": 86599207.11,
+            "registros": 16
+          },
+          {
             "client_name": "SAENZ VALIENTE & ASOCIADOS",
             "client_key": "SAENZ VALIENTE ASOCIADOS",
             "facturacion": 77037200.86,
             "registros": 3
+          },
+          {
+            "client_name": "OUTFIT SAS",
+            "client_key": "OUTFIT",
+            "facturacion": 69999999.99,
+            "registros": 4
           },
           {
             "client_name": "TRANS BOX S. R. L.",
@@ -3779,52 +3803,45 @@
             "registros": 4
           },
           {
-            "client_name": "AEQUALIS S A",
-            "client_key": "AEQUALIS",
-            "facturacion": 51441125.93,
-            "registros": 8
-          },
-          {
             "client_name": "ITPA S.A.",
             "client_key": "ITPA",
             "facturacion": 50656325.124,
             "registros": 3
           },
           {
+            "client_name": "Managing",
+            "client_key": "MANAGING",
+            "facturacion": 50013444.0,
+            "registros": 3
+          },
+          {
+            "client_name": "Comite Ejecutivo",
+            "client_key": "COMITE EJECUTIVO",
+            "facturacion": 47183170.74,
+            "registros": 5
+          },
+          {
             "client_name": "DROGUERIA VARADERO S. A.",
             "client_key": "DROGUERIA VARADERO",
             "facturacion": 45611835.0,
             "registros": 4
-          },
+          }
+        ]
+      },
+      "2026-12": {
+        "billing_total": 15000000.0,
+        "billing_records": 1,
+        "validated_net": 0.0,
+        "profit": 0.0,
+        "profitability": null,
+        "valid_operations": 0,
+        "rentability_ranking": [],
+        "billing_ranking": [
           {
-            "client_name": "COMPLEJO AKIRA SA",
-            "client_key": "COMPLEJO AKIRA",
-            "facturacion": 42170445.28,
+            "client_name": "SANCOR COOPERATIVA DE SEGUROS",
+            "client_key": "SANCOR COOPERATIVA DE SEGUROS",
+            "facturacion": 15000000.0,
             "registros": 1
-          },
-          {
-            "client_name": "FORAIN S. A.",
-            "client_key": "FORAIN",
-            "facturacion": 40446170.72,
-            "registros": 3
-          },
-          {
-            "client_name": "EQUIS QUINCE S.A",
-            "client_key": "EQUIS QUINCE",
-            "facturacion": 38481095.5,
-            "registros": 3
-          },
-          {
-            "client_name": "SOLMARA S.A",
-            "client_key": "SOLMARA",
-            "facturacion": 35186496.14,
-            "registros": 1
-          },
-          {
-            "client_name": "HASAR SERVICIOS SOCIEDAD DE",
-            "client_key": "HASAR SERVICIOS SOCIEDAD DE",
-            "facturacion": 25100585.470000003,
-            "registros": 5
           }
         ]
       }

@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_successful_scan": "2026-11-27T20:49:00.113711Z",
+  "last_successful_scan": "2026-12-01T22:15:34.550Z",
   "folders": {
     "pendientes/2026-07": "1osCORCkNaQC6YwtD5slDIHgDC5u823cn",
     "pendientes/2026-08": "1ZjwyNrRSLepLwt1oRlNAp4tnD_7zPxJY",
@@ -13,7 +13,8 @@
     "pendientes/2026-11": "1OnlY_sVlEO_mgtIi8HCfh4WuU1D7qkCF",
     "pagos/2026-11": "1wN4I1kRPqUWaqJUT7q02Kmc4X4CPM6Ye",
     "pendientes/2026-12": "1EXyIDWP2nxFIxnp4HSldvv8o774zKtSY",
-    "pendientes/2027-01": "1ABP5B59t76H7Mkhe5qLn0v02xseC8ScL"
+    "pendientes/2027-01": "1ABP5B59t76H7Mkhe5qLn0v02xseC8ScL",
+    "pagos/2026-12": "1VWboZBnCz9_TAslOuI4OzZS5WpfVhx9q"
   },
   "documents": {
     "1jQFzxHetZ7oVOWRh8QiPeD_Bg_nh4duU": {
@@ -13161,11 +13162,11 @@
       "name": "PHOTO-2026-11-26-14-25-53.jpg",
       "mime_type": "image/jpeg",
       "size_bytes": 371367,
-      "modified_time": "",
+      "modified_time": "2026-11-26T23:04:22.557Z",
       "folder_id": "1EXyIDWP2nxFIxnp4HSldvv8o774zKtSY",
       "folder_period": "2026-12",
       "source_type": "pendientes",
-      "url": "https://drive.google.com/file/d/1g7sr-9IZz_3XLYw1OoFtbknm93nzv7KP/view"
+      "url": "https://drive.google.com/file/d/1g7sr-9IZz_3XLYw1OoFtbknm93nzv7KP/view?usp=drivesdk"
     },
     "1XAZgT-H2bFQhYMr-t7d92VdplwCR_53W": {
       "drive_id": "1XAZgT-H2bFQhYMr-t7d92VdplwCR_53W",
@@ -13260,49 +13261,61 @@
       "name": "PHOTO-2026-11-27-11-37-18.jpg",
       "mime_type": "image/jpeg",
       "size_bytes": 393923,
-      "modified_time": "",
+      "modified_time": "2026-11-27T20:48:23.858Z",
       "folder_id": "1EXyIDWP2nxFIxnp4HSldvv8o774zKtSY",
       "folder_period": "2026-12",
       "source_type": "pendientes",
-      "url": "https://drive.google.com/file/d/1wklfn02Uy8raCvwqUfMkI0g6X6rJCAme/view"
+      "url": "https://drive.google.com/file/d/1wklfn02Uy8raCvwqUfMkI0g6X6rJCAme/view?usp=drivesdk"
     },
     "1KMHHBekGaipnfW9ExQ-RP-2e7MyODzEo": {
       "drive_id": "1KMHHBekGaipnfW9ExQ-RP-2e7MyODzEo",
       "name": "PHOTO-2026-11-27-14-21-09.jpg",
       "mime_type": "image/jpeg",
       "size_bytes": 68890,
-      "modified_time": "",
+      "modified_time": "2026-11-27T20:48:23.745Z",
       "folder_id": "1EXyIDWP2nxFIxnp4HSldvv8o774zKtSY",
       "folder_period": "2026-12",
       "source_type": "pendientes",
-      "url": "https://drive.google.com/file/d/1KMHHBekGaipnfW9ExQ-RP-2e7MyODzEo/view"
+      "url": "https://drive.google.com/file/d/1KMHHBekGaipnfW9ExQ-RP-2e7MyODzEo/view?usp=drivesdk"
     },
     "14eRPU2NDhiJcprFGRfbV4pDIUFDtsAr-": {
       "drive_id": "14eRPU2NDhiJcprFGRfbV4pDIUFDtsAr-",
       "name": "PHOTO-2026-11-27-11-37-18.jpg",
       "mime_type": "image/jpeg",
       "size_bytes": 293862,
-      "modified_time": "",
+      "modified_time": "2026-11-27T20:48:23.780Z",
       "folder_id": "1ABP5B59t76H7Mkhe5qLn0v02xseC8ScL",
       "folder_period": "2027-01",
       "source_type": "pendientes",
-      "url": "https://drive.google.com/file/d/14eRPU2NDhiJcprFGRfbV4pDIUFDtsAr-/view"
+      "url": "https://drive.google.com/file/d/14eRPU2NDhiJcprFGRfbV4pDIUFDtsAr-/view?usp=drivesdk"
+    },
+    "1CX2vriK7HKUJsBLl5NzZIAyQ2IMgMYtb": {
+      "drive_id": "1CX2vriK7HKUJsBLl5NzZIAyQ2IMgMYtb",
+      "name": "HYF Y ESPORA.pdf",
+      "mime_type": "application/pdf",
+      "size_bytes": 427835,
+      "modified_time": "2026-12-01T18:18:48.171Z",
+      "folder_id": "1wN4I1kRPqUWaqJUT7q02Kmc4X4CPM6Ye",
+      "folder_period": "2026-11",
+      "source_type": "pagos",
+      "url": "https://drive.google.com/file/d/1CX2vriK7HKUJsBLl5NzZIAyQ2IMgMYtb/view?usp=drivesdk"
     }
   },
   "official_sources": {
     "facturacion_historica": {
       "drive_id": "13LybCGEaAD6e6cn9VTdoXD3N_-kbBjeV",
       "name": "FACTURACION OCTOPUS.xlsx",
-      "size_bytes": 489136,
-      "modified_time": "",
-      "local_path": "C:\\Users\\Luciano\\OneDrive\\Documentos\\OCTOPUS\\app_octopus\\data\\FACTURACION OCTOPUS.xlsx",
-      "sha256": "103e7a16a87119a92a3358e3cd84190bdcb7b4cd764a32135abc8707c7bbbb42",
-      "url": "https://docs.google.com/spreadsheets/d/13LybCGEaAD6e6cn9VTdoXD3N_-kbBjeV/edit"
+      "modified_time": "2026-12-01T20:48:12.378Z",
+      "checked_on": "2026-12-01",
+      "sha256": "8bb00908f15dd1489e54a38e3e5c445dbdda7d8dc7072e0feea938b16c7be349",
+      "url": "https://docs.google.com/spreadsheets/d/13LybCGEaAD6e6cn9VTdoXD3N_-kbBjeV/edit",
+      "verification": "Official Drive connector download. 71 new billing rows, no removed rows; economic date 2026-11-26 preserved. Source anomaly on invoice 00006-00000214: perception equals net 8828742.55, preserved without correction; requires source owner review.",
+      "size_bytes": 490304
     }
   },
   "source_baseline": {
     "manual_legacy_sha256": "aef0c86c22e8578b12c69824cce51a78144177c59991df191a79114a1a14d181",
-    "recorded_at": "2026-11-27T21:03:36+00:00"
+    "recorded_at": "2026-12-01T22:18:34+00:00"
   },
   "last_database_refresh": {
     "mode": "incremental",
@@ -13393,5 +13406,30 @@
     "sync": "23 months,109 published clients,live billing SHA and Argentina 27/11 cutoff reconciled",
     "local_smoke": "PASS: November indicators, Top20 and Daumas card; Expansion December/January monthly data and trace. Future operations excluded from November executive metrics.",
     "publication_evidence": "Final GitHub/Render result in automation memory and outputs/2026-11-27-evening-update/result.json."
+  },
+  "last_run_summary": {
+    "scan_started_at": "2026-12-01T22:15:34.550Z",
+    "scanned_candidates": 5,
+    "known_unchanged": 4,
+    "new": 1,
+    "modified_content_documents": 0,
+    "metadata_enriched": 4,
+    "duplicates": 0,
+    "billing_added": 71,
+    "billing_removed": 0,
+    "billing_net_added": 792417363.58,
+    "billing_period": "2026-11",
+    "payment_review": "15 paginas revisadas visualmente. Pagos Grupo L: Teylem HYF/Espora, Logistical HYF/Espora, Forain Espora y Equis Quince Espora. No hay cuadro de rentabilidad asociado en base; no se incorporan operaciones ni se infiere ganancia. Teylem incluye valores con vencimientos 28/11/2026 y 27/12/2026; no se distribuye rentabilidad sin cuadro. Contradiccion: paginas 12 y 14 indican fecha 27/11/2029, mientras contabilizacion, certificados y valores indican noviembre 2026. Paginas 7 y 9 cortadas en borde inferior en fuente. REVISION documental de respaldo; no altera indicadores ni fechas de operaciones existentes.",
+    "billing_source_anomaly": "Official Drive connector download. 71 new billing rows, no removed rows; economic date 2026-11-26 preserved. Source anomaly on invoice 00006-00000214: perception equals net 8828742.55, preserved without correction; requires source owner review.",
+    "new_rentability_operations": 0,
+    "previous_rentability_reviews": 2,
+    "new_document_reviews": 1,
+    "evidence": "outputs/2026-12-01-update",
+    "known_inventory_before": 1206,
+    "database_billing_added": 72,
+    "previous_source_row_now_effective": "Sancor invoice 0009-220, net15000000, period December2026: source unchanged, loaded by existing current-month rule on Dec1.",
+    "tests": "29 passed",
+    "verify_sync": "PASS 2026-12-01; live SHA matched;24 months;109 clients",
+    "local_smoke": "PASS December cards/Sancor ranking; November cards/both Top20/Ovniplast card. Existing dark-theme contrast and clipped long metric values remain; full AX values checked."
   }
 }
