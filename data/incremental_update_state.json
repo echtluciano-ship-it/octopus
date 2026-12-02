@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_successful_scan": "2026-12-02T20:57:21.618Z",
+  "last_successful_scan": "2026-12-02T22:25:13.461Z",
   "folders": {
     "pendientes/2026-07": "1osCORCkNaQC6YwtD5slDIHgDC5u823cn",
     "pendientes/2026-08": "1ZjwyNrRSLepLwt1oRlNAp4tnD_7zPxJY",
@@ -13343,29 +13343,62 @@
       "folder_period": "2026-12",
       "source_type": "pagos",
       "url": "https://drive.google.com/file/d/1yZOwZOSOYqZOxQ2mj6itHj1xZmaVIm_F/view?usp=drivesdk"
+    },
+    "1c1ujDo_KgsLaieR0dZ5gq1_Z4ycVjbiD": {
+      "drive_id": "1c1ujDo_KgsLaieR0dZ5gq1_Z4ycVjbiD",
+      "name": "PHOTO-2026-12-02-16-45-41.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 247057,
+      "modified_time": "2026-12-02T22:24:18.328Z",
+      "folder_id": "1EXyIDWP2nxFIxnp4HSldvv8o774zKtSY",
+      "folder_period": "2026-12",
+      "source_type": "pendientes",
+      "url": "https://drive.google.com/file/d/1c1ujDo_KgsLaieR0dZ5gq1_Z4ycVjbiD/view?usp=drivesdk"
+    },
+    "16dqDbB1NKQbH_qX5DuRnKzRL8cibkdfj": {
+      "drive_id": "16dqDbB1NKQbH_qX5DuRnKzRL8cibkdfj",
+      "name": "PHOTO-2026-12-02-16-45-42.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 366112,
+      "modified_time": "2026-12-02T22:24:18.301Z",
+      "folder_id": "1EXyIDWP2nxFIxnp4HSldvv8o774zKtSY",
+      "folder_period": "2026-12",
+      "source_type": "pendientes",
+      "url": "https://drive.google.com/file/d/16dqDbB1NKQbH_qX5DuRnKzRL8cibkdfj/view?usp=drivesdk"
+    },
+    "1g-imKZWTO2R8tIJBNAMzQcD0AfZZAlO0": {
+      "drive_id": "1g-imKZWTO2R8tIJBNAMzQcD0AfZZAlO0",
+      "name": "PHOTO-2026-12-02-16-45-42.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 299992,
+      "modified_time": "2026-12-02T22:24:18.271Z",
+      "folder_id": "1EXyIDWP2nxFIxnp4HSldvv8o774zKtSY",
+      "folder_period": "2026-12",
+      "source_type": "pendientes",
+      "url": "https://drive.google.com/file/d/1g-imKZWTO2R8tIJBNAMzQcD0AfZZAlO0/view?usp=drivesdk"
     }
   },
   "official_sources": {
     "facturacion_historica": {
       "drive_id": "13LybCGEaAD6e6cn9VTdoXD3N_-kbBjeV",
       "name": "FACTURACION OCTOPUS.xlsx",
-      "modified_time": "2026-12-02T20:56:34.545Z",
+      "modified_time": "2026-12-02T21:38:34.813Z",
       "checked_on": "2026-12-02",
-      "sha256": "3b899611a77f695503be32403b6d54b62a577d658fe384a92cbf421f3d88d5c0",
+      "sha256": "7c0323877bdbe339553a3cb59e16af951deaaffc0bff6bd6168e10106857e0ea",
       "url": "https://docs.google.com/spreadsheets/d/13LybCGEaAD6e6cn9VTdoXD3N_-kbBjeV/edit",
-      "verification": "Official Drive download. 11 new Alimentos y Viandas invoices, net179945864.27, December2026. No removed invoices (11 empty placeholder rows replaced). Official dates and prior invoice214 anomaly preserved; payment discrepancies documented in source_documents.csv. Refetched after live hash mismatch; second binary version has identical worksheet values.",
-      "size_bytes": 493354
+      "verification": "Official Drive new binary version; all cached worksheet rows unchanged versus prior 2December update. Existing invoice214 anomaly preserved. Three new rentability boards added separately.",
+      "size_bytes": 493330
     }
   },
   "source_baseline": {
     "manual_legacy_sha256": "aef0c86c22e8578b12c69824cce51a78144177c59991df191a79114a1a14d181",
-    "recorded_at": "2026-12-02T21:00:36+00:00"
+    "recorded_at": "2026-12-02T22:28:19+00:00"
   },
   "last_database_refresh": {
     "mode": "incremental",
-    "at": "2026-11-27T21:03:36+00:00",
+    "at": "2026-12-02T22:28:19+00:00",
     "new_operations": 0,
-    "updated_operations": 2
+    "updated_operations": 3
   },
   "last_closure_inventory": {
     "period": "2026-10",

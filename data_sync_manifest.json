@@ -1,11 +1,11 @@
 {
-  "database_sha256": "c496d8fbcc7721ba77a71ff12fc2f449d8766f4d10c42a81c9f4a333bf766803",
+  "database_sha256": "c18b6fa69f47a515ed2f888df5a3c1c103fe411f5f66beaffeeda844a32cd255",
   "source_sha256": {
-    "data/FACTURACION OCTOPUS.xlsx": "3b899611a77f695503be32403b6d54b62a577d658fe384a92cbf421f3d88d5c0",
-    "data/billing_source.json": "75edded7a0c8f222727cf5070f9ab83d31cdeb4c046bb924bd363dc950d47e96",
-    "manual_rentability_operations.csv": "4a3f2135e360caced92dda132a5032ced8a10fb83c72542ebe472f38a5716b93",
+    "data/FACTURACION OCTOPUS.xlsx": "7c0323877bdbe339553a3cb59e16af951deaaffc0bff6bd6168e10106857e0ea",
+    "data/billing_source.json": "dc61ed76a04cb2a4235b93277949b2d7f33131953112aa1706b230c27b6b4da4",
+    "manual_rentability_operations.csv": "c109fb09fbc25326b7adbaefad614191eaaace1a2383199a42082d37bfd36017",
     "client_aliases.csv": "f0d17526d75f91bd23de4be98a0c78266868fb2c6a801df0acddcd5857acb343",
-    "source_documents.csv": "54b4e668f04cec21bdf7cf5ce6f670d56d496665d1916765d54c1d008d655bbe"
+    "source_documents.csv": "f7c788bb8feeca1970a575eb8f7e34d5166fec464c7dfd1fa44f31019d472365"
   },
   "controls": {
     "as_of": "2026-12-02",
@@ -3831,11 +3831,28 @@
       "2026-12": {
         "billing_total": 194945864.27,
         "billing_records": 12,
-        "validated_net": 0.0,
-        "profit": 0.0,
-        "profitability": null,
-        "valid_operations": 0,
-        "rentability_ranking": [],
+        "validated_net": 208995284.0,
+        "profit": 12142740.0,
+        "profitability": 0.05810054546493977,
+        "valid_operations": 3,
+        "rentability_ranking": [
+          {
+            "client_name": "Alimentos Viandas",
+            "client_key": "ALIMENTOS VIANDAS",
+            "facturacion_validada": 108943796.0,
+            "ganancia_octopus": 6425690.0,
+            "rentabilidad": 0.05898169731482461,
+            "operaciones": 1
+          },
+          {
+            "client_name": "Centro Médico Amenabar",
+            "client_key": "CENTRO MEDICO AMENABAR",
+            "facturacion_validada": 100051488.0,
+            "ganancia_octopus": 5717050.0,
+            "rentabilidad": 0.057141079201140914,
+            "operaciones": 2
+          }
+        ],
         "billing_ranking": [
           {
             "client_name": "Alimentos Viandas",
@@ -3853,9 +3870,9 @@
       }
     },
     "published_clients": 109,
-    "valid_operations_all_dates": 413,
+    "valid_operations_all_dates": 416,
     "operation_states": {
-      "OK": 275,
+      "OK": 278,
       "OK_FC_NETA": 103,
       "OK_TRANSFERENCIA_1_2": 23,
       "DUPLICADO": 14,

@@ -1,9 +1,9 @@
 {
   "drive_id": "13LybCGEaAD6e6cn9VTdoXD3N_-kbBjeV",
   "name": "FACTURACION OCTOPUS.xlsx",
-  "modified_time": "2026-12-02T20:56:34.545Z",
+  "modified_time": "2026-12-02T21:38:34.813Z",
   "checked_on": "2026-12-02",
-  "sha256": "3b899611a77f695503be32403b6d54b62a577d658fe384a92cbf421f3d88d5c0",
+  "sha256": "7c0323877bdbe339553a3cb59e16af951deaaffc0bff6bd6168e10106857e0ea",
   "url": "https://docs.google.com/spreadsheets/d/13LybCGEaAD6e6cn9VTdoXD3N_-kbBjeV/edit",
-  "verification": "Official Drive download. 11 new Alimentos y Viandas invoices, net179945864.27, December2026. No removed invoices (11 empty placeholder rows replaced). Official dates and prior invoice214 anomaly preserved; payment discrepancies documented in source_documents.csv. Refetched after live hash mismatch; second binary version has identical worksheet values."
+  "verification": "Official Drive new binary version; all cached worksheet rows unchanged versus prior 2December update. Existing invoice214 anomaly preserved. Three new rentability boards added separately."
 }
