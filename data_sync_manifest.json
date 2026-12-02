@@ -1,14 +1,14 @@
 {
-  "database_sha256": "62d6118a6cfea45cc871a2536b033f900da8080e32bef23749234160c1cc42d2",
+  "database_sha256": "c496d8fbcc7721ba77a71ff12fc2f449d8766f4d10c42a81c9f4a333bf766803",
   "source_sha256": {
-    "data/FACTURACION OCTOPUS.xlsx": "8bb00908f15dd1489e54a38e3e5c445dbdda7d8dc7072e0feea938b16c7be349",
-    "data/billing_source.json": "320b94bf04e33759776bd2640cfb0270ad928ad103423be6894c01bd336c6893",
+    "data/FACTURACION OCTOPUS.xlsx": "3b899611a77f695503be32403b6d54b62a577d658fe384a92cbf421f3d88d5c0",
+    "data/billing_source.json": "75edded7a0c8f222727cf5070f9ab83d31cdeb4c046bb924bd363dc950d47e96",
     "manual_rentability_operations.csv": "4a3f2135e360caced92dda132a5032ced8a10fb83c72542ebe472f38a5716b93",
     "client_aliases.csv": "f0d17526d75f91bd23de4be98a0c78266868fb2c6a801df0acddcd5857acb343",
-    "source_documents.csv": "9765f79fceba149a062696db50dc81ae456d70c9a4db78bc505eb0d099dc4157"
+    "source_documents.csv": "54b4e668f04cec21bdf7cf5ce6f670d56d496665d1916765d54c1d008d655bbe"
   },
   "controls": {
-    "as_of": "2026-12-01",
+    "as_of": "2026-12-02",
     "months": {
       "2025-01": {
         "billing_total": 1734932092.47,
@@ -3829,14 +3829,20 @@
         ]
       },
       "2026-12": {
-        "billing_total": 15000000.0,
-        "billing_records": 1,
+        "billing_total": 194945864.27,
+        "billing_records": 12,
         "validated_net": 0.0,
         "profit": 0.0,
         "profitability": null,
         "valid_operations": 0,
         "rentability_ranking": [],
         "billing_ranking": [
+          {
+            "client_name": "Alimentos Viandas",
+            "client_key": "ALIMENTOS VIANDAS",
+            "facturacion": 179945864.26999998,
+            "registros": 11
+          },
           {
             "client_name": "SANCOR COOPERATIVA DE SEGUROS",
             "client_key": "SANCOR COOPERATIVA DE SEGUROS",

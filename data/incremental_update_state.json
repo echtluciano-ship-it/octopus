@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_successful_scan": "2026-12-01T22:15:34.550Z",
+  "last_successful_scan": "2026-12-02T20:57:21.618Z",
   "folders": {
     "pendientes/2026-07": "1osCORCkNaQC6YwtD5slDIHgDC5u823cn",
     "pendientes/2026-08": "1ZjwyNrRSLepLwt1oRlNAp4tnD_7zPxJY",
@@ -13299,23 +13299,67 @@
       "folder_period": "2026-11",
       "source_type": "pagos",
       "url": "https://drive.google.com/file/d/1CX2vriK7HKUJsBLl5NzZIAyQ2IMgMYtb/view?usp=drivesdk"
+    },
+    "1uKwrrHWJTHPUepHkW7t1sjMX2w7OxieG": {
+      "drive_id": "1uKwrrHWJTHPUepHkW7t1sjMX2w7OxieG",
+      "name": "Ordenes de Pago HYF DISTRIBUCIONES SA CMA 2-12-26.pdf",
+      "mime_type": "application/pdf",
+      "size_bytes": 59034,
+      "modified_time": "2026-12-02T19:08:47.931Z",
+      "folder_id": "1VWboZBnCz9_TAslOuI4OzZS5WpfVhx9q",
+      "folder_period": "2026-12",
+      "source_type": "pagos",
+      "url": "https://drive.google.com/file/d/1uKwrrHWJTHPUepHkW7t1sjMX2w7OxieG/view?usp=drivesdk"
+    },
+    "1-klK2CQEhXG7_zGoHOHIIHIX9DzybolH": {
+      "drive_id": "1-klK2CQEhXG7_zGoHOHIIHIX9DzybolH",
+      "name": "ORDEN_DE_PAGO_13637.pdf",
+      "mime_type": "application/pdf",
+      "size_bytes": 55603,
+      "modified_time": "2026-12-02T19:08:47.886Z",
+      "folder_id": "1VWboZBnCz9_TAslOuI4OzZS5WpfVhx9q",
+      "folder_period": "2026-12",
+      "source_type": "pagos",
+      "url": "https://drive.google.com/file/d/1-klK2CQEhXG7_zGoHOHIIHIX9DzybolH/view?usp=drivesdk"
+    },
+    "1gycG8Xwm3ITB_BbAGNpXNGzZnnbKulV0": {
+      "drive_id": "1gycG8Xwm3ITB_BbAGNpXNGzZnnbKulV0",
+      "name": "ORDEN_DE_PAGO_13635.pdf",
+      "mime_type": "application/pdf",
+      "size_bytes": 56297,
+      "modified_time": "2026-12-02T19:08:47.760Z",
+      "folder_id": "1VWboZBnCz9_TAslOuI4OzZS5WpfVhx9q",
+      "folder_period": "2026-12",
+      "source_type": "pagos",
+      "url": "https://drive.google.com/file/d/1gycG8Xwm3ITB_BbAGNpXNGzZnnbKulV0/view?usp=drivesdk"
+    },
+    "1yZOwZOSOYqZOxQ2mj6itHj1xZmaVIm_F": {
+      "drive_id": "1yZOwZOSOYqZOxQ2mj6itHj1xZmaVIm_F",
+      "name": "Ordenes de Pago DISTRIBUIDORA ESPORA SRL CMA 2-12-26.pdf",
+      "mime_type": "application/pdf",
+      "size_bytes": 59126,
+      "modified_time": "2026-12-02T19:08:47.571Z",
+      "folder_id": "1VWboZBnCz9_TAslOuI4OzZS5WpfVhx9q",
+      "folder_period": "2026-12",
+      "source_type": "pagos",
+      "url": "https://drive.google.com/file/d/1yZOwZOSOYqZOxQ2mj6itHj1xZmaVIm_F/view?usp=drivesdk"
     }
   },
   "official_sources": {
     "facturacion_historica": {
       "drive_id": "13LybCGEaAD6e6cn9VTdoXD3N_-kbBjeV",
       "name": "FACTURACION OCTOPUS.xlsx",
-      "modified_time": "2026-12-01T20:48:12.378Z",
-      "checked_on": "2026-12-01",
-      "sha256": "8bb00908f15dd1489e54a38e3e5c445dbdda7d8dc7072e0feea938b16c7be349",
+      "modified_time": "2026-12-02T20:56:34.545Z",
+      "checked_on": "2026-12-02",
+      "sha256": "3b899611a77f695503be32403b6d54b62a577d658fe384a92cbf421f3d88d5c0",
       "url": "https://docs.google.com/spreadsheets/d/13LybCGEaAD6e6cn9VTdoXD3N_-kbBjeV/edit",
-      "verification": "Official Drive connector download. 71 new billing rows, no removed rows; economic date 2026-11-26 preserved. Source anomaly on invoice 00006-00000214: perception equals net 8828742.55, preserved without correction; requires source owner review.",
-      "size_bytes": 490304
+      "verification": "Official Drive download. 11 new Alimentos y Viandas invoices, net179945864.27, December2026. No removed invoices (11 empty placeholder rows replaced). Official dates and prior invoice214 anomaly preserved; payment discrepancies documented in source_documents.csv. Refetched after live hash mismatch; second binary version has identical worksheet values.",
+      "size_bytes": 493354
     }
   },
   "source_baseline": {
     "manual_legacy_sha256": "aef0c86c22e8578b12c69824cce51a78144177c59991df191a79114a1a14d181",
-    "recorded_at": "2026-12-01T22:18:34+00:00"
+    "recorded_at": "2026-12-02T21:00:36+00:00"
   },
   "last_database_refresh": {
     "mode": "incremental",

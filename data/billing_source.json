@@ -1,9 +1,9 @@
 {
   "drive_id": "13LybCGEaAD6e6cn9VTdoXD3N_-kbBjeV",
   "name": "FACTURACION OCTOPUS.xlsx",
-  "modified_time": "2026-12-01T20:48:12.378Z",
-  "checked_on": "2026-12-01",
-  "sha256": "8bb00908f15dd1489e54a38e3e5c445dbdda7d8dc7072e0feea938b16c7be349",
+  "modified_time": "2026-12-02T20:56:34.545Z",
+  "checked_on": "2026-12-02",
+  "sha256": "3b899611a77f695503be32403b6d54b62a577d658fe384a92cbf421f3d88d5c0",
   "url": "https://docs.google.com/spreadsheets/d/13LybCGEaAD6e6cn9VTdoXD3N_-kbBjeV/edit",
-  "verification": "Official Drive connector download. 71 new billing rows, no removed rows; economic date 2026-11-26 preserved. Source anomaly on invoice 00006-00000214: perception equals net 8828742.55, preserved without correction; requires source owner review."
+  "verification": "Official Drive download. 11 new Alimentos y Viandas invoices, net179945864.27, December2026. No removed invoices (11 empty placeholder rows replaced). Official dates and prior invoice214 anomaly preserved; payment discrepancies documented in source_documents.csv. Refetched after live hash mismatch; second binary version has identical worksheet values."
 }
