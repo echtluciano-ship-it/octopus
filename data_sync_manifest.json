@@ -1,14 +1,14 @@
 {
-  "database_sha256": "c18b6fa69f47a515ed2f888df5a3c1c103fe411f5f66beaffeeda844a32cd255",
+  "database_sha256": "6f4d412a8c5ed3d549aa8d371528fccd4a819b289ee60906c5eac2ef6fdfd5ce",
   "source_sha256": {
-    "data/FACTURACION OCTOPUS.xlsx": "7c0323877bdbe339553a3cb59e16af951deaaffc0bff6bd6168e10106857e0ea",
-    "data/billing_source.json": "dc61ed76a04cb2a4235b93277949b2d7f33131953112aa1706b230c27b6b4da4",
-    "manual_rentability_operations.csv": "c109fb09fbc25326b7adbaefad614191eaaace1a2383199a42082d37bfd36017",
+    "data/FACTURACION OCTOPUS.xlsx": "0abaf515b7824d8e51a81c89e1ac4eb5ab7367519a3994ae9b0c1f167ab5794d",
+    "data/billing_source.json": "5d5c96b2aa8616021a1afb4b38309849c023b8e0bb616325705e14c5e7b889f3",
+    "manual_rentability_operations.csv": "8694341352680b6f89b506277708b04bec1fa1603b910192702693f41d52d8e0",
     "client_aliases.csv": "f0d17526d75f91bd23de4be98a0c78266868fb2c6a801df0acddcd5857acb343",
-    "source_documents.csv": "f7c788bb8feeca1970a575eb8f7e34d5166fec464c7dfd1fa44f31019d472365"
+    "source_documents.csv": "6445bc856ee72a0f71df7f9979e41ae994e01f413dfce8b859e3d7bcc49d87c3"
   },
   "controls": {
-    "as_of": "2026-12-02",
+    "as_of": "2026-12-03",
     "months": {
       "2025-01": {
         "billing_total": 1734932092.47,
@@ -3537,8 +3537,8 @@
         ]
       },
       "2026-11": {
-        "billing_total": 4047789033.98,
-        "billing_records": 258,
+        "billing_total": 4107293166.66,
+        "billing_records": 259,
         "validated_net": 2397653523.1,
         "profit": 149190976.24,
         "profitability": 0.06222374283966868,
@@ -3803,6 +3803,12 @@
             "registros": 4
           },
           {
+            "client_name": "MUTUAL ASOCIACION DE CONDUCTORES",
+            "client_key": "MUTUAL ASOCIACION DE CONDUCTORES",
+            "facturacion": 59504132.68,
+            "registros": 1
+          },
+          {
             "client_name": "ITPA S.A.",
             "client_key": "ITPA",
             "facturacion": 50656325.124,
@@ -3819,30 +3825,24 @@
             "client_key": "COMITE EJECUTIVO",
             "facturacion": 47183170.74,
             "registros": 5
-          },
-          {
-            "client_name": "DROGUERIA VARADERO S. A.",
-            "client_key": "DROGUERIA VARADERO",
-            "facturacion": 45611835.0,
-            "registros": 4
           }
         ]
       },
       "2026-12": {
         "billing_total": 194945864.27,
         "billing_records": 12,
-        "validated_net": 208995284.0,
-        "profit": 12142740.0,
-        "profitability": 0.05810054546493977,
-        "valid_operations": 3,
+        "validated_net": 279997349.0,
+        "profit": 16330581.0,
+        "profitability": 0.05832405577525664,
+        "valid_operations": 4,
         "rentability_ranking": [
           {
             "client_name": "Alimentos Viandas",
             "client_key": "ALIMENTOS VIANDAS",
-            "facturacion_validada": 108943796.0,
-            "ganancia_octopus": 6425690.0,
-            "rentabilidad": 0.05898169731482461,
-            "operaciones": 1
+            "facturacion_validada": 179945861.0,
+            "ganancia_octopus": 10613531.0,
+            "rentabilidad": 0.058981801198528264,
+            "operaciones": 2
           },
           {
             "client_name": "Centro Médico Amenabar",
@@ -3870,14 +3870,14 @@
       }
     },
     "published_clients": 109,
-    "valid_operations_all_dates": 416,
+    "valid_operations_all_dates": 417,
     "operation_states": {
-      "OK": 278,
+      "OK": 279,
       "OK_FC_NETA": 103,
       "OK_TRANSFERENCIA_1_2": 23,
       "DUPLICADO": 14,
       "OK_MULTI_MONTH_SPLIT": 12,
-      "REVISION": 2,
+      "REVISION": 3,
       "EXCLUIDO": 2,
       "NO_PROCESAR": 2,
       "VALIDADO_SIN_FC_NETA": 1

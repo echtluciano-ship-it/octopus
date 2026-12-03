@@ -1,9 +1,9 @@
 {
   "drive_id": "13LybCGEaAD6e6cn9VTdoXD3N_-kbBjeV",
   "name": "FACTURACION OCTOPUS.xlsx",
-  "modified_time": "2026-12-02T21:38:34.813Z",
-  "checked_on": "2026-12-02",
-  "sha256": "7c0323877bdbe339553a3cb59e16af951deaaffc0bff6bd6168e10106857e0ea",
+  "modified_time": "2026-12-03T14:25:47.012Z",
+  "checked_on": "2026-12-03",
+  "sha256": "0abaf515b7824d8e51a81c89e1ac4eb5ab7367519a3994ae9b0c1f167ab5794d",
   "url": "https://docs.google.com/spreadsheets/d/13LybCGEaAD6e6cn9VTdoXD3N_-kbBjeV/edit",
-  "verification": "Official Drive new binary version; all cached worksheet rows unchanged versus prior 2December update. Existing invoice214 anomaly preserved. Three new rentability boards added separately."
+  "verification": "Official Drive: one new Mutual Asociacion de Conductores invoice0021-00040181 net59504132.68, replaces empty placeholder. Existing invoice214 anomaly preserved. Delta evidence outputs/2026-12-03-update/billing-diff.json."
 }
