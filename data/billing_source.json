@@ -1,9 +1,9 @@
 {
   "drive_id": "13LybCGEaAD6e6cn9VTdoXD3N_-kbBjeV",
   "name": "FACTURACION OCTOPUS.xlsx",
-  "modified_time": "2026-12-03T14:25:47.012Z",
+  "modified_time": "2026-12-03T20:12:46.426Z",
   "checked_on": "2026-12-03",
-  "sha256": "0abaf515b7824d8e51a81c89e1ac4eb5ab7367519a3994ae9b0c1f167ab5794d",
+  "sha256": "82c160ca6843d8448a56cd93f4cd402261f959978525d4374b69dd2409411c7f",
   "url": "https://docs.google.com/spreadsheets/d/13LybCGEaAD6e6cn9VTdoXD3N_-kbBjeV/edit",
-  "verification": "Official Drive: one new Mutual Asociacion de Conductores invoice0021-00040181 net59504132.68, replaces empty placeholder. Existing invoice214 anomaly preserved. Delta evidence outputs/2026-12-03-update/billing-diff.json."
+  "verification": "Official Drive: four new December invoices replace four empty placeholders; Jayor 0014-77153/77152 and Asociacion del Personal Aero B0014-13632/Faro00001-00000003. Net added103348119.59. Existing invoice214 anomaly preserved. Evidence outputs/2026-12-03-evening/billing-diff.json."
 }

@@ -1,11 +1,11 @@
 {
-  "database_sha256": "6f4d412a8c5ed3d549aa8d371528fccd4a819b289ee60906c5eac2ef6fdfd5ce",
+  "database_sha256": "845455a1617db8c9424e78892c17db352bb1c19da72831ac55bf94ec71951cb1",
   "source_sha256": {
-    "data/FACTURACION OCTOPUS.xlsx": "0abaf515b7824d8e51a81c89e1ac4eb5ab7367519a3994ae9b0c1f167ab5794d",
-    "data/billing_source.json": "5d5c96b2aa8616021a1afb4b38309849c023b8e0bb616325705e14c5e7b889f3",
-    "manual_rentability_operations.csv": "8694341352680b6f89b506277708b04bec1fa1603b910192702693f41d52d8e0",
+    "data/FACTURACION OCTOPUS.xlsx": "82c160ca6843d8448a56cd93f4cd402261f959978525d4374b69dd2409411c7f",
+    "data/billing_source.json": "f5bb6e07f2e0a2ffaafda7d8175c376df64231e2be9a0576ee491f5d49a39856",
+    "manual_rentability_operations.csv": "829583c0bdced4dbd78cfc5aa458bae0bf6d0d0d3e6b95d4320fd6e397db473a",
     "client_aliases.csv": "f0d17526d75f91bd23de4be98a0c78266868fb2c6a801df0acddcd5857acb343",
-    "source_documents.csv": "6445bc856ee72a0f71df7f9979e41ae994e01f413dfce8b859e3d7bcc49d87c3"
+    "source_documents.csv": "aa809842bf7ebde717f16b1de27d975ff89cadf1f75b99d2f18dc5db417c7870"
   },
   "controls": {
     "as_of": "2026-12-03",
@@ -3829,12 +3829,12 @@
         ]
       },
       "2026-12": {
-        "billing_total": 194945864.27,
-        "billing_records": 12,
-        "validated_net": 279997349.0,
-        "profit": 16330581.0,
-        "profitability": 0.05832405577525664,
-        "valid_operations": 4,
+        "billing_total": 298293983.86,
+        "billing_records": 16,
+        "validated_net": 309886389.0,
+        "profit": 18029549.0,
+        "profitability": 0.058181158127600115,
+        "valid_operations": 6,
         "rentability_ranking": [
           {
             "client_name": "Alimentos Viandas",
@@ -3851,6 +3851,14 @@
             "ganancia_octopus": 5717050.0,
             "rentabilidad": 0.057141079201140914,
             "operaciones": 2
+          },
+          {
+            "client_name": "Drogueria Meta",
+            "client_key": "DROGUERIA META",
+            "facturacion_validada": 29889040.0,
+            "ganancia_octopus": 1698968.0,
+            "rentabilidad": 0.056842508156836086,
+            "operaciones": 2
           }
         ],
         "billing_ranking": [
@@ -3859,6 +3867,18 @@
             "client_key": "ALIMENTOS VIANDAS",
             "facturacion": 179945864.26999998,
             "registros": 11
+          },
+          {
+            "client_name": "LABORATORIOS JAYOR S.R.L.",
+            "client_key": "LABORATORIOS JAYOR",
+            "facturacion": 83234571.24,
+            "registros": 2
+          },
+          {
+            "client_name": "ASOCIACION DEL PERSONAL AERO",
+            "client_key": "ASOCIACION DEL PERSONAL AERO",
+            "facturacion": 20113548.35,
+            "registros": 2
           },
           {
             "client_name": "SANCOR COOPERATIVA DE SEGUROS",
@@ -3870,10 +3890,10 @@
       }
     },
     "published_clients": 109,
-    "valid_operations_all_dates": 417,
+    "valid_operations_all_dates": 425,
     "operation_states": {
       "OK": 279,
-      "OK_FC_NETA": 103,
+      "OK_FC_NETA": 111,
       "OK_TRANSFERENCIA_1_2": 23,
       "DUPLICADO": 14,
       "OK_MULTI_MONTH_SPLIT": 12,
