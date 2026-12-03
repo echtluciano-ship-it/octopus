@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_successful_scan": "2026-12-03T20:17:12.306Z",
+  "last_successful_scan": "2026-12-03T21:00:40.083442+00:00",
   "folders": {
     "pendientes/2026-07": "1osCORCkNaQC6YwtD5slDIHgDC5u823cn",
     "pendientes/2026-08": "1ZjwyNrRSLepLwt1oRlNAp4tnD_7zPxJY",
@@ -13657,17 +13657,17 @@
     "facturacion_historica": {
       "drive_id": "13LybCGEaAD6e6cn9VTdoXD3N_-kbBjeV",
       "name": "FACTURACION OCTOPUS.xlsx",
-      "modified_time": "2026-12-03T20:12:46.426Z",
+      "modified_time": "2026-12-03T20:52:16.682Z",
       "checked_on": "2026-12-03",
-      "sha256": "82c160ca6843d8448a56cd93f4cd402261f959978525d4374b69dd2409411c7f",
+      "sha256": "e1e6fa5829a383b7657e32eea97cf600f13f86dff1b4076d44032b33004e452c",
       "url": "https://docs.google.com/spreadsheets/d/13LybCGEaAD6e6cn9VTdoXD3N_-kbBjeV/edit",
-      "verification": "Official Drive: four new December invoices replace four empty placeholders; Jayor 0014-77153/77152 and Asociacion del Personal Aero B0014-13632/Faro00001-00000003. Net added103348119.59. Existing invoice214 anomaly preserved. Evidence outputs/2026-12-03-evening/billing-diff.json.",
-      "size_bytes": 491189
+      "verification": "Official Drive binary changed; all worksheet cached values identical to previous version. No added/removed billing operations. Existing contradictions retained. Evidence outputs/2026-12-03-automation/billing-diff.json.",
+      "size_bytes": 493588
     }
   },
   "source_baseline": {
     "manual_legacy_sha256": "aef0c86c22e8578b12c69824cce51a78144177c59991df191a79114a1a14d181",
-    "recorded_at": "2026-12-03T20:21:56+00:00"
+    "recorded_at": "2026-12-03T21:02:42+00:00"
   },
   "last_database_refresh": {
     "mode": "incremental",
