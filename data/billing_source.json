@@ -1,9 +1,9 @@
 {
   "drive_id": "13LybCGEaAD6e6cn9VTdoXD3N_-kbBjeV",
   "name": "FACTURACION OCTOPUS.xlsx",
-  "modified_time": "2026-12-03T20:52:16.682Z",
-  "checked_on": "2026-12-03",
-  "sha256": "e1e6fa5829a383b7657e32eea97cf600f13f86dff1b4076d44032b33004e452c",
+  "modified_time": "2026-12-04T17:57:29.387Z",
+  "checked_on": "2026-12-04",
+  "sha256": "e2c5d1b956710be3c8093e87e52051bbe4c97dac0a761ef346eccd77ea89a707",
   "url": "https://docs.google.com/spreadsheets/d/13LybCGEaAD6e6cn9VTdoXD3N_-kbBjeV/edit",
-  "verification": "Official Drive binary changed; all worksheet cached values identical to previous version. No added/removed billing operations. Existing contradictions retained. Evidence outputs/2026-12-03-automation/billing-diff.json."
+  "verification": "Official Drive binary changed; worksheet cached values identical. No added/removed billing rows. Prior contradictions retained. Evidence outputs/2026-12-04-update/billing-diff.json."
 }

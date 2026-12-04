@@ -1,14 +1,14 @@
 {
-  "database_sha256": "845455a1617db8c9424e78892c17db352bb1c19da72831ac55bf94ec71951cb1",
+  "database_sha256": "09394b772b6e5286ffb9d34ca553e0978a3e0a98ae859d589b1d8dcea1c64535",
   "source_sha256": {
-    "data/FACTURACION OCTOPUS.xlsx": "e1e6fa5829a383b7657e32eea97cf600f13f86dff1b4076d44032b33004e452c",
-    "data/billing_source.json": "f98a0154779c8c0bfe661ae9addf09c464486263052dd684f896b20e5436478c",
-    "manual_rentability_operations.csv": "829583c0bdced4dbd78cfc5aa458bae0bf6d0d0d3e6b95d4320fd6e397db473a",
+    "data/FACTURACION OCTOPUS.xlsx": "e2c5d1b956710be3c8093e87e52051bbe4c97dac0a761ef346eccd77ea89a707",
+    "data/billing_source.json": "1c5c3a20da8c46ea25d80ca348001bb27d94fe3e69bd516a7237e63e45fb8ff2",
+    "manual_rentability_operations.csv": "57af8bcfe2b4270cbe1479026490ad0903529a31ea4d70ffb108ec88e7638ee8",
     "client_aliases.csv": "f0d17526d75f91bd23de4be98a0c78266868fb2c6a801df0acddcd5857acb343",
-    "source_documents.csv": "aa809842bf7ebde717f16b1de27d975ff89cadf1f75b99d2f18dc5db417c7870"
+    "source_documents.csv": "4612bb5e95ecf586003d998cd0989514abfef09311365ff8b971c31cf5eba1ac"
   },
   "controls": {
-    "as_of": "2026-12-03",
+    "as_of": "2026-12-04",
     "months": {
       "2025-01": {
         "billing_total": 1734932092.47,
@@ -3539,10 +3539,10 @@
       "2026-11": {
         "billing_total": 4107293166.66,
         "billing_records": 259,
-        "validated_net": 2397653523.1,
-        "profit": 149190976.24,
-        "profitability": 0.06222374283966868,
-        "valid_operations": 78,
+        "validated_net": 2437675098.1,
+        "profit": 151432055.24,
+        "profitability": 0.062121508874595666,
+        "valid_operations": 79,
         "rentability_ranking": [
           {
             "client_name": "DGSAPIENS S.A.S",
@@ -3831,11 +3831,19 @@
       "2026-12": {
         "billing_total": 298293983.86,
         "billing_records": 16,
-        "validated_net": 309886389.0,
-        "profit": 18029549.0,
-        "profitability": 0.058181158127600115,
-        "valid_operations": 6,
+        "validated_net": 381980455.0,
+        "profit": 23076133.0,
+        "profitability": 0.06041181609671626,
+        "valid_operations": 8,
         "rentability_ranking": [
+          {
+            "client_name": "LABORATORIOS JAYOR S.R.L.",
+            "client_key": "LABORATORIOS JAYOR",
+            "facturacion_validada": 72094066.0,
+            "ganancia_octopus": 5046584.0,
+            "rentabilidad": 0.06999999140012439,
+            "operaciones": 2
+          },
           {
             "client_name": "Alimentos Viandas",
             "client_key": "ALIMENTOS VIANDAS",
@@ -3889,15 +3897,15 @@
         ]
       }
     },
-    "published_clients": 109,
-    "valid_operations_all_dates": 425,
+    "published_clients": 110,
+    "valid_operations_all_dates": 431,
     "operation_states": {
       "OK": 279,
-      "OK_FC_NETA": 111,
+      "OK_FC_NETA": 117,
       "OK_TRANSFERENCIA_1_2": 23,
       "DUPLICADO": 14,
       "OK_MULTI_MONTH_SPLIT": 12,
-      "REVISION": 3,
+      "REVISION": 4,
       "EXCLUIDO": 2,
       "NO_PROCESAR": 2,
       "VALIDADO_SIN_FC_NETA": 1
