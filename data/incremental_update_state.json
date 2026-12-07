@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_successful_scan": "2026-12-07T00:44:07.260Z",
+  "last_successful_scan": "2026-12-07T21:04:33.597Z",
   "folders": {
     "pendientes/2026-07": "1osCORCkNaQC6YwtD5slDIHgDC5u823cn",
     "pendientes/2026-08": "1ZjwyNrRSLepLwt1oRlNAp4tnD_7zPxJY",
@@ -13877,17 +13877,17 @@
     "facturacion_historica": {
       "drive_id": "13LybCGEaAD6e6cn9VTdoXD3N_-kbBjeV",
       "name": "FACTURACION OCTOPUS.xlsx",
-      "modified_time": "2026-12-07T00:36:02.312Z",
-      "checked_on": "2026-12-06",
-      "sha256": "0cb850df27e76d11bbf66aad02308aaeeb92f67ca558d5bdba9bf1a5a1cfa0fe",
+      "modified_time": "2026-12-07T14:51:00.286Z",
+      "checked_on": "2026-12-07",
+      "sha256": "0743b1c5b64cf1fb5ebe2b172567e0633185ab6ef58af0b7268d2e22f7ddc6a8",
       "url": "https://docs.google.com/spreadsheets/d/13LybCGEaAD6e6cn9VTdoXD3N_-kbBjeV/edit",
-      "verification": "Official Drive binary changed; all cached worksheet values identical. No billing operations changed. Existing reviews preserved. Evidence outputs/2026-12-06-update/billing-diff.json.",
-      "size_bytes": 493672
+      "verification": "Official Drive binary changed; all cached worksheet values identical. No billing operations changed. Existing reviews preserved. Evidence outputs/2026-12-07-update/billing-diff.json.",
+      "size_bytes": 493666
     }
   },
   "source_baseline": {
     "manual_legacy_sha256": "aef0c86c22e8578b12c69824cce51a78144177c59991df191a79114a1a14d181",
-    "recorded_at": "2026-12-07T00:47:41+00:00"
+    "recorded_at": "2026-12-07T21:05:51+00:00"
   },
   "last_database_refresh": {
     "mode": "incremental",
