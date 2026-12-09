@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_successful_scan": "2026-12-08T20:58:05.735Z",
+  "last_successful_scan": "2026-12-09T19:41:58.945Z",
   "folders": {
     "pendientes/2026-07": "1osCORCkNaQC6YwtD5slDIHgDC5u823cn",
     "pendientes/2026-08": "1ZjwyNrRSLepLwt1oRlNAp4tnD_7zPxJY",
@@ -13871,28 +13871,160 @@
       "folder_period": "2026-12",
       "source_type": "pendientes",
       "url": "https://drive.google.com/file/d/1PCJxHpisEe35Lhm65yMMNS3o3sF4GBjV/view?usp=drivesdk"
+    },
+    "1BRJei6hxoE1NsJduc-ENd9ORIYEZYpSN": {
+      "drive_id": "1BRJei6hxoE1NsJduc-ENd9ORIYEZYpSN",
+      "name": "PHOTO-2026-12-09-11-25-13.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 406645,
+      "modified_time": "2026-12-09T19:38:08.584Z",
+      "folder_id": "1EXyIDWP2nxFIxnp4HSldvv8o774zKtSY",
+      "folder_period": "2026-12",
+      "source_type": "pendientes",
+      "url": "https://drive.google.com/file/d/1BRJei6hxoE1NsJduc-ENd9ORIYEZYpSN/view?usp=drivesdk"
+    },
+    "1ViLNOetPlxRr5eyVLC9msbbKRFHdPkQ8": {
+      "drive_id": "1ViLNOetPlxRr5eyVLC9msbbKRFHdPkQ8",
+      "name": "PHOTO-2026-12-09-12-46-23.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 433233,
+      "modified_time": "2026-12-09T19:38:08.557Z",
+      "folder_id": "1EXyIDWP2nxFIxnp4HSldvv8o774zKtSY",
+      "folder_period": "2026-12",
+      "source_type": "pendientes",
+      "url": "https://drive.google.com/file/d/1ViLNOetPlxRr5eyVLC9msbbKRFHdPkQ8/view?usp=drivesdk"
+    },
+    "1v4RteSaMPBl0T8SYjrwsKdgsuH7PiF55": {
+      "drive_id": "1v4RteSaMPBl0T8SYjrwsKdgsuH7PiF55",
+      "name": "PHOTO-2026-12-09-12-06-02.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 322609,
+      "modified_time": "2026-12-09T19:38:08.490Z",
+      "folder_id": "1EXyIDWP2nxFIxnp4HSldvv8o774zKtSY",
+      "folder_period": "2026-12",
+      "source_type": "pendientes",
+      "url": "https://drive.google.com/file/d/1v4RteSaMPBl0T8SYjrwsKdgsuH7PiF55/view?usp=drivesdk"
+    },
+    "1n0Sh07qJ7XUIJXTdOYE8K9hHY9MuiOmX": {
+      "drive_id": "1n0Sh07qJ7XUIJXTdOYE8K9hHY9MuiOmX",
+      "name": "PHOTO-2026-12-09-11-30-51.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 315409,
+      "modified_time": "2026-12-09T19:38:05.742Z",
+      "folder_id": "1EXyIDWP2nxFIxnp4HSldvv8o774zKtSY",
+      "folder_period": "2026-12",
+      "source_type": "pendientes",
+      "url": "https://drive.google.com/file/d/1n0Sh07qJ7XUIJXTdOYE8K9hHY9MuiOmX/view?usp=drivesdk"
+    },
+    "190Epz1ontOAH6tNemFMzFffQrI0jJbtP": {
+      "drive_id": "190Epz1ontOAH6tNemFMzFffQrI0jJbtP",
+      "name": "PHOTO-2026-12-09-12-46-23.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 127208,
+      "modified_time": "2026-12-09T19:38:01.742Z",
+      "folder_id": "1EXyIDWP2nxFIxnp4HSldvv8o774zKtSY",
+      "folder_period": "2026-12",
+      "source_type": "pendientes",
+      "url": "https://drive.google.com/file/d/190Epz1ontOAH6tNemFMzFffQrI0jJbtP/view?usp=drivesdk"
+    },
+    "1xUj1K6RElB9-DMMmjw9DnEkz9XOiA9fJ": {
+      "drive_id": "1xUj1K6RElB9-DMMmjw9DnEkz9XOiA9fJ",
+      "name": "PHOTO-2026-12-08-15-37-30.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 13036,
+      "modified_time": "2026-12-09T19:38:00.938Z",
+      "folder_id": "1EXyIDWP2nxFIxnp4HSldvv8o774zKtSY",
+      "folder_period": "2026-12",
+      "source_type": "pendientes",
+      "url": "https://drive.google.com/file/d/1xUj1K6RElB9-DMMmjw9DnEkz9XOiA9fJ/view?usp=drivesdk"
+    },
+    "1iLgeTm7cJJiZJnb6gDlg1Ph1mkx_F472": {
+      "drive_id": "1iLgeTm7cJJiZJnb6gDlg1Ph1mkx_F472",
+      "name": "HYF DISTRIBUCIONES S.A. RETENCION 02-12.pdf",
+      "mime_type": "application/pdf",
+      "size_bytes": 204463,
+      "modified_time": "2026-12-09T19:40:47.589Z",
+      "folder_id": "1VWboZBnCz9_TAslOuI4OzZS5WpfVhx9q",
+      "folder_period": "2026-12",
+      "source_type": "pagos",
+      "url": "https://drive.google.com/file/d/1iLgeTm7cJJiZJnb6gDlg1Ph1mkx_F472/view?usp=drivesdk"
+    },
+    "1VFuc2XbMFyySjux54U5awKt9HtUKkyGS": {
+      "drive_id": "1VFuc2XbMFyySjux54U5awKt9HtUKkyGS",
+      "name": "DetalleEcheque-JXON1W3DDEV2Z64-Emitidos-20261209.pdf",
+      "mime_type": "application/pdf",
+      "size_bytes": 3394,
+      "modified_time": "2026-12-09T19:40:47.557Z",
+      "folder_id": "1VWboZBnCz9_TAslOuI4OzZS5WpfVhx9q",
+      "folder_period": "2026-12",
+      "source_type": "pagos",
+      "url": "https://drive.google.com/file/d/1VFuc2XbMFyySjux54U5awKt9HtUKkyGS/view?usp=drivesdk"
+    },
+    "12IAh16J1Hu_SzZ6N3VozpXpBjk2OUx76": {
+      "drive_id": "12IAh16J1Hu_SzZ6N3VozpXpBjk2OUx76",
+      "name": "OP 00012-00008031.pdf",
+      "mime_type": "application/pdf",
+      "size_bytes": 61560,
+      "modified_time": "2026-12-09T19:40:47.537Z",
+      "folder_id": "1VWboZBnCz9_TAslOuI4OzZS5WpfVhx9q",
+      "folder_period": "2026-12",
+      "source_type": "pagos",
+      "url": "https://drive.google.com/file/d/12IAh16J1Hu_SzZ6N3VozpXpBjk2OUx76/view?usp=drivesdk"
+    },
+    "1K_s3fwIzUZJnCzrJSn4p_QiEUQ6gMtxJ": {
+      "drive_id": "1K_s3fwIzUZJnCzrJSn4p_QiEUQ6gMtxJ",
+      "name": "Cheque434_DISTRIBUIDORA ESPORA SRL_30708609982.pdf",
+      "mime_type": "application/pdf",
+      "size_bytes": 4958,
+      "modified_time": "2026-12-09T19:40:47.532Z",
+      "folder_id": "1VWboZBnCz9_TAslOuI4OzZS5WpfVhx9q",
+      "folder_period": "2026-12",
+      "source_type": "pagos",
+      "url": "https://drive.google.com/file/d/1K_s3fwIzUZJnCzrJSn4p_QiEUQ6gMtxJ/view?usp=drivesdk"
+    },
+    "16sKWjwUYGQC22K2SnS7QlBuZBpSjXug4": {
+      "drive_id": "16sKWjwUYGQC22K2SnS7QlBuZBpSjXug4",
+      "name": "OP 00012-00008032.pdf",
+      "mime_type": "application/pdf",
+      "size_bytes": 61371,
+      "modified_time": "2026-12-09T19:40:47.513Z",
+      "folder_id": "1VWboZBnCz9_TAslOuI4OzZS5WpfVhx9q",
+      "folder_period": "2026-12",
+      "source_type": "pagos",
+      "url": "https://drive.google.com/file/d/16sKWjwUYGQC22K2SnS7QlBuZBpSjXug4/view?usp=drivesdk"
+    },
+    "1OPWORNDbNRFrHgHSFHniEXwiHXbKL5SP": {
+      "drive_id": "1OPWORNDbNRFrHgHSFHniEXwiHXbKL5SP",
+      "name": "Cheque435_HYF DISTRIBUCIONES S.A._33711676789 (1).pdf",
+      "mime_type": "application/pdf",
+      "size_bytes": 4977,
+      "modified_time": "2026-12-09T19:40:47.473Z",
+      "folder_id": "1VWboZBnCz9_TAslOuI4OzZS5WpfVhx9q",
+      "folder_period": "2026-12",
+      "source_type": "pagos",
+      "url": "https://drive.google.com/file/d/1OPWORNDbNRFrHgHSFHniEXwiHXbKL5SP/view?usp=drivesdk"
     }
   },
   "official_sources": {
     "facturacion_historica": {
       "drive_id": "13LybCGEaAD6e6cn9VTdoXD3N_-kbBjeV",
       "name": "FACTURACION OCTOPUS.xlsx",
-      "modified_time": "2026-12-07T14:51:00.286Z",
-      "checked_on": "2026-12-07",
-      "sha256": "0743b1c5b64cf1fb5ebe2b172567e0633185ab6ef58af0b7268d2e22f7ddc6a8",
+      "modified_time": "2026-12-09T16:14:44.156Z",
+      "checked_on": "2026-12-09",
+      "sha256": "0d9e930ea065ef60d7dbb9d42c0760fba771e4f82de81bf9d1d3fe512ef0d52b",
       "url": "https://docs.google.com/spreadsheets/d/13LybCGEaAD6e6cn9VTdoXD3N_-kbBjeV/edit",
-      "verification": "Official Drive binary changed; all cached worksheet values identical. No billing operations changed. Existing reviews preserved. Evidence outputs/2026-12-07-update/billing-diff.json.",
-      "size_bytes": 493666
+      "verification": "Official binary changed; all cached worksheet values identical. Evidence outputs/2026-12-09-update/billing-diff.json.",
+      "size_bytes": 493606
     }
   },
   "source_baseline": {
     "manual_legacy_sha256": "aef0c86c22e8578b12c69824cce51a78144177c59991df191a79114a1a14d181",
-    "recorded_at": "2026-12-07T21:05:51+00:00"
+    "recorded_at": "2026-12-09T19:49:52+00:00"
   },
   "last_database_refresh": {
     "mode": "incremental",
-    "at": "2026-12-07T00:47:41+00:00",
-    "new_operations": 3,
+    "at": "2026-12-09T19:49:52+00:00",
+    "new_operations": 0,
     "updated_operations": 0
   },
   "last_closure_inventory": {

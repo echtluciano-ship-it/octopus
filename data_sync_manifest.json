@@ -1,14 +1,14 @@
 {
-  "database_sha256": "d95c2fc0d1cfd484ed3147293637a71357585c4f3f135a88fe052947486935a6",
+  "database_sha256": "aa334630249c2c759ae9e929c66d699f84938e967b092d1df6cd7ea7fbb76e75",
   "source_sha256": {
-    "data/FACTURACION OCTOPUS.xlsx": "0743b1c5b64cf1fb5ebe2b172567e0633185ab6ef58af0b7268d2e22f7ddc6a8",
-    "data/billing_source.json": "18106febad01ae34e07073f3890852b828420ecf731a7ef14c522ae159954254",
-    "manual_rentability_operations.csv": "7ae92512fc613e66d6e0e3ca640d38411abb18a3c4a2a68cc4568c45a4b74abc",
-    "client_aliases.csv": "f0d17526d75f91bd23de4be98a0c78266868fb2c6a801df0acddcd5857acb343",
-    "source_documents.csv": "76ba8214b33f42b216d2ff9eee383b6fe5ba2505eb8b6e448b2ce91df993637e"
+    "data/FACTURACION OCTOPUS.xlsx": "0d9e930ea065ef60d7dbb9d42c0760fba771e4f82de81bf9d1d3fe512ef0d52b",
+    "data/billing_source.json": "2fd6a0d55ce547b1b0bea44de3747e039e31e714c787e0fadcf353c5239956d1",
+    "manual_rentability_operations.csv": "a185712a2ab5448a9f963738742812bcde738da75deef80eba57dd16c83e3304",
+    "client_aliases.csv": "25c6de870c0c274d8810f36865aeefe76e0abce3c85d656511a89090fe4fb166",
+    "source_documents.csv": "1c468e2509afa5a9549c4eded5ab6f8f98369b610028cdddec28a2dcad5dd0bc"
   },
   "controls": {
-    "as_of": "2026-12-07",
+    "as_of": "2026-12-09",
     "months": {
       "2025-01": {
         "billing_total": 1734932092.47,
@@ -3831,11 +3831,19 @@
       "2026-12": {
         "billing_total": 298293983.86,
         "billing_records": 16,
-        "validated_net": 381980455.0,
-        "profit": 23076133.0,
-        "profitability": 0.06041181609671626,
-        "valid_operations": 8,
+        "validated_net": 762971599.0,
+        "profit": 42550884.0,
+        "profitability": 0.05576994485216743,
+        "valid_operations": 17,
         "rentability_ranking": [
+          {
+            "client_name": "DIXI EVENTOS S.R.L.",
+            "client_key": "DIXI EVENTOS",
+            "facturacion_validada": 18773539.0,
+            "ganancia_octopus": 1490698.0,
+            "rentabilidad": 0.0794042082315966,
+            "operaciones": 1
+          },
           {
             "client_name": "LABORATORIOS JAYOR S.R.L.",
             "client_key": "LABORATORIOS JAYOR",
@@ -3843,6 +3851,30 @@
             "ganancia_octopus": 5046584.0,
             "rentabilidad": 0.06999999140012439,
             "operaciones": 2
+          },
+          {
+            "client_name": "Aeronáuticos",
+            "client_key": "AERONAUTICOS",
+            "facturacion_validada": 20113548.0,
+            "ganancia_octopus": 1392630.0,
+            "rentabilidad": 0.06923840587448818,
+            "operaciones": 2
+          },
+          {
+            "client_name": "Ovniplast",
+            "client_key": "OVNIPLAST",
+            "facturacion_validada": 13892833.0,
+            "ganancia_octopus": 824901.0,
+            "rentabilidad": 0.05937601063800306,
+            "operaciones": 1
+          },
+          {
+            "client_name": "EXPANSION S.A.S.",
+            "client_key": "EXPANSION",
+            "facturacion_validada": 200107406.0,
+            "ganancia_octopus": 11857941.0,
+            "rentabilidad": 0.05925788173976929,
+            "operaciones": 1
           },
           {
             "client_name": "Alimentos Viandas",
@@ -3861,12 +3893,36 @@
             "operaciones": 2
           },
           {
+            "client_name": "Managing",
+            "client_key": "MANAGING",
+            "facturacion_validada": 33499573.0,
+            "ganancia_octopus": 1914166.0,
+            "rentabilidad": 0.057140011904032326,
+            "operaciones": 2
+          },
+          {
             "client_name": "Drogueria Meta",
             "client_key": "DROGUERIA META",
             "facturacion_validada": 29889040.0,
             "ganancia_octopus": 1698968.0,
             "rentabilidad": 0.056842508156836086,
             "operaciones": 2
+          },
+          {
+            "client_name": "DAUMAS MOTOFLEX S.R.L.",
+            "client_key": "DAUMAS MOTOFLEX",
+            "facturacion_validada": 38304245.0,
+            "ganancia_octopus": 1318815.0,
+            "rentabilidad": 0.03442999594431374,
+            "operaciones": 1
+          },
+          {
+            "client_name": "Alimentaria Sustentable",
+            "client_key": "ALIMENTARIA SUSTENTABLE",
+            "facturacion_validada": 56300000.0,
+            "ganancia_octopus": 675600.0,
+            "rentabilidad": 0.012,
+            "operaciones": 1
           }
         ],
         "billing_ranking": [
@@ -3897,11 +3953,11 @@
         ]
       }
     },
-    "published_clients": 110,
-    "valid_operations_all_dates": 434,
+    "published_clients": 111,
+    "valid_operations_all_dates": 440,
     "operation_states": {
       "OK": 279,
-      "OK_FC_NETA": 120,
+      "OK_FC_NETA": 126,
       "OK_TRANSFERENCIA_1_2": 23,
       "DUPLICADO": 14,
       "OK_MULTI_MONTH_SPLIT": 12,
