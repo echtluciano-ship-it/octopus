@@ -1,8 +1,8 @@
 {
-  "database_sha256": "aa334630249c2c759ae9e929c66d699f84938e967b092d1df6cd7ea7fbb76e75",
+  "database_sha256": "aa45f8c13ab6174d66ac3f3f628fc42d2e46c396dd22a8428145b92c62654779",
   "source_sha256": {
-    "data/FACTURACION OCTOPUS.xlsx": "0d9e930ea065ef60d7dbb9d42c0760fba771e4f82de81bf9d1d3fe512ef0d52b",
-    "data/billing_source.json": "2fd6a0d55ce547b1b0bea44de3747e039e31e714c787e0fadcf353c5239956d1",
+    "data/FACTURACION OCTOPUS.xlsx": "d5483331d6653042d6b3ebd96bc3e11f4c4d38bbda6f15f4b7a639e90ace1ad7",
+    "data/billing_source.json": "5ab6a313e2ee8ce3735b93e349698bd2ca36611cd6fc946505256511f0541a65",
     "manual_rentability_operations.csv": "a185712a2ab5448a9f963738742812bcde738da75deef80eba57dd16c83e3304",
     "client_aliases.csv": "25c6de870c0c274d8810f36865aeefe76e0abce3c85d656511a89090fe4fb166",
     "source_documents.csv": "1c468e2509afa5a9549c4eded5ab6f8f98369b610028cdddec28a2dcad5dd0bc"
@@ -3829,8 +3829,8 @@
         ]
       },
       "2026-12": {
-        "billing_total": 298293983.86,
-        "billing_records": 16,
+        "billing_total": 654767289.38,
+        "billing_records": 37,
         "validated_net": 762971599.0,
         "profit": 42550884.0,
         "profitability": 0.05576994485216743,
@@ -3927,6 +3927,12 @@
         ],
         "billing_ranking": [
           {
+            "client_name": "Ovniplast",
+            "client_key": "OVNIPLAST",
+            "facturacion": 220551430.6,
+            "registros": 11
+          },
+          {
             "client_name": "Alimentos Viandas",
             "client_key": "ALIMENTOS VIANDAS",
             "facturacion": 179945864.26999998,
@@ -3939,15 +3945,45 @@
             "registros": 2
           },
           {
+            "client_name": "SAENZ VALIENTE & ASOCIADOS",
+            "client_key": "SAENZ VALIENTE ASOCIADOS",
+            "facturacion": 66016310.71000001,
+            "registros": 2
+          },
+          {
+            "client_name": "FUNDACION SOLDADOS FUNDASOL",
+            "client_key": "FUNDACION SOLDADOS FUNDASOL",
+            "facturacion": 31330692.98,
+            "registros": 2
+          },
+          {
             "client_name": "ASOCIACION DEL PERSONAL AERO",
             "client_key": "ASOCIACION DEL PERSONAL AERO",
             "facturacion": 20113548.35,
             "registros": 2
           },
           {
+            "client_name": "AEQUALIS S A",
+            "client_key": "AEQUALIS",
+            "facturacion": 17670598.65,
+            "registros": 4
+          },
+          {
             "client_name": "SANCOR COOPERATIVA DE SEGUROS",
             "client_key": "SANCOR COOPERATIVA DE SEGUROS",
             "facturacion": 15000000.0,
+            "registros": 1
+          },
+          {
+            "client_name": "Imágenes del Parque",
+            "client_key": "IMAGENES DEL PARQUE",
+            "facturacion": 12303460.45,
+            "registros": 1
+          },
+          {
+            "client_name": "HT CONTENIDOS S. A.",
+            "client_key": "HT CONTENIDOS",
+            "facturacion": 8600812.13,
             "registros": 1
           }
         ]

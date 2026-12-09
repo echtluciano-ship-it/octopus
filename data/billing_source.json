@@ -1,9 +1,9 @@
 {
   "drive_id": "13LybCGEaAD6e6cn9VTdoXD3N_-kbBjeV",
   "name": "FACTURACION OCTOPUS.xlsx",
-  "modified_time": "2026-12-09T16:14:44.156Z",
+  "modified_time": "2026-12-09T20:54:33.600Z",
   "checked_on": "2026-12-09",
-  "sha256": "0d9e930ea065ef60d7dbb9d42c0760fba771e4f82de81bf9d1d3fe512ef0d52b",
+  "sha256": "d5483331d6653042d6b3ebd96bc3e11f4c4d38bbda6f15f4b7a639e90ace1ad7",
   "url": "https://docs.google.com/spreadsheets/d/13LybCGEaAD6e6cn9VTdoXD3N_-kbBjeV/edit",
-  "verification": "Official binary changed; all cached worksheet values identical. Evidence outputs/2026-12-09-update/billing-diff.json."
+  "verification": "21 added December billing rows; 5 removed empty formula-only rows, no removed invoices. Evidence outputs/2026-12-09-automation/billing-diff.json."
 }
