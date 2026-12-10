@@ -1,14 +1,14 @@
 {
-  "database_sha256": "aa45f8c13ab6174d66ac3f3f628fc42d2e46c396dd22a8428145b92c62654779",
+  "database_sha256": "ecfe8dedc70e67723d2962701298fa261c2e537075e0410bd050452aa63b7b9a",
   "source_sha256": {
-    "data/FACTURACION OCTOPUS.xlsx": "d5483331d6653042d6b3ebd96bc3e11f4c4d38bbda6f15f4b7a639e90ace1ad7",
-    "data/billing_source.json": "5ab6a313e2ee8ce3735b93e349698bd2ca36611cd6fc946505256511f0541a65",
-    "manual_rentability_operations.csv": "a185712a2ab5448a9f963738742812bcde738da75deef80eba57dd16c83e3304",
+    "data/FACTURACION OCTOPUS.xlsx": "0fee79773daa70d5f61530b03aac927d44d53dbc56696102f4d62e78545c6f5f",
+    "data/billing_source.json": "b89cd15e4b1b7cd79eb6d35881b42ec662204430f552e92e90dcce82170791b5",
+    "manual_rentability_operations.csv": "7005a083c724531616980293756290950932f87cdcea84dde68da0afde053d74",
     "client_aliases.csv": "25c6de870c0c274d8810f36865aeefe76e0abce3c85d656511a89090fe4fb166",
-    "source_documents.csv": "1c468e2509afa5a9549c4eded5ab6f8f98369b610028cdddec28a2dcad5dd0bc"
+    "source_documents.csv": "47ba221c9bbb297477a9718397b2c95a955547baaef25e63c68efa358a50a965"
   },
   "controls": {
-    "as_of": "2026-12-09",
+    "as_of": "2026-12-10",
     "months": {
       "2025-01": {
         "billing_total": 1734932092.47,
@@ -3829,12 +3829,12 @@
         ]
       },
       "2026-12": {
-        "billing_total": 654767289.38,
-        "billing_records": 37,
-        "validated_net": 762971599.0,
-        "profit": 42550884.0,
-        "profitability": 0.05576994485216743,
-        "valid_operations": 17,
+        "billing_total": 873407293.61,
+        "billing_records": 50,
+        "validated_net": 863009132.0,
+        "profit": 48447759.0,
+        "profitability": 0.056138176530906046,
+        "valid_operations": 19,
         "rentability_ranking": [
           {
             "client_name": "DIXI EVENTOS S.R.L.",
@@ -3859,6 +3859,14 @@
             "ganancia_octopus": 1392630.0,
             "rentabilidad": 0.06923840587448818,
             "operaciones": 2
+          },
+          {
+            "client_name": "Draconis",
+            "client_key": "DRACONIS",
+            "facturacion_validada": 24990133.0,
+            "ganancia_octopus": 1619878.0,
+            "rentabilidad": 0.06482070343523182,
+            "operaciones": 1
           },
           {
             "client_name": "Ovniplast",
@@ -3903,10 +3911,10 @@
           {
             "client_name": "Drogueria Meta",
             "client_key": "DROGUERIA META",
-            "facturacion_validada": 29889040.0,
-            "ganancia_octopus": 1698968.0,
-            "rentabilidad": 0.056842508156836086,
-            "operaciones": 2
+            "facturacion_validada": 104936440.0,
+            "ganancia_octopus": 5975965.0,
+            "rentabilidad": 0.05694842516098316,
+            "operaciones": 3
           },
           {
             "client_name": "DAUMAS MOTOFLEX S.R.L.",
@@ -3939,6 +3947,12 @@
             "registros": 11
           },
           {
+            "client_name": "Wolfpack",
+            "client_key": "WOLFPACK",
+            "facturacion": 101904394.06,
+            "registros": 4
+          },
+          {
             "client_name": "LABORATORIOS JAYOR S.R.L.",
             "client_key": "LABORATORIOS JAYOR",
             "facturacion": 83234571.24,
@@ -3949,6 +3963,18 @@
             "client_key": "SAENZ VALIENTE ASOCIADOS",
             "facturacion": 66016310.71000001,
             "registros": 2
+          },
+          {
+            "client_name": "Drogueria Meta",
+            "client_key": "DROGUERIA META",
+            "facturacion": 50043651.379999995,
+            "registros": 3
+          },
+          {
+            "client_name": "DROGUERIA VARADERO S. A.",
+            "client_key": "DROGUERIA VARADERO",
+            "facturacion": 45538250.0,
+            "registros": 4
           },
           {
             "client_name": "FUNDACION SOLDADOS FUNDASOL",
@@ -3981,6 +4007,18 @@
             "registros": 1
           },
           {
+            "client_name": "DIESEL FRENOS SRL",
+            "client_key": "DIESEL FRENOS",
+            "facturacion": 11252924.29,
+            "registros": 1
+          },
+          {
+            "client_name": "INNOVACION DE SERVICIOS LABORALES",
+            "client_key": "INNOVACION DE SERVICIOS LABORALES",
+            "facturacion": 9900784.5,
+            "registros": 1
+          },
+          {
             "client_name": "HT CONTENIDOS S. A.",
             "client_key": "HT CONTENIDOS",
             "facturacion": 8600812.13,
@@ -3990,14 +4028,14 @@
       }
     },
     "published_clients": 111,
-    "valid_operations_all_dates": 440,
+    "valid_operations_all_dates": 442,
     "operation_states": {
       "OK": 279,
-      "OK_FC_NETA": 126,
+      "OK_FC_NETA": 128,
       "OK_TRANSFERENCIA_1_2": 23,
       "DUPLICADO": 14,
       "OK_MULTI_MONTH_SPLIT": 12,
-      "REVISION": 5,
+      "REVISION": 6,
       "EXCLUIDO": 2,
       "NO_PROCESAR": 2,
       "VALIDADO_SIN_FC_NETA": 1
