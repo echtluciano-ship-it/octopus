@@ -1,11 +1,11 @@
 {
-  "database_sha256": "ecfe8dedc70e67723d2962701298fa261c2e537075e0410bd050452aa63b7b9a",
+  "database_sha256": "3f114b16a61317b7e8beb16376cc0a36bdee3a32380e71f2b1fa8eff8fa6e48c",
   "source_sha256": {
     "data/FACTURACION OCTOPUS.xlsx": "0fee79773daa70d5f61530b03aac927d44d53dbc56696102f4d62e78545c6f5f",
     "data/billing_source.json": "b89cd15e4b1b7cd79eb6d35881b42ec662204430f552e92e90dcce82170791b5",
-    "manual_rentability_operations.csv": "7005a083c724531616980293756290950932f87cdcea84dde68da0afde053d74",
+    "manual_rentability_operations.csv": "8b899d4b0d48f0038b444c898f90a353b2e06cc79bf80e1150db31b9ed5687d9",
     "client_aliases.csv": "25c6de870c0c274d8810f36865aeefe76e0abce3c85d656511a89090fe4fb166",
-    "source_documents.csv": "47ba221c9bbb297477a9718397b2c95a955547baaef25e63c68efa358a50a965"
+    "source_documents.csv": "0840cc581fd7333a9ef8afa3b76ac87c5a820ea4a004f77d21c6da83611619f1"
   },
   "controls": {
     "as_of": "2026-12-10",
@@ -4028,14 +4028,14 @@
       }
     },
     "published_clients": 111,
-    "valid_operations_all_dates": 442,
+    "valid_operations_all_dates": 443,
     "operation_states": {
       "OK": 279,
-      "OK_FC_NETA": 128,
+      "OK_FC_NETA": 129,
       "OK_TRANSFERENCIA_1_2": 23,
       "DUPLICADO": 14,
       "OK_MULTI_MONTH_SPLIT": 12,
-      "REVISION": 6,
+      "REVISION": 5,
       "EXCLUIDO": 2,
       "NO_PROCESAR": 2,
       "VALIDADO_SIN_FC_NETA": 1

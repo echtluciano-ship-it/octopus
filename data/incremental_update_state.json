@@ -14151,13 +14151,13 @@
   },
   "source_baseline": {
     "manual_legacy_sha256": "aef0c86c22e8578b12c69824cce51a78144177c59991df191a79114a1a14d181",
-    "recorded_at": "2026-12-10T19:57:19+00:00"
+    "recorded_at": "2026-12-10T20:05:43+00:00"
   },
   "last_database_refresh": {
     "mode": "incremental",
-    "at": "2026-12-09T19:49:52+00:00",
+    "at": "2026-12-10T20:05:43+00:00",
     "new_operations": 0,
-    "updated_operations": 0
+    "updated_operations": 1
   },
   "last_closure_inventory": {
     "period": "2026-10",

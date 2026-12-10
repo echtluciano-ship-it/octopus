@@ -1,0 +1,15 @@
+{
+  "drive_id": "1NVgKwvjtS0snATT6XEpwlne4Cw-5Mst3",
+  "confirmed_at": "2026-12-10T17:05:26.904133-03:00",
+  "confirmed_by": "Luciano",
+  "user_statement": "Todo al 17/12 ya que esa fecha le pedimos pagarnos",
+  "status": "OK_FC_NETA",
+  "economic_date": "2026-12-17",
+  "decision": "Fecha economica definitiva para la operacion completa. No distribuir por fechas de cheques de los respaldos. No volver a preguntar salvo nueva evidencia contradictoria.",
+  "source_note": "Resolucion definitiva de Luciano 10/12/2026: \"Todo al 17/12 ya que esa fecha le pedimos pagarnos\". Fecha economica de TODO el cuadro Magtik-Espora: 17/12/2026, fecha de pago solicitada. No distribuir entre noviembre y diciembre. Contradiccion de fechas resuelta por confirmacion humana; conservar fechas originales como antecedente documental. No acredita pago ejecutado. Importes del cuadro primario sin cambios. Decision persistida en data/human_decisions/magtik-1NVgKwvjtS0snATT6XEpwlne4Cw-5Mst3.json.",
+  "related_drive_ids": [
+    "11UwIwIAuVDjCjPUbdvZ2tzBT8kg8uQjG",
+    "11tESQuYvyNU7OYThZXeqRBy0BF2n2eT8",
+    "1xY9EpEC2dxr_OZJsS2E6lBuugWXsGeTQ"
+  ]
+}
