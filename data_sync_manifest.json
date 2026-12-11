@@ -1,14 +1,14 @@
 {
-  "database_sha256": "3f114b16a61317b7e8beb16376cc0a36bdee3a32380e71f2b1fa8eff8fa6e48c",
+  "database_sha256": "edd6383bef53aa694c0968beef2c50f45b3510208fa1d0e9c7c679644deea678",
   "source_sha256": {
-    "data/FACTURACION OCTOPUS.xlsx": "0fee79773daa70d5f61530b03aac927d44d53dbc56696102f4d62e78545c6f5f",
-    "data/billing_source.json": "b89cd15e4b1b7cd79eb6d35881b42ec662204430f552e92e90dcce82170791b5",
-    "manual_rentability_operations.csv": "8b899d4b0d48f0038b444c898f90a353b2e06cc79bf80e1150db31b9ed5687d9",
+    "data/FACTURACION OCTOPUS.xlsx": "b7642e7c27255495373d039ceebcf8e2586b7a868664255581a333ee01f17e60",
+    "data/billing_source.json": "f0dbc96d3b099fa64a051a77433f0fd2c29d8f318f017d754d744c3c46920cf6",
+    "manual_rentability_operations.csv": "89b9845a34f91696622ec695e8c8f5039c38c2cce9cbc9422b5b5b181fa8d3c5",
     "client_aliases.csv": "25c6de870c0c274d8810f36865aeefe76e0abce3c85d656511a89090fe4fb166",
-    "source_documents.csv": "0840cc581fd7333a9ef8afa3b76ac87c5a820ea4a004f77d21c6da83611619f1"
+    "source_documents.csv": "39aa223a29c75507f95327bc18f05c5d44570a983a984c3dbcf8e04c5e410aa4"
   },
   "controls": {
-    "as_of": "2026-12-10",
+    "as_of": "2026-12-11",
     "months": {
       "2025-01": {
         "billing_total": 1734932092.47,
@@ -3829,12 +3829,12 @@
         ]
       },
       "2026-12": {
-        "billing_total": 873407293.61,
-        "billing_records": 50,
-        "validated_net": 863009132.0,
-        "profit": 48447759.0,
-        "profitability": 0.056138176530906046,
-        "valid_operations": 19,
+        "billing_total": 1448162566.41,
+        "billing_records": 77,
+        "validated_net": 1040438412.0,
+        "profit": 58139306.0,
+        "profitability": 0.05587962279116623,
+        "valid_operations": 23,
         "rentability_ranking": [
           {
             "client_name": "DIXI EVENTOS S.R.L.",
@@ -3858,6 +3858,14 @@
             "facturacion_validada": 20113548.0,
             "ganancia_octopus": 1392630.0,
             "rentabilidad": 0.06923840587448818,
+            "operaciones": 2
+          },
+          {
+            "client_name": "Escalum",
+            "client_key": "ESCALUM",
+            "facturacion_validada": 61987407.0,
+            "ganancia_octopus": 4023486.0,
+            "rentabilidad": 0.06490811916039656,
             "operaciones": 2
           },
           {
@@ -3911,18 +3919,18 @@
           {
             "client_name": "Drogueria Meta",
             "client_key": "DROGUERIA META",
-            "facturacion_validada": 104936440.0,
-            "ganancia_octopus": 5975965.0,
-            "rentabilidad": 0.05694842516098316,
-            "operaciones": 3
+            "facturacion_validada": 179996410.0,
+            "ganancia_octopus": 10253677.0,
+            "rentabilidad": 0.05696600837761153,
+            "operaciones": 4
           },
           {
             "client_name": "DAUMAS MOTOFLEX S.R.L.",
             "client_key": "DAUMAS MOTOFLEX",
-            "facturacion_validada": 38304245.0,
-            "ganancia_octopus": 1318815.0,
-            "rentabilidad": 0.03442999594431374,
-            "operaciones": 1
+            "facturacion_validada": 78686148.0,
+            "ganancia_octopus": 2709164.0,
+            "rentabilidad": 0.03442999903871263,
+            "operaciones": 2
           },
           {
             "client_name": "Alimentaria Sustentable",
@@ -3934,6 +3942,12 @@
           }
         ],
         "billing_ranking": [
+          {
+            "client_name": "Wolfpack",
+            "client_key": "WOLFPACK",
+            "facturacion": 253605857.32,
+            "registros": 10
+          },
           {
             "client_name": "Ovniplast",
             "client_key": "OVNIPLAST",
@@ -3947,27 +3961,39 @@
             "registros": 11
           },
           {
-            "client_name": "Wolfpack",
-            "client_key": "WOLFPACK",
-            "facturacion": 101904394.06,
+            "client_name": "PLUS VIDA SRL",
+            "client_key": "PLUS VIDA",
+            "facturacion": 141507325.32999998,
             "registros": 4
           },
           {
             "client_name": "LABORATORIOS JAYOR S.R.L.",
             "client_key": "LABORATORIOS JAYOR",
-            "facturacion": 83234571.24,
-            "registros": 2
-          },
-          {
-            "client_name": "SAENZ VALIENTE & ASOCIADOS",
-            "client_key": "SAENZ VALIENTE ASOCIADOS",
-            "facturacion": 66016310.71000001,
-            "registros": 2
+            "facturacion": 120740081.24,
+            "registros": 3
           },
           {
             "client_name": "Drogueria Meta",
             "client_key": "DROGUERIA META",
-            "facturacion": 50043651.379999995,
+            "facturacion": 100062122.14,
+            "registros": 6
+          },
+          {
+            "client_name": "PILAR S.A.",
+            "client_key": "PILAR",
+            "facturacion": 100007581.97,
+            "registros": 9
+          },
+          {
+            "client_name": "Vega y Camji",
+            "client_key": "VEGA Y CAMJI",
+            "facturacion": 87042481.22,
+            "registros": 3
+          },
+          {
+            "client_name": "SAENZ VALIENTE & ASOCIADOS",
+            "client_key": "SAENZ VALIENTE ASOCIADOS",
+            "facturacion": 72988750.97,
             "registros": 3
           },
           {
@@ -4028,14 +4054,14 @@
       }
     },
     "published_clients": 111,
-    "valid_operations_all_dates": 443,
+    "valid_operations_all_dates": 446,
     "operation_states": {
       "OK": 279,
-      "OK_FC_NETA": 129,
+      "OK_FC_NETA": 132,
       "OK_TRANSFERENCIA_1_2": 23,
       "DUPLICADO": 14,
       "OK_MULTI_MONTH_SPLIT": 12,
-      "REVISION": 5,
+      "REVISION": 6,
       "EXCLUIDO": 2,
       "NO_PROCESAR": 2,
       "VALIDADO_SIN_FC_NETA": 1

@@ -1,9 +1,9 @@
 {
   "drive_id": "13LybCGEaAD6e6cn9VTdoXD3N_-kbBjeV",
   "name": "FACTURACION OCTOPUS.xlsx",
-  "modified_time": "2026-12-10T17:32:36.317Z",
-  "checked_on": "2026-12-10",
-  "sha256": "0fee79773daa70d5f61530b03aac927d44d53dbc56696102f4d62e78545c6f5f",
+  "modified_time": "2026-12-11T20:13:29.310Z",
+  "checked_on": "2026-12-11",
+  "sha256": "b7642e7c27255495373d039ceebcf8e2586b7a868664255581a333ee01f17e60",
   "url": "https://docs.google.com/spreadsheets/d/13LybCGEaAD6e6cn9VTdoXD3N_-kbBjeV/edit",
-  "verification": "13 added December invoices;13 removed empty formula-only rows,no removed invoices. Evidence outputs/2026-12-10-update/billing-diff.json."
+  "verification": "27 new invoices; no removed invoices. All new load dates and economic periods explicit. Prior incomplete Vega/SC Pilar rows completed in official source. Evidence outputs/2026-12-11-update/billing-resume-diff.json."
 }
