@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_successful_scan": "2026-12-11T20:59:36.679Z",
+  "last_successful_scan": "2026-12-11T22:42:00.763Z",
   "folders": {
     "pendientes/2026-07": "1osCORCkNaQC6YwtD5slDIHgDC5u823cn",
     "pendientes/2026-08": "1ZjwyNrRSLepLwt1oRlNAp4tnD_7zPxJY",
@@ -14185,17 +14185,17 @@
     "facturacion_historica": {
       "drive_id": "13LybCGEaAD6e6cn9VTdoXD3N_-kbBjeV",
       "name": "FACTURACION OCTOPUS.xlsx",
-      "modified_time": "2026-12-11T20:13:29.310Z",
+      "modified_time": "2026-12-11T21:24:07.302Z",
       "checked_on": "2026-12-11",
-      "sha256": "b7642e7c27255495373d039ceebcf8e2586b7a868664255581a333ee01f17e60",
+      "sha256": "4bb83dad26f683a9b4fc1f10f27f91ad7a2c8c36faf76d6302715c60dd419b80",
       "url": "https://docs.google.com/spreadsheets/d/13LybCGEaAD6e6cn9VTdoXD3N_-kbBjeV/edit",
-      "verification": "27 new invoices; no removed invoices. All new load dates and economic periods explicit. Prior incomplete Vega/SC Pilar rows completed in official source. Evidence outputs/2026-12-11-update/billing-resume-diff.json.",
-      "size_bytes": 493795
+      "verification": "Binary changed; all cached worksheet values unchanged versus prior published source. Evidence outputs/2026-12-11-late/billing-diff.json. No added or removed invoices.",
+      "size_bytes": 496299
     }
   },
   "source_baseline": {
     "manual_legacy_sha256": "aef0c86c22e8578b12c69824cce51a78144177c59991df191a79114a1a14d181",
-    "recorded_at": "2026-12-11T21:00:45+00:00"
+    "recorded_at": "2026-12-11T22:43:16+00:00"
   },
   "last_database_refresh": {
     "mode": "incremental",
