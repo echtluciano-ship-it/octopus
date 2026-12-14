@@ -1,11 +1,11 @@
 {
-  "database_sha256": "f8bc54e31c1d683d6cd906f1783b25d107efc511313e63d0a0351648b9f49ed2",
+  "database_sha256": "642036741792e0d63fc27bd51213a752d259778f36493db5f013b6c8ae02460c",
   "source_sha256": {
     "data/FACTURACION OCTOPUS.xlsx": "6e453c5b85cb4125acfa7f0911f567e984d5d125e86ad92a73dbd5f85afa2a45",
     "data/billing_source.json": "4ac1f126eb84ed7be06e4b3a7dd5a24cb546cdfbdf51e8fd9c69427d157c3df6",
-    "manual_rentability_operations.csv": "4820a3538053ee6b3a65a87084d31a4f5b81b981fe77e8dc4c9a5b01f66fc431",
+    "manual_rentability_operations.csv": "265ea5b52969e49575dc97bb36113909c8b306f3a365e07b641731b2d59536a5",
     "client_aliases.csv": "25c6de870c0c274d8810f36865aeefe76e0abce3c85d656511a89090fe4fb166",
-    "source_documents.csv": "dbb8ce06de8062c1f2003f9150e8e529cac916cca5ccd265229877521a81d755"
+    "source_documents.csv": "4365a602d20e2b9cec3c0e3a93a413646142aec3f4fdddb52f5bdf95abf437c3"
   },
   "controls": {
     "as_of": "2026-12-14",
@@ -2663,10 +2663,10 @@
       "2026-08": {
         "billing_total": 4316074799.38,
         "billing_records": 320,
-        "validated_net": 3173993429.23,
-        "profit": 195149918.32999998,
-        "profitability": 0.061484033499509386,
-        "valid_operations": 83,
+        "validated_net": 2884560624.0,
+        "profit": 176155011.0,
+        "profitability": 0.06106822977973231,
+        "valid_operations": 80,
         "rentability_ranking": [
           {
             "client_name": "MINETECH SRL",
@@ -2955,10 +2955,10 @@
       "2026-09": {
         "billing_total": 4431843521.81,
         "billing_records": 303,
-        "validated_net": 2340164101.77,
-        "profit": 131276828.67,
-        "profitability": 0.0560972747897072,
-        "valid_operations": 76,
+        "validated_net": 2612921039.0,
+        "profit": 149260142.0,
+        "profitability": 0.0571238624406055,
+        "valid_operations": 77,
         "rentability_ranking": [
           {
             "client_name": "Medipremium",
@@ -3041,6 +3041,14 @@
             "operaciones": 1
           },
           {
+            "client_name": "MAGTIK S A",
+            "client_key": "MAGTIK",
+            "facturacion_validada": 25001920.0,
+            "ganancia_octopus": 1745654.0,
+            "rentabilidad": 0.06982079776273183,
+            "operaciones": 1
+          },
+          {
             "client_name": "TRICO",
             "client_key": "TRICO",
             "facturacion_validada": 27006818.0,
@@ -3097,11 +3105,11 @@
             "operaciones": 1
           },
           {
-            "client_name": "MAGTIK S A",
-            "client_key": "MAGTIK",
-            "facturacion_validada": 41677788.0,
-            "ganancia_octopus": 2757248.0,
-            "rentabilidad": 0.06615629409123153,
+            "client_name": "LA MANTOVANA DE SERVICIOS",
+            "client_key": "LA MANTOVANA DE SERVICIOS",
+            "facturacion_validada": 242036307.0,
+            "ganancia_octopus": 16199418.0,
+            "rentabilidad": 0.06692970241030823,
             "operaciones": 2
           },
           {
@@ -3111,14 +3119,6 @@
             "ganancia_octopus": 4936113.0,
             "rentabilidad": 0.0649410503742879,
             "operaciones": 1
-          },
-          {
-            "client_name": "SAENZ VALIENTE & ASOCIADOS",
-            "client_key": "SAENZ VALIENTE ASOCIADOS",
-            "facturacion_validada": 77045180.0,
-            "ganancia_octopus": 4842627.0,
-            "rentabilidad": 0.06285437972888115,
-            "operaciones": 3
           }
         ],
         "billing_ranking": [
@@ -3247,10 +3247,10 @@
       "2026-10": {
         "billing_total": 5728471132.87,
         "billing_records": 381,
-        "validated_net": 3955747459.9,
-        "profit": 242458971.76,
-        "profitability": 0.06129283383680142,
-        "valid_operations": 91,
+        "validated_net": 3945210020.0,
+        "profit": 242041386.0,
+        "profitability": 0.06135069737047864,
+        "valid_operations": 87,
         "rentability_ranking": [
           {
             "client_name": "GUSTAVO QUIROGA E. P. M. SA",
@@ -3539,9 +3539,9 @@
       "2026-11": {
         "billing_total": 4107293166.66,
         "billing_records": 259,
-        "validated_net": 2437675098.1,
-        "profit": 151432055.24,
-        "profitability": 0.062121508874595666,
+        "validated_net": 2464888406.0,
+        "profit": 152861235.0,
+        "profitability": 0.062015478927121864,
         "valid_operations": 79,
         "rentability_ranking": [
           {
@@ -4090,14 +4090,13 @@
       }
     },
     "published_clients": 111,
-    "valid_operations_all_dates": 449,
+    "valid_operations_all_dates": 445,
     "operation_states": {
       "OK": 279,
-      "OK_FC_NETA": 135,
+      "OK_FC_NETA": 143,
       "OK_TRANSFERENCIA_1_2": 23,
       "DUPLICADO": 14,
-      "OK_MULTI_MONTH_SPLIT": 12,
-      "REVISION": 6,
+      "REVISION": 4,
       "EXCLUIDO": 2,
       "NO_PROCESAR": 2,
       "VALIDADO_SIN_FC_NETA": 1
