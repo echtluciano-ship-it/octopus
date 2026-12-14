@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_successful_scan": "2026-12-13T20:56:35.078Z",
+  "last_successful_scan": "2026-12-14T19:08:25.040Z",
   "folders": {
     "pendientes/2026-07": "1osCORCkNaQC6YwtD5slDIHgDC5u823cn",
     "pendientes/2026-08": "1ZjwyNrRSLepLwt1oRlNAp4tnD_7zPxJY",
@@ -14179,23 +14179,89 @@
       "folder_period": "2026-12",
       "source_type": "pendientes",
       "url": "https://drive.google.com/file/d/1SQ-durkvZuOIjL1YoQIYF4prmuSyvTaL/view?usp=drivesdk"
+    },
+    "137ud7VKRp61XEzwOA7Q1VyCbVTLDq7-A": {
+      "drive_id": "137ud7VKRp61XEzwOA7Q1VyCbVTLDq7-A",
+      "name": "PHOTO-2026-12-14-14-33-55.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 18396,
+      "modified_time": "2026-12-14T17:51:37.114Z",
+      "folder_id": "1EXyIDWP2nxFIxnp4HSldvv8o774zKtSY",
+      "folder_period": "2026-12",
+      "source_type": "pendientes",
+      "url": "https://drive.google.com/file/d/137ud7VKRp61XEzwOA7Q1VyCbVTLDq7-A/view?usp=drivesdk"
+    },
+    "1ZQsSLNvTVHhfjCy2DrQxlwh4HX7BRA8e": {
+      "drive_id": "1ZQsSLNvTVHhfjCy2DrQxlwh4HX7BRA8e",
+      "name": "PHOTO-2026-12-14-12-18-27.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 475305,
+      "modified_time": "2026-12-14T17:51:36.718Z",
+      "folder_id": "1EXyIDWP2nxFIxnp4HSldvv8o774zKtSY",
+      "folder_period": "2026-12",
+      "source_type": "pendientes",
+      "url": "https://drive.google.com/file/d/1ZQsSLNvTVHhfjCy2DrQxlwh4HX7BRA8e/view?usp=drivesdk"
+    },
+    "1V4DRmKCDy5qpLTc2SDtLY_09F_HFIrqF": {
+      "drive_id": "1V4DRmKCDy5qpLTc2SDtLY_09F_HFIrqF",
+      "name": "PHOTO-2026-12-14-08-09-19.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 17779,
+      "modified_time": "2026-12-14T17:51:36.380Z",
+      "folder_id": "1EXyIDWP2nxFIxnp4HSldvv8o774zKtSY",
+      "folder_period": "2026-12",
+      "source_type": "pendientes",
+      "url": "https://drive.google.com/file/d/1V4DRmKCDy5qpLTc2SDtLY_09F_HFIrqF/view?usp=drivesdk"
+    },
+    "1NbruGbmRcACFTO8uhVQM3NcyEvadxsOK": {
+      "drive_id": "1NbruGbmRcACFTO8uhVQM3NcyEvadxsOK",
+      "name": "PHOTO-2026-12-14-14-41-33.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 11578,
+      "modified_time": "2026-12-14T17:51:15.782Z",
+      "folder_id": "1VWboZBnCz9_TAslOuI4OzZS5WpfVhx9q",
+      "folder_period": "2026-12",
+      "source_type": "pagos",
+      "url": "https://drive.google.com/file/d/1NbruGbmRcACFTO8uhVQM3NcyEvadxsOK/view?usp=drivesdk"
+    },
+    "1FTBPY04ZwDl0OjtzB3ufjU-VCAUks2K4": {
+      "drive_id": "1FTBPY04ZwDl0OjtzB3ufjU-VCAUks2K4",
+      "name": "PHOTO-2026-12-14-10-31-15.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 54635,
+      "modified_time": "2026-12-14T17:51:15.705Z",
+      "folder_id": "1VWboZBnCz9_TAslOuI4OzZS5WpfVhx9q",
+      "folder_period": "2026-12",
+      "source_type": "pagos",
+      "url": "https://drive.google.com/file/d/1FTBPY04ZwDl0OjtzB3ufjU-VCAUks2K4/view?usp=drivesdk"
+    },
+    "1idej1ToiPmSOlS_hDiKuMBjpU8bueH7k": {
+      "drive_id": "1idej1ToiPmSOlS_hDiKuMBjpU8bueH7k",
+      "name": "HYF DISTRIBUCIONES SA (2).pdf",
+      "mime_type": "application/pdf",
+      "size_bytes": 8314,
+      "modified_time": "2026-12-14T17:51:15.616Z",
+      "folder_id": "1VWboZBnCz9_TAslOuI4OzZS5WpfVhx9q",
+      "folder_period": "2026-12",
+      "source_type": "pagos",
+      "url": "https://drive.google.com/file/d/1idej1ToiPmSOlS_hDiKuMBjpU8bueH7k/view?usp=drivesdk"
     }
   },
   "official_sources": {
     "facturacion_historica": {
       "drive_id": "13LybCGEaAD6e6cn9VTdoXD3N_-kbBjeV",
       "name": "FACTURACION OCTOPUS.xlsx",
-      "modified_time": "2026-12-11T21:24:07.302Z",
-      "checked_on": "2026-12-11",
-      "sha256": "4bb83dad26f683a9b4fc1f10f27f91ad7a2c8c36faf76d6302715c60dd419b80",
+      "modified_time": "2026-12-14T17:32:06.112Z",
+      "checked_on": "2026-12-14",
+      "sha256": "c476e7004a75318e58fa40422f823a39f0ac57a17ad320be45000e9c9abfc19f",
       "url": "https://docs.google.com/spreadsheets/d/13LybCGEaAD6e6cn9VTdoXD3N_-kbBjeV/edit",
-      "verification": "Binary changed; all cached worksheet values unchanged versus prior published source. Evidence outputs/2026-12-11-late/billing-diff.json. No added or removed invoices.",
-      "size_bytes": 496299
+      "verification": "Binary changed; all cached worksheet values unchanged versus prior published source. Evidence outputs/2026-12-14-update/billing-diff.json. No added or removed invoices. Live metadata MD5 matched downloaded source before loading.",
+      "size_bytes": 497306
     }
   },
   "source_baseline": {
     "manual_legacy_sha256": "aef0c86c22e8578b12c69824cce51a78144177c59991df191a79114a1a14d181",
-    "recorded_at": "2026-12-11T22:43:16+00:00"
+    "recorded_at": "2026-12-14T19:13:06+00:00"
   },
   "last_database_refresh": {
     "mode": "incremental",

@@ -1,14 +1,14 @@
 {
-  "database_sha256": "edd6383bef53aa694c0968beef2c50f45b3510208fa1d0e9c7c679644deea678",
+  "database_sha256": "b0051db72112cc6716140f6d714273c2ac53777ea487d25165cdb625280aa2fd",
   "source_sha256": {
-    "data/FACTURACION OCTOPUS.xlsx": "4bb83dad26f683a9b4fc1f10f27f91ad7a2c8c36faf76d6302715c60dd419b80",
-    "data/billing_source.json": "647b5fdf360f9805c2f905b0d8db89f97ef7bb415a2e5ded2d5fef64f5b19cc6",
-    "manual_rentability_operations.csv": "89b9845a34f91696622ec695e8c8f5039c38c2cce9cbc9422b5b5b181fa8d3c5",
+    "data/FACTURACION OCTOPUS.xlsx": "c476e7004a75318e58fa40422f823a39f0ac57a17ad320be45000e9c9abfc19f",
+    "data/billing_source.json": "97005e3ce4c33c1089b2da50f1cf72cefbe83b66ae2b8ceda5c5501eb4a9bec1",
+    "manual_rentability_operations.csv": "4820a3538053ee6b3a65a87084d31a4f5b81b981fe77e8dc4c9a5b01f66fc431",
     "client_aliases.csv": "25c6de870c0c274d8810f36865aeefe76e0abce3c85d656511a89090fe4fb166",
-    "source_documents.csv": "39aa223a29c75507f95327bc18f05c5d44570a983a984c3dbcf8e04c5e410aa4"
+    "source_documents.csv": "e9fd3789edf953ef17d37b14957e1a424f4ded56b71e408c61d8a85f6db0d423"
   },
   "controls": {
-    "as_of": "2026-12-11",
+    "as_of": "2026-12-14",
     "months": {
       "2025-01": {
         "billing_total": 1734932092.47,
@@ -3831,11 +3831,19 @@
       "2026-12": {
         "billing_total": 1448162566.41,
         "billing_records": 77,
-        "validated_net": 1040438412.0,
-        "profit": 58139306.0,
-        "profitability": 0.05587962279116623,
-        "valid_operations": 23,
+        "validated_net": 1430031932.0,
+        "profit": 82900748.0,
+        "profitability": 0.057971256546738424,
+        "valid_operations": 28,
         "rentability_ranking": [
+          {
+            "client_name": "Imágenes del Parque",
+            "client_key": "IMAGENES DEL PARQUE",
+            "facturacion_validada": 12303460.0,
+            "ganancia_octopus": 979797.0,
+            "rentabilidad": 0.07963589104203207,
+            "operaciones": 1
+          },
           {
             "client_name": "DIXI EVENTOS S.R.L.",
             "client_key": "DIXI EVENTOS",
@@ -3847,10 +3855,10 @@
           {
             "client_name": "LABORATORIOS JAYOR S.R.L.",
             "client_key": "LABORATORIOS JAYOR",
-            "facturacion_validada": 72094066.0,
-            "ganancia_octopus": 5046584.0,
-            "rentabilidad": 0.06999999140012439,
-            "operaciones": 2
+            "facturacion_validada": 155328637.0,
+            "ganancia_octopus": 11112736.0,
+            "rentabilidad": 0.07154338191997398,
+            "operaciones": 3
           },
           {
             "client_name": "Aeronáuticos",
@@ -3859,6 +3867,14 @@
             "ganancia_octopus": 1392630.0,
             "rentabilidad": 0.06923840587448818,
             "operaciones": 2
+          },
+          {
+            "client_name": "Protección Inteligente",
+            "client_key": "PROTECCION INTELIGENTE",
+            "facturacion_validada": 115123489.0,
+            "ganancia_octopus": 7483026.0,
+            "rentabilidad": 0.06499999318123516,
+            "operaciones": 1
           },
           {
             "client_name": "Escalum",
@@ -3877,20 +3893,20 @@
             "operaciones": 1
           },
           {
-            "client_name": "Ovniplast",
-            "client_key": "OVNIPLAST",
-            "facturacion_validada": 13892833.0,
-            "ganancia_octopus": 824901.0,
-            "rentabilidad": 0.05937601063800306,
-            "operaciones": 1
-          },
-          {
             "client_name": "EXPANSION S.A.S.",
             "client_key": "EXPANSION",
             "facturacion_validada": 200107406.0,
             "ganancia_octopus": 11857941.0,
             "rentabilidad": 0.05925788173976929,
             "operaciones": 1
+          },
+          {
+            "client_name": "Ovniplast",
+            "client_key": "OVNIPLAST",
+            "facturacion_validada": 147286583.0,
+            "ganancia_octopus": 8710436.0,
+            "rentabilidad": 0.05913937184624617,
+            "operaciones": 2
           },
           {
             "client_name": "Alimentos Viandas",
@@ -3923,6 +3939,14 @@
             "ganancia_octopus": 10253677.0,
             "rentabilidad": 0.05696600837761153,
             "operaciones": 4
+          },
+          {
+            "client_name": "DROGUERIA VARADERO S. A.",
+            "client_key": "DROGUERIA VARADERO",
+            "facturacion_validada": 45538250.0,
+            "ganancia_octopus": 2346932.0,
+            "rentabilidad": 0.05153759751417764,
+            "operaciones": 1
           },
           {
             "client_name": "DAUMAS MOTOFLEX S.R.L.",
@@ -4054,10 +4078,10 @@
       }
     },
     "published_clients": 111,
-    "valid_operations_all_dates": 446,
+    "valid_operations_all_dates": 449,
     "operation_states": {
       "OK": 279,
-      "OK_FC_NETA": 132,
+      "OK_FC_NETA": 135,
       "OK_TRANSFERENCIA_1_2": 23,
       "DUPLICADO": 14,
       "OK_MULTI_MONTH_SPLIT": 12,
