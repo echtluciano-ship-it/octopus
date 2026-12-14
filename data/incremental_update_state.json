@@ -14251,17 +14251,17 @@
     "facturacion_historica": {
       "drive_id": "13LybCGEaAD6e6cn9VTdoXD3N_-kbBjeV",
       "name": "FACTURACION OCTOPUS.xlsx",
-      "modified_time": "2026-12-14T17:32:06.112Z",
+      "modified_time": "2026-12-14T20:59:46.187Z",
       "checked_on": "2026-12-14",
-      "sha256": "c476e7004a75318e58fa40422f823a39f0ac57a17ad320be45000e9c9abfc19f",
+      "sha256": "6e453c5b85cb4125acfa7f0911f567e984d5d125e86ad92a73dbd5f85afa2a45",
       "url": "https://docs.google.com/spreadsheets/d/13LybCGEaAD6e6cn9VTdoXD3N_-kbBjeV/edit",
-      "verification": "Binary changed; all cached worksheet values unchanged versus prior published source. Evidence outputs/2026-12-14-update/billing-diff.json. No added or removed invoices. Live metadata MD5 matched downloaded source before loading.",
-      "size_bytes": 497306
+      "verification": "Official-folder shortcut target verified. Authenticated raw XLSX MD5 matches live Drive metadata.12 added December invoices net166491036.78; no removed invoices.13 empty formula/period-only placeholders ignored. Previous16:18Argentina run used then-current17:32Z revision; new20:59Z revision loaded now. Evidence outputs/2026-12-14-billing-recheck/diff.json.",
+      "size_bytes": 494460
     }
   },
   "source_baseline": {
     "manual_legacy_sha256": "aef0c86c22e8578b12c69824cce51a78144177c59991df191a79114a1a14d181",
-    "recorded_at": "2026-12-14T19:13:06+00:00"
+    "recorded_at": "2026-12-14T22:08:10+00:00"
   },
   "last_database_refresh": {
     "mode": "incremental",

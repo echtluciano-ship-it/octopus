@@ -1,8 +1,8 @@
 {
-  "database_sha256": "b0051db72112cc6716140f6d714273c2ac53777ea487d25165cdb625280aa2fd",
+  "database_sha256": "a95eff8f580f21828c379e9cb3d2d27d0d0642b19789c5814c67659052a8a6c3",
   "source_sha256": {
-    "data/FACTURACION OCTOPUS.xlsx": "c476e7004a75318e58fa40422f823a39f0ac57a17ad320be45000e9c9abfc19f",
-    "data/billing_source.json": "97005e3ce4c33c1089b2da50f1cf72cefbe83b66ae2b8ceda5c5501eb4a9bec1",
+    "data/FACTURACION OCTOPUS.xlsx": "6e453c5b85cb4125acfa7f0911f567e984d5d125e86ad92a73dbd5f85afa2a45",
+    "data/billing_source.json": "4ac1f126eb84ed7be06e4b3a7dd5a24cb546cdfbdf51e8fd9c69427d157c3df6",
     "manual_rentability_operations.csv": "4820a3538053ee6b3a65a87084d31a4f5b81b981fe77e8dc4c9a5b01f66fc431",
     "client_aliases.csv": "25c6de870c0c274d8810f36865aeefe76e0abce3c85d656511a89090fe4fb166",
     "source_documents.csv": "e9fd3789edf953ef17d37b14957e1a424f4ded56b71e408c61d8a85f6db0d423"
@@ -3829,8 +3829,8 @@
         ]
       },
       "2026-12": {
-        "billing_total": 1448162566.41,
-        "billing_records": 77,
+        "billing_total": 1614653603.19,
+        "billing_records": 89,
         "validated_net": 1430031932.0,
         "profit": 82900748.0,
         "profitability": 0.057971256546738424,
@@ -3991,6 +3991,12 @@
             "registros": 4
           },
           {
+            "client_name": "LUIS ARCEO S. R. L.",
+            "client_key": "LUIS ARCEO",
+            "facturacion": 137141752.25,
+            "registros": 6
+          },
+          {
             "client_name": "LABORATORIOS JAYOR S.R.L.",
             "client_key": "LABORATORIOS JAYOR",
             "facturacion": 120740081.24,
@@ -4027,6 +4033,12 @@
             "registros": 4
           },
           {
+            "client_name": "AEQUALIS S A",
+            "client_key": "AEQUALIS",
+            "facturacion": 36991582.91,
+            "registros": 8
+          },
+          {
             "client_name": "FUNDACION SOLDADOS FUNDASOL",
             "client_key": "FUNDACION SOLDADOS FUNDASOL",
             "facturacion": 31330692.98,
@@ -4037,12 +4049,6 @@
             "client_key": "ASOCIACION DEL PERSONAL AERO",
             "facturacion": 20113548.35,
             "registros": 2
-          },
-          {
-            "client_name": "AEQUALIS S A",
-            "client_key": "AEQUALIS",
-            "facturacion": 17670598.65,
-            "registros": 4
           },
           {
             "client_name": "SANCOR COOPERATIVA DE SEGUROS",
@@ -4072,6 +4078,12 @@
             "client_name": "HT CONTENIDOS S. A.",
             "client_key": "HT CONTENIDOS",
             "facturacion": 8600812.13,
+            "registros": 1
+          },
+          {
+            "client_name": "Mas Metros",
+            "client_key": "MAS METROS",
+            "facturacion": 5019830.15,
             "registros": 1
           }
         ]
