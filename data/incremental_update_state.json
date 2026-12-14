@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_successful_scan": "2026-12-14T19:08:25.040Z",
+  "last_successful_scan": "2026-12-14T22:15:41.793Z",
   "folders": {
     "pendientes/2026-07": "1osCORCkNaQC6YwtD5slDIHgDC5u823cn",
     "pendientes/2026-08": "1ZjwyNrRSLepLwt1oRlNAp4tnD_7zPxJY",
@@ -14245,6 +14245,17 @@
       "folder_period": "2026-12",
       "source_type": "pagos",
       "url": "https://drive.google.com/file/d/1idej1ToiPmSOlS_hDiKuMBjpU8bueH7k/view?usp=drivesdk"
+    },
+    "1rf8QSWKJgiqql_7ik2kdpWS2mHTAICxI": {
+      "drive_id": "1rf8QSWKJgiqql_7ik2kdpWS2mHTAICxI",
+      "name": "HYF Y ESPORA.pdf",
+      "mime_type": "application/pdf",
+      "size_bytes": 427835,
+      "modified_time": "2026-12-14T22:08:25.616Z",
+      "folder_id": "1VWboZBnCz9_TAslOuI4OzZS5WpfVhx9q",
+      "folder_period": "2026-12",
+      "source_type": "pagos",
+      "url": "https://drive.google.com/file/d/1rf8QSWKJgiqql_7ik2kdpWS2mHTAICxI/view?usp=drivesdk"
     }
   },
   "official_sources": {
@@ -14261,13 +14272,13 @@
   },
   "source_baseline": {
     "manual_legacy_sha256": "aef0c86c22e8578b12c69824cce51a78144177c59991df191a79114a1a14d181",
-    "recorded_at": "2026-12-14T22:08:10+00:00"
+    "recorded_at": "2026-12-14T22:20:55+00:00"
   },
   "last_database_refresh": {
     "mode": "incremental",
-    "at": "2026-12-10T20:05:43+00:00",
+    "at": "2026-12-14T22:20:55+00:00",
     "new_operations": 0,
-    "updated_operations": 1
+    "updated_operations": 0
   },
   "last_closure_inventory": {
     "period": "2026-10",
