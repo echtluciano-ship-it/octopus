@@ -1,0 +1,75 @@
+{
+  "confirmed_at": "2026-12-14T19:47:49.847780-03:00",
+  "confirmed_by": "Luciano",
+  "user_statement": "¿STAY HOME y FIDEICOMISO STAY HOME son el mismo cliente para OCTOPUS? ¿LANIADO LAZARO es LANIADO LAZARO DANIEL? ¿Los cuadros que dicen BASIC A corresponden a BASICS S.A.? Respuesta: todo si",
+  "alias_mapping": {
+    "STAY HOME": "FIDEICOMISO STAY HOME FIDEICOM",
+    "FIDEICOMISO STAY HOME": "FIDEICOMISO STAY HOME FIDEICOM",
+    "FIDEICOMISO STAY HOME FIDEICOM": "FIDEICOMISO STAY HOME FIDEICOM",
+    "FIDEICOMISO STAY HOME FIDEICOMISO": "FIDEICOMISO STAY HOME FIDEICOM",
+    "LANIADO LAZARO": "LANIADO LAZARO DANIEL",
+    "LANIADO LAZARO DANIEL": "LANIADO LAZARO DANIEL",
+    "BASIC A": "BASICS S.A.",
+    "BASICS S.A.": "BASICS S.A."
+  },
+  "source_reference_correction": {
+    "1_Vjz4S5fLwZrKkh2FIYhs62DPqFpVomJ": "Wolfpack HYF; existing financial operation retained, corrected ID",
+    "15tB-lgr3L7lJNj_ggHXQjgQZ63xXC888": "BASIC A HYF",
+    "1gH5D4rvwZEuQ7tNZKRODt1DJhZrOJBzG": "BASIC A Espora"
+  },
+  "primary_sources_sha_verified": {
+    "1_Vjz4S5fLwZrKkh2FIYhs62DPqFpVomJ": "447f61757248ae50391a25c3ff36f1bb935f01d65f0d0cc59667b07175c7c60f",
+    "15tB-lgr3L7lJNj_ggHXQjgQZ63xXC888": "a46108a072f0499c6a22d0b372daaf503cf5ee2c1f6e136029e09f793c0f96fb",
+    "1gH5D4rvwZEuQ7tNZKRODt1DJhZrOJBzG": "1e0c0e68587a4dcf9725cfe00615ebfd0cce94b7c6243f9636b66f39ba09fad5"
+  },
+  "previous_manual_records": [
+    {
+      "received_date": "2026-10-01",
+      "reference": "FACT 48930 / ECHEQ 01/10/26",
+      "client_name": "Wolf Pack",
+      "channel": "HYF",
+      "check_amount": "42850468",
+      "net_billing_amount": "",
+      "billed_amount": "42850468",
+      "octopus_profit": "514206",
+      "status": "OK_TRANSFERENCIA_1_2",
+      "operation_type": "TRANSFERENCIA_1_2",
+      "source_path": "Drive Pendientes Octubre/PHOTO-2026-09-22-15-05-00.jpg#drive_id_1gH5D4rvwZEuQ7tNZKRODt1DJhZrOJBzG",
+      "note": "Costos pagados previamente; Ganancia Octopus validada al 1,20% del ECHEQ transferido; imputado a octubre por fecha visible 01/10/26.",
+      "net_to_return": ""
+    },
+    {
+      "received_date": "2026-12-10",
+      "reference": "ECHEQ 10/12/26",
+      "client_name": "FIDEICOMISO STAY HOME",
+      "channel": "Espora",
+      "check_amount": "28531292",
+      "net_billing_amount": "23009107",
+      "billed_amount": "23009107",
+      "octopus_profit": "1150455",
+      "status": "REVISION",
+      "operation_type": "NORMAL",
+      "source_path": "Drive Pendientes Diciembre/PHOTO-2026-12-03-12-16-44.jpg#drive_id_1BA2XwuxsbkWbRjdfeoGEYGj2kadCLMZU",
+      "note": "Alias pendiente: existen fichas STAY HOME y FIDEICOMISO STAY HOME FIDEICOM; no unificar automaticamente. Fecha visible10/12/2026, futura al corte03/12.  Cuadro: FACTURADO23009107; ECHEQ28531292; costo1150455; percepciones690273; DEVOLVER26690564; DEVOLVER CLIENTE25540109; ganancia1150455. Retenciones e intermediario sin importe visible, no convertidos en cero. Respaldo ECHEQ33 fecha10/12 importe28531294.04 difiere2.04; preservado cuadro primario.",
+      "net_to_return": "26690564"
+    },
+    {
+      "received_date": "2026-12-03",
+      "reference": "ECHEQ 03/12/26",
+      "client_name": "LANIADO LAZARO",
+      "channel": "HYF",
+      "check_amount": "5966606",
+      "net_billing_amount": "4811779",
+      "billed_amount": "4811779",
+      "octopus_profit": "336247",
+      "status": "REVISION",
+      "operation_type": "NORMAL",
+      "source_path": "Drive Pendientes 2026-12/PHOTO-2026-12-03-17-34-39.jpg#drive_id_1tCtUkKXcXLMPElsHH2Pbr4omhZs4TrKu",
+      "note": "REVISION alias no confirmado entre LANIADO LAZARO y LANIADO LAZARO DANIEL. Costo240589; percepciones144353; DEVOLVER CLIENTE5245417 separado de DEVOLVER5581664. Soporte conocido Santander cheque5966606.59 del03/12: diferencia0.59 preservada. No publicar hasta decision humana. Cuadro inspeccionado visualmente. FC neta/FACTURADO usado como denominador; importes primarios preservados. Campos vacios no convertidos en cero.",
+      "net_to_return": "5581664"
+    }
+  ],
+  "newly_validated_operations": 4,
+  "comite": "Already validated manual12Aug operation found; do not ask external recipients; documentary matching remains internal review.",
+  "registry_reviews_after": 13
+}

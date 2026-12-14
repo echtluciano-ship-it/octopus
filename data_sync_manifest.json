@@ -1,11 +1,11 @@
 {
-  "database_sha256": "642036741792e0d63fc27bd51213a752d259778f36493db5f013b6c8ae02460c",
+  "database_sha256": "c7422376adfc4148f6797115c9586b69aff8e7e19a835e3319c2f19df6ecd2fa",
   "source_sha256": {
     "data/FACTURACION OCTOPUS.xlsx": "6e453c5b85cb4125acfa7f0911f567e984d5d125e86ad92a73dbd5f85afa2a45",
     "data/billing_source.json": "4ac1f126eb84ed7be06e4b3a7dd5a24cb546cdfbdf51e8fd9c69427d157c3df6",
-    "manual_rentability_operations.csv": "265ea5b52969e49575dc97bb36113909c8b306f3a365e07b641731b2d59536a5",
-    "client_aliases.csv": "25c6de870c0c274d8810f36865aeefe76e0abce3c85d656511a89090fe4fb166",
-    "source_documents.csv": "4365a602d20e2b9cec3c0e3a93a413646142aec3f4fdddb52f5bdf95abf437c3"
+    "manual_rentability_operations.csv": "de6fbfe10e7d908bbe58de03d6c0b58862ceaa32b7067313066640ae488069f5",
+    "client_aliases.csv": "9a6190a80d579e2b26179f580a1cb23183f65418c3a35aa2b3d2d765e09b7e9b",
+    "source_documents.csv": "fd8cb3a1f844496b1a778e01af16b0792d305dfbbebc829fc12424d9c6c0aa20"
   },
   "controls": {
     "as_of": "2026-12-14",
@@ -3539,10 +3539,10 @@
       "2026-11": {
         "billing_total": 4107293166.66,
         "billing_records": 259,
-        "validated_net": 2464888406.0,
-        "profit": 152861235.0,
-        "profitability": 0.062015478927121864,
-        "valid_operations": 79,
+        "validated_net": 2609136580.0,
+        "profit": 162969800.0,
+        "profitability": 0.06246119932901328,
+        "valid_operations": 81,
         "rentability_ranking": [
           {
             "client_name": "DGSAPIENS S.A.S",
@@ -3657,6 +3657,14 @@
             "operaciones": 2
           },
           {
+            "client_name": "BASICS S.A.",
+            "client_key": "BASICS",
+            "facturacion_validada": 144248174.0,
+            "ganancia_octopus": 10108565.0,
+            "rentabilidad": 0.07007759418847131,
+            "operaciones": 2
+          },
+          {
             "client_name": "LABORATORIOS JAYOR S.R.L.",
             "client_key": "LABORATORIOS JAYOR",
             "facturacion_validada": 297783995.0,
@@ -3695,14 +3703,6 @@
             "ganancia_octopus": 1054291.0,
             "rentabilidad": 0.06951998424824471,
             "operaciones": 1
-          },
-          {
-            "client_name": "Vega y Camji",
-            "client_key": "VEGA Y CAMJI",
-            "facturacion_validada": 140525460.0,
-            "ganancia_octopus": 9742170.0,
-            "rentabilidad": 0.06932672556275568,
-            "operaciones": 5
           }
         ],
         "billing_ranking": [
@@ -3831,10 +3831,10 @@
       "2026-12": {
         "billing_total": 1614653603.19,
         "billing_records": 89,
-        "validated_net": 1430031932.0,
-        "profit": 82900748.0,
-        "profitability": 0.057971256546738424,
-        "valid_operations": 28,
+        "validated_net": 1457852818.0,
+        "profit": 84387450.0,
+        "profitability": 0.05788475280774194,
+        "valid_operations": 30,
         "rentability_ranking": [
           {
             "client_name": "Imágenes del Parque",
@@ -3859,6 +3859,14 @@
             "ganancia_octopus": 11112736.0,
             "rentabilidad": 0.07154338191997398,
             "operaciones": 3
+          },
+          {
+            "client_name": "LANIADO LAZARO DANIEL",
+            "client_key": "LANIADO LAZARO DANIEL",
+            "facturacion_validada": 4811779.0,
+            "ganancia_octopus": 336247.0,
+            "rentabilidad": 0.06987997578442401,
+            "operaciones": 1
           },
           {
             "client_name": "Aeronáuticos",
@@ -3946,6 +3954,14 @@
             "facturacion_validada": 45538250.0,
             "ganancia_octopus": 2346932.0,
             "rentabilidad": 0.05153759751417764,
+            "operaciones": 1
+          },
+          {
+            "client_name": "FIDEICOMISO STAY HOME FIDEICOM",
+            "client_key": "FIDEICOMISO STAY HOME FIDEICOM",
+            "facturacion_validada": 23009107.0,
+            "ganancia_octopus": 1150455.0,
+            "rentabilidad": 0.049999984788631734,
             "operaciones": 1
           },
           {
@@ -4089,14 +4105,14 @@
         ]
       }
     },
-    "published_clients": 111,
-    "valid_operations_all_dates": 445,
+    "published_clients": 113,
+    "valid_operations_all_dates": 449,
     "operation_states": {
       "OK": 279,
-      "OK_FC_NETA": 143,
+      "OK_FC_NETA": 147,
       "OK_TRANSFERENCIA_1_2": 23,
       "DUPLICADO": 14,
-      "REVISION": 4,
+      "REVISION": 2,
       "EXCLUIDO": 2,
       "NO_PROCESAR": 2,
       "VALIDADO_SIN_FC_NETA": 1
