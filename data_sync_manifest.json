@@ -1,11 +1,11 @@
 {
-  "database_sha256": "0b5a942525f9d3597dab35b124f31fc5a18557736f404db7e57c1db677da7881",
+  "database_sha256": "c7a771b6cd48f489af69e39156882b646503fa975f227fcafd73f2c3d4dca7eb",
   "source_sha256": {
-    "data/FACTURACION OCTOPUS.xlsx": "61a77d3cac4fc19f36804e12a8a3dda86b78648bd96a38e6da3de824c49e5378",
-    "data/billing_source.json": "49ac1cb44c70f6a037c3f5995a01dd257a1ea6e555acdc5e8e8c4b1a6fada772",
-    "manual_rentability_operations.csv": "de6fbfe10e7d908bbe58de03d6c0b58862ceaa32b7067313066640ae488069f5",
+    "data/FACTURACION OCTOPUS.xlsx": "22c87712d581cfd1cca3ee371dc941eaf6fedaf0112f37f1047c71fd697fd9f9",
+    "data/billing_source.json": "66a15ac525a14940b073d2df2fb0426a120eb280df00688f67c13b34bb8036d7",
+    "manual_rentability_operations.csv": "504c7f6cc3acc01bf958a1607860c537f4b5baaeff285d53c2b8c98c8ad459a8",
     "client_aliases.csv": "9a6190a80d579e2b26179f580a1cb23183f65418c3a35aa2b3d2d765e09b7e9b",
-    "source_documents.csv": "4c6e6c621830797d7c22a40fba1c3702600b9fdaa19c59da480679de74d511ed"
+    "source_documents.csv": "a94889bda7c38ae3b4386b9c51b3729f3a2417d9245182a8a7055319a53d5303"
   },
   "controls": {
     "as_of": "2026-12-15",
@@ -3539,11 +3539,19 @@
       "2026-11": {
         "billing_total": 4107293166.66,
         "billing_records": 259,
-        "validated_net": 2609136580.0,
-        "profit": 162969800.0,
-        "profitability": 0.06246119932901328,
-        "valid_operations": 81,
+        "validated_net": 2628160820.0,
+        "profit": 164763734.0,
+        "profitability": 0.06269164837485097,
+        "valid_operations": 83,
         "rentability_ranking": [
+          {
+            "client_name": "MINETECH SRL",
+            "client_key": "MINETECH",
+            "facturacion_validada": 19024240.0,
+            "ganancia_octopus": 1793934.0,
+            "rentabilidad": 0.09429727547591914,
+            "operaciones": 2
+          },
           {
             "client_name": "DGSAPIENS S.A.S",
             "client_key": "DGSAPIENS",
@@ -3694,14 +3702,6 @@
             "facturacion_validada": 14485000.0,
             "ganancia_octopus": 1006997.0,
             "rentabilidad": 0.06951998619261304,
-            "operaciones": 1
-          },
-          {
-            "client_name": "Fundacion Soldados",
-            "client_key": "FUNDACION SOLDADOS",
-            "facturacion_validada": 15165294.0,
-            "ganancia_octopus": 1054291.0,
-            "rentabilidad": 0.06951998424824471,
             "operaciones": 1
           }
         ],
@@ -4106,9 +4106,9 @@
       }
     },
     "published_clients": 113,
-    "valid_operations_all_dates": 449,
+    "valid_operations_all_dates": 451,
     "operation_states": {
-      "OK": 279,
+      "OK": 281,
       "OK_FC_NETA": 147,
       "OK_TRANSFERENCIA_1_2": 23,
       "DUPLICADO": 14,

@@ -14256,23 +14256,45 @@
       "folder_period": "2026-12",
       "source_type": "pagos",
       "url": "https://drive.google.com/file/d/1rf8QSWKJgiqql_7ik2kdpWS2mHTAICxI/view?usp=drivesdk"
+    },
+    "1plWJK6ps2-vMl0mQS-m6hK5upjNT9SNd": {
+      "drive_id": "1plWJK6ps2-vMl0mQS-m6hK5upjNT9SNd",
+      "name": "PHOTO-2026-12-09-11-37-49.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 355206,
+      "modified_time": "2026-12-09T19:37:34.344Z",
+      "folder_id": "1OnlY_sVlEO_mgtIi8HCfh4WuU1D7qkCF",
+      "folder_period": "2026-11",
+      "source_type": "pendientes",
+      "url": "https://drive.google.com/file/d/1plWJK6ps2-vMl0mQS-m6hK5upjNT9SNd/view?usp=drivesdk"
+    },
+    "111xZN-fCIOI7I0p0AE_LcK9a3GJPTu_O": {
+      "drive_id": "111xZN-fCIOI7I0p0AE_LcK9a3GJPTu_O",
+      "name": "PHOTO-2026-12-09-15-25-01.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 332828,
+      "modified_time": "2026-12-09T19:37:33.813Z",
+      "folder_id": "1OnlY_sVlEO_mgtIi8HCfh4WuU1D7qkCF",
+      "folder_period": "2026-11",
+      "source_type": "pendientes",
+      "url": "https://drive.google.com/file/d/111xZN-fCIOI7I0p0AE_LcK9a3GJPTu_O/view?usp=drivesdk"
     }
   },
   "official_sources": {
     "facturacion_historica": {
       "drive_id": "13LybCGEaAD6e6cn9VTdoXD3N_-kbBjeV",
       "name": "FACTURACION OCTOPUS.xlsx",
-      "modified_time": "2026-12-15T21:27:43.683Z",
+      "modified_time": "2026-12-15T23:34:01.971Z",
       "checked_on": "2026-12-15",
-      "sha256": "61a77d3cac4fc19f36804e12a8a3dda86b78648bd96a38e6da3de824c49e5378",
+      "sha256": "22c87712d581cfd1cca3ee371dc941eaf6fedaf0112f37f1047c71fd697fd9f9",
       "url": "https://docs.google.com/spreadsheets/d/13LybCGEaAD6e6cn9VTdoXD3N_-kbBjeV/edit",
-      "verification": "Official workbook MD5 ce7feeefd6d15dd46567ba5bb196ccd5 matched Drive metadata; no row values were added, removed or changed since the previous update.",
-      "size_bytes": 497032
+      "verification": "Drive raw binary MD5 180f36bfb307e38781f636494280ebf9 verified. Every raw cell value matches audited source; no financial changes.",
+      "size_bytes": 497014
     }
   },
   "source_baseline": {
     "manual_legacy_sha256": "80af8347623eb486930bb5c480154497d47eabb7fb8c44881ef973a460a39c06",
-    "recorded_at": "2026-12-15T23:19:44+00:00"
+    "recorded_at": "2026-12-15T23:35:07+00:00"
   },
   "last_database_refresh": {
     "mode": "incremental",

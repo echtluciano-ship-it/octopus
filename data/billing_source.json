@@ -1,9 +1,9 @@
 {
   "drive_id": "13LybCGEaAD6e6cn9VTdoXD3N_-kbBjeV",
   "name": "FACTURACION OCTOPUS.xlsx",
-  "modified_time": "2026-12-15T21:27:43.683Z",
+  "modified_time": "2026-12-15T23:34:01.971Z",
   "checked_on": "2026-12-15",
-  "sha256": "61a77d3cac4fc19f36804e12a8a3dda86b78648bd96a38e6da3de824c49e5378",
+  "sha256": "22c87712d581cfd1cca3ee371dc941eaf6fedaf0112f37f1047c71fd697fd9f9",
   "url": "https://docs.google.com/spreadsheets/d/13LybCGEaAD6e6cn9VTdoXD3N_-kbBjeV/edit",
-  "verification": "Official workbook MD5 ce7feeefd6d15dd46567ba5bb196ccd5 matched Drive metadata; no row values were added, removed or changed since the previous update."
+  "verification": "Drive raw binary MD5 180f36bfb307e38781f636494280ebf9 verified. Every raw cell value matches audited source; no financial changes."
 }
