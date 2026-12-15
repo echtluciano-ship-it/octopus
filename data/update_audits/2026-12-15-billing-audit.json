@@ -5,16 +5,40 @@
   "billing_missing_rows": 0,
   "billing_unexpected_rows": 0,
   "billing_financial_values_changed": false,
-  "source_sha256": "22c87712d581cfd1cca3ee371dc941eaf6fedaf0112f37f1047c71fd697fd9f9",
+  "source_sha256": "e59fc7225433b5b00e8f617a96fcb575768a8c234dfca89b778ce6afebbbd4bd",
   "inventory_files": 1103,
-  "incorporated_board_ids": ["1plWJK6ps2-vMl0mQS-m6hK5upjNT9SNd", "111xZN-fCIOI7I0p0AE_LcK9a3GJPTu_O"],
+  "incorporated_board_ids": [
+    "1plWJK6ps2-vMl0mQS-m6hK5upjNT9SNd",
+    "111xZN-fCIOI7I0p0AE_LcK9a3GJPTu_O"
+  ],
   "affected_client": "MINETECH",
   "affected_month": "2026-11",
   "added_validated_net": 19024240,
   "added_profit": 1793934,
   "source_review": [
-    {"status": "REVISION", "sheet": "Hoja1", "rows": [2432], "client": "SANCOR COOPERATIVA DE SEGUROS", "invoice": "0009-220", "net": 15000000, "issue": "Fecha Carga 2026-01-14 but Periodo 2026-12-25. Confirm December 2025 or December 2026; no reassignment inferred."},
-    {"status": "REVISION", "sheet": "Hoja1", "rows": [4143, 4150], "client": "FUNDACION SOLDADOS FUNDASOL", "invoice": "B001400013275", "net_each": 14001253.16, "issue": "Same normalized invoice/client/provider/amount; different load dates and invoice formatting. Potential duplicate; not removed without confirmation."}
+    {
+      "status": "REVISION",
+      "sheet": "Hoja1",
+      "rows": [
+        2432
+      ],
+      "client": "SANCOR COOPERATIVA DE SEGUROS",
+      "invoice": "0009-220",
+      "net": 15000000,
+      "issue": "Fecha Carga 2026-01-14 but Periodo 2026-12-25. Confirm December 2025 or December 2026; no reassignment inferred."
+    },
+    {
+      "status": "REVISION",
+      "sheet": "Hoja1",
+      "rows": [
+        4143,
+        4150
+      ],
+      "client": "FUNDACION SOLDADOS FUNDASOL",
+      "invoice": "B001400013275",
+      "net_each": 14001253.16,
+      "issue": "Same normalized invoice/client/provider/amount; different load dates and invoice formatting. Potential duplicate; not removed without confirmation."
+    }
   ],
   "existing_document_reviews": 13,
   "payment_registry_gaps": 270,
@@ -23,5 +47,6 @@
   "month_cutoff_caveat": "Historical day15 totals reconstructed from current Fecha Carga; August has 30018120.93 without a load date.",
   "tests": "29 passed",
   "verify_sync": "PASS 2026-12-15 live source; 24 months; 113 published clients",
-  "local_visual": "November cards, Top20 and Minetech profile verified"
+  "local_visual": "November cards, Top20 and Minetech profile verified",
+  "prior_deploy_failure": "Two deploy attempts blocked correctly by new Drive save at23:38UTC. New binary has identical raw cell values; synchronized again."
 }

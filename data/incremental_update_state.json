@@ -14284,12 +14284,12 @@
     "facturacion_historica": {
       "drive_id": "13LybCGEaAD6e6cn9VTdoXD3N_-kbBjeV",
       "name": "FACTURACION OCTOPUS.xlsx",
-      "modified_time": "2026-12-15T23:34:01.971Z",
+      "modified_time": "2026-12-15T23:38:10.440Z",
       "checked_on": "2026-12-15",
-      "sha256": "22c87712d581cfd1cca3ee371dc941eaf6fedaf0112f37f1047c71fd697fd9f9",
+      "sha256": "e59fc7225433b5b00e8f617a96fcb575768a8c234dfca89b778ce6afebbbd4bd",
       "url": "https://docs.google.com/spreadsheets/d/13LybCGEaAD6e6cn9VTdoXD3N_-kbBjeV/edit",
-      "verification": "Drive raw binary MD5 180f36bfb307e38781f636494280ebf9 verified. Every raw cell value matches audited source; no financial changes.",
-      "size_bytes": 497014
+      "verification": "Drive MD5 82e9f9c6d0367e8ab438ce7a61e453dc verified; all raw cell values identical to audited source. Previous deployment blocked after live file save; no financial delta.",
+      "size_bytes": 494545
     }
   },
   "source_baseline": {
