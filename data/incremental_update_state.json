@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_successful_scan": "2026-12-15T21:01:41.287Z",
+  "last_successful_scan": "2026-12-15T23:14:49.7801592Z",
   "folders": {
     "pendientes/2026-07": "1osCORCkNaQC6YwtD5slDIHgDC5u823cn",
     "pendientes/2026-08": "1ZjwyNrRSLepLwt1oRlNAp4tnD_7zPxJY",
@@ -14262,17 +14262,17 @@
     "facturacion_historica": {
       "drive_id": "13LybCGEaAD6e6cn9VTdoXD3N_-kbBjeV",
       "name": "FACTURACION OCTOPUS.xlsx",
-      "modified_time": "2026-12-15T20:40:52.784Z",
+      "modified_time": "2026-12-15T21:27:43.683Z",
       "checked_on": "2026-12-15",
-      "sha256": "99b71d4ed4310adf3959117665d502c55c75ec9c7d102ad322f7da0919a5deb4",
+      "sha256": "61a77d3cac4fc19f36804e12a8a3dda86b78648bd96a38e6da3de824c49e5378",
       "url": "https://docs.google.com/spreadsheets/d/13LybCGEaAD6e6cn9VTdoXD3N_-kbBjeV/edit",
-      "verification": "Authenticated official XLSX MD5 matches live metadata 0f372eaf658e6dfd0e76e30b8f108f3f. Four added Jayor December invoices net82803406.00; four empty placeholders replaced; no invoices removed. Evidence outputs/2026-12-15-update/billing-diff.json.",
-      "size_bytes": 497077
+      "verification": "Official workbook MD5 ce7feeefd6d15dd46567ba5bb196ccd5 matched Drive metadata; no row values were added, removed or changed since the previous update.",
+      "size_bytes": 497032
     }
   },
   "source_baseline": {
     "manual_legacy_sha256": "80af8347623eb486930bb5c480154497d47eabb7fb8c44881ef973a460a39c06",
-    "recorded_at": "2026-12-15T21:03:30+00:00"
+    "recorded_at": "2026-12-15T23:17:22+00:00"
   },
   "last_database_refresh": {
     "mode": "incremental",

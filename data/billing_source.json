@@ -1,9 +1,9 @@
 {
   "drive_id": "13LybCGEaAD6e6cn9VTdoXD3N_-kbBjeV",
   "name": "FACTURACION OCTOPUS.xlsx",
-  "modified_time": "2026-12-15T20:40:52.784Z",
+  "modified_time": "2026-12-15T21:27:43.683Z",
   "checked_on": "2026-12-15",
-  "sha256": "99b71d4ed4310adf3959117665d502c55c75ec9c7d102ad322f7da0919a5deb4",
+  "sha256": "61a77d3cac4fc19f36804e12a8a3dda86b78648bd96a38e6da3de824c49e5378",
   "url": "https://docs.google.com/spreadsheets/d/13LybCGEaAD6e6cn9VTdoXD3N_-kbBjeV/edit",
-  "verification": "Authenticated official XLSX MD5 matches live metadata 0f372eaf658e6dfd0e76e30b8f108f3f. Four added Jayor December invoices net82803406.00; four empty placeholders replaced; no invoices removed. Evidence outputs/2026-12-15-update/billing-diff.json."
+  "verification": "Official workbook MD5 ce7feeefd6d15dd46567ba5bb196ccd5 matched Drive metadata; no row values were added, removed or changed since the previous update."
 }
