@@ -1,0 +1,74 @@
+{
+  "recorded_at": "2026-12-15T20:19:33.429379-03:00",
+  "reported_by": "Luciano",
+  "grupo_l": {
+    "statement": "Todavia no hicimos los cuadros",
+    "drive_ids": [
+      "1CX2vriK7HKUJsBLl5NzZIAyQ2IMgMYtb",
+      "1rf8QSWKJgiqql_7ik2kdpWS2mHTAICxI"
+    ],
+    "resolution": "Aguardar cuadros aun no confeccionados; no reiterar consulta de ubicacion."
+  },
+  "faro_ashi": {
+    "statement": "Esto paga Ashi semana q viene",
+    "drive_id": "1NbruGbmRcACFTO8uhVQM3NcyEvadxsOK",
+    "payer": "ASHI",
+    "exact_economic_date": null,
+    "resolution": "Contexto de pago anunciado; fecha exacta, cuadro e interpretacion de importe pendientes. No equivale a alias ASHI=EL FARO."
+  },
+  "financial_operations_added": 0,
+  "financial_values_changed": false,
+  "previous_source_records": {
+    "1CX2vriK7HKUJsBLl5NzZIAyQ2IMgMYtb": {
+      "drive_id": "1CX2vriK7HKUJsBLl5NzZIAyQ2IMgMYtb",
+      "file_name": "HYF Y ESPORA.pdf",
+      "mime_type": "application/pdf",
+      "size_bytes": "427835",
+      "sha256": "93db5207f442e96361d2897cab7f58859cfc7ad6fc77890c687a3d0959baea7c",
+      "visual_sha256": "",
+      "detected_at": "2026-12-01T22:15:34.550Z",
+      "folder_id": "1wN4I1kRPqUWaqJUT7q02Kmc4X4CPM6Ye",
+      "folder_period": "2026-11",
+      "operation_ref": "",
+      "status": "REVISION",
+      "duplicate_of": "",
+      "duplicate_reason": "",
+      "source_url": "https://drive.google.com/file/d/1CX2vriK7HKUJsBLl5NzZIAyQ2IMgMYtb/view?usp=drivesdk",
+      "note": "15 paginas revisadas visualmente. Pagos Grupo L: Teylem HYF/Espora, Logistical HYF/Espora, Forain Espora y Equis Quince Espora. No hay cuadro de rentabilidad asociado en base; no se incorporan operaciones ni se infiere ganancia. Teylem incluye valores con vencimientos 28/11/2026 y 27/12/2026; no se distribuye rentabilidad sin cuadro. Contradiccion: paginas 12 y 14 indican fecha 27/11/2029, mientras contabilizacion, certificados y valores indican noviembre 2026. Paginas 7 y 9 cortadas en borde inferior en fuente. REVISION documental de respaldo; no altera indicadores ni fechas de operaciones existentes."
+    },
+    "1NbruGbmRcACFTO8uhVQM3NcyEvadxsOK": {
+      "drive_id": "1NbruGbmRcACFTO8uhVQM3NcyEvadxsOK",
+      "file_name": "PHOTO-2026-12-14-14-41-33.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": "11578",
+      "sha256": "3e3fd1ef7863f53229889700bffd2ed133afe5d59964eea07ce173c99c1f0f78",
+      "visual_sha256": "9a54b3fb424a9a415a2692d4d93143eadaad78fe1b2ba77fb8acc564ab2e6050",
+      "detected_at": "2026-12-14T19:08:25.040Z",
+      "folder_id": "1VWboZBnCz9_TAslOuI4OzZS5WpfVhx9q",
+      "folder_period": "2026-12",
+      "operation_ref": "Drive pagos 2026-12/PHOTO-2026-12-14-14-41-33.jpg#drive_id_1NbruGbmRcACFTO8uhVQM3NcyEvadxsOK",
+      "status": "REVISION",
+      "duplicate_of": "",
+      "duplicate_reason": "",
+      "source_url": "https://drive.google.com/file/d/1NbruGbmRcACFTO8uhVQM3NcyEvadxsOK/view?usp=drivesdk",
+      "note": "Captura recortada: EL FARO DIECIOCHO DE TANDIL S.R.L. FC132,45221434.69,real. Sin fecha,canal,cuadro ni identidad de pago suficientes. Sin cruce inequivoco en Facturacion Historica. Consulta a Luciano pendiente; no incorporar operacion ni modificar importes por inferencia. Inspeccion visual completa. Identidad documental comprobada. Faltantes no convertidos en cero."
+    },
+    "1rf8QSWKJgiqql_7ik2kdpWS2mHTAICxI": {
+      "drive_id": "1rf8QSWKJgiqql_7ik2kdpWS2mHTAICxI",
+      "file_name": "HYF Y ESPORA.pdf",
+      "mime_type": "application/pdf",
+      "size_bytes": "427835",
+      "sha256": "93db5207f442e96361d2897cab7f58859cfc7ad6fc77890c687a3d0959baea7c",
+      "visual_sha256": "",
+      "detected_at": "2026-12-14T22:19:00+00:00",
+      "folder_id": "1VWboZBnCz9_TAslOuI4OzZS5WpfVhx9q",
+      "folder_period": "2026-12",
+      "operation_ref": "",
+      "status": "DUPLICADO",
+      "duplicate_of": "1CX2vriK7HKUJsBLl5NzZIAyQ2IMgMYtb",
+      "duplicate_reason": "SAME_SHA256",
+      "source_url": "https://drive.google.com/file/d/1rf8QSWKJgiqql_7ik2kdpWS2mHTAICxI/view",
+      "note": "Copia binaria exacta del respaldo de noviembre; 15 paginas revisadas. El original conserva REVISION por falta de cuadros de rentabilidad y contradicciones de fechas. No incorpora operaciones ni resuelve los faltantes."
+    }
+  }
+}
