@@ -1,14 +1,14 @@
 {
-  "database_sha256": "c7422376adfc4148f6797115c9586b69aff8e7e19a835e3319c2f19df6ecd2fa",
+  "database_sha256": "28b6c3799b1d6f632b272a5ed4bec5ece22eeb9b0a0187a977c72b7fe81abac9",
   "source_sha256": {
-    "data/FACTURACION OCTOPUS.xlsx": "6e453c5b85cb4125acfa7f0911f567e984d5d125e86ad92a73dbd5f85afa2a45",
-    "data/billing_source.json": "4ac1f126eb84ed7be06e4b3a7dd5a24cb546cdfbdf51e8fd9c69427d157c3df6",
+    "data/FACTURACION OCTOPUS.xlsx": "99b71d4ed4310adf3959117665d502c55c75ec9c7d102ad322f7da0919a5deb4",
+    "data/billing_source.json": "b80f7b6bbcb09197ceb19edd57b183c39ca8595e2ba4b177bf625ac4d6018e64",
     "manual_rentability_operations.csv": "de6fbfe10e7d908bbe58de03d6c0b58862ceaa32b7067313066640ae488069f5",
     "client_aliases.csv": "9a6190a80d579e2b26179f580a1cb23183f65418c3a35aa2b3d2d765e09b7e9b",
     "source_documents.csv": "fd8cb3a1f844496b1a778e01af16b0792d305dfbbebc829fc12424d9c6c0aa20"
   },
   "controls": {
-    "as_of": "2026-12-14",
+    "as_of": "2026-12-15",
     "months": {
       "2025-01": {
         "billing_total": 1734932092.47,
@@ -3829,12 +3829,12 @@
         ]
       },
       "2026-12": {
-        "billing_total": 1614653603.19,
-        "billing_records": 89,
-        "validated_net": 1457852818.0,
-        "profit": 84387450.0,
-        "profitability": 0.05788475280774194,
-        "valid_operations": 30,
+        "billing_total": 1697457009.19,
+        "billing_records": 93,
+        "validated_net": 1561505230.0,
+        "profit": 90517055.0,
+        "profitability": 0.05796782057527915,
+        "valid_operations": 31,
         "rentability_ranking": [
           {
             "client_name": "Imágenes del Parque",
@@ -3911,10 +3911,10 @@
           {
             "client_name": "Ovniplast",
             "client_key": "OVNIPLAST",
-            "facturacion_validada": 147286583.0,
-            "ganancia_octopus": 8710436.0,
-            "rentabilidad": 0.05913937184624617,
-            "operaciones": 2
+            "facturacion_validada": 250938995.0,
+            "ganancia_octopus": 14840041.0,
+            "rentabilidad": 0.059138042694400685,
+            "operaciones": 3
           },
           {
             "client_name": "Alimentos Viandas",
@@ -3995,6 +3995,12 @@
             "registros": 11
           },
           {
+            "client_name": "LABORATORIOS JAYOR S.R.L.",
+            "client_key": "LABORATORIOS JAYOR",
+            "facturacion": 203543487.24,
+            "registros": 7
+          },
+          {
             "client_name": "Alimentos Viandas",
             "client_key": "ALIMENTOS VIANDAS",
             "facturacion": 179945864.26999998,
@@ -4011,12 +4017,6 @@
             "client_key": "LUIS ARCEO",
             "facturacion": 137141752.25,
             "registros": 6
-          },
-          {
-            "client_name": "LABORATORIOS JAYOR S.R.L.",
-            "client_key": "LABORATORIOS JAYOR",
-            "facturacion": 120740081.24,
-            "registros": 3
           },
           {
             "client_name": "Drogueria Meta",
