@@ -1,11 +1,11 @@
 {
-  "database_sha256": "f406476ab57e468fd28a5c78dd001bb217b3f0a69e0a9250b2bb4c116a32c4e9",
+  "database_sha256": "bb0ce58267642a93208077354163f40364b19ad35b735a5666b648e90ba2e0cb",
   "source_sha256": {
     "data/FACTURACION OCTOPUS.xlsx": "c1c7bd1b58766a7882e5b0e592f06940aa97c316d9cb103d090ccda46a4fd27c",
     "data/billing_source.json": "aa395030b451aaeeda794c4e064833629b14469ef2fc0e25925975b7dac315c7",
-    "manual_rentability_operations.csv": "597d048e70070749ff0dfc8451f09ee4abbeaa1e70162900dec55d733f5bc182",
+    "manual_rentability_operations.csv": "759cb7cbfa7e55fb2ddca3088f695abffa181fcdaff5de82a1e431f8bc20f452",
     "client_aliases.csv": "9a6190a80d579e2b26179f580a1cb23183f65418c3a35aa2b3d2d765e09b7e9b",
-    "source_documents.csv": "736a2bb00568b9520b8a09f46b37c31e24b92844834c84583626ee623dab8c68"
+    "source_documents.csv": "6477fb16658fa52ffd826333efb8974af4c7c51d48f79927e13d5112690dab61"
   },
   "controls": {
     "as_of": "2026-12-16",
@@ -3831,10 +3831,10 @@
       "2026-12": {
         "billing_total": 1740267764.99,
         "billing_records": 98,
-        "validated_net": 1939695942.0,
-        "profit": 112053998.0,
-        "profitability": 0.05776884694848735,
-        "valid_operations": 39,
+        "validated_net": 1971026634.0,
+        "profit": 114232108.0,
+        "profitability": 0.0579556389698182,
+        "valid_operations": 40,
         "rentability_ranking": [
           {
             "client_name": "Medipremium",
@@ -3898,6 +3898,14 @@
             "facturacion_validada": 4811779.0,
             "ganancia_octopus": 336247.0,
             "rentabilidad": 0.06987997578442401,
+            "operaciones": 1
+          },
+          {
+            "client_name": "Fundacion Soldados",
+            "client_key": "FUNDACION SOLDADOS",
+            "facturacion_validada": 31330692.0,
+            "ganancia_octopus": 2178110.0,
+            "rentabilidad": 0.0695200093250414,
             "operaciones": 1
           },
           {
@@ -3987,14 +3995,6 @@
             "ganancia_octopus": 1914166.0,
             "rentabilidad": 0.057140011904032326,
             "operaciones": 2
-          },
-          {
-            "client_name": "Drogueria Meta",
-            "client_key": "DROGUERIA META",
-            "facturacion_validada": 179996410.0,
-            "ganancia_octopus": 10253677.0,
-            "rentabilidad": 0.05696600837761153,
-            "operaciones": 4
           }
         ],
         "billing_ranking": [
@@ -4122,13 +4122,13 @@
       }
     },
     "published_clients": 114,
-    "valid_operations_all_dates": 458,
+    "valid_operations_all_dates": 459,
     "operation_states": {
       "OK": 281,
-      "OK_FC_NETA": 154,
+      "OK_FC_NETA": 155,
       "OK_TRANSFERENCIA_1_2": 23,
       "DUPLICADO": 14,
-      "REVISION": 3,
+      "REVISION": 2,
       "EXCLUIDO": 2,
       "NO_PROCESAR": 2,
       "VALIDADO_SIN_FC_NETA": 1

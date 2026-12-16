@@ -1,0 +1,18 @@
+{
+  "drive_id": "1mFQoeXOuOOebyHZqWFgHo5WJY_QWAr0K",
+  "client": "Fundacion Soldados",
+  "channel": "Espora",
+  "recorded_at": "2026-12-16T21:13:45.544397+00:00",
+  "user_statement": "Mariano: esta mal formulada la pregunta. nosotros no le devolvemos nada al proveedor. El proveedor nos devuelve a nosotros. Fijate que dice devuelve proveedor es a nosotros",
+  "superseded_observation": "Contradiccion interna: neto a devolver34165494 menor que devuelve proveedor36343603, pero ganancia positiva2178110. Diferencia -2178109; no invertir cifras ni signos por inferencia. Consulta enviada a Luciano16Dic para Mariano/Andy; pidio texto para reenviar, aun sin respuesta economica. Costo3289723,1.20%454922; retenciones/intermediario ausentes, no cero. Mantener fuera de indicadores. Inspeccion visual completa16Dic2026. FC neta y Ganancia expresas, no confundir con cheque. Faltantes no convertidos a cero. Identidad documental unica.",
+  "resolution": "Correccion humana Mariano transmitida por Luciano 16Dic2026: DEVUELVE PROVEEDOR significa que el proveedor devuelve a OCTOPUS, no un pago de OCTOPUS al proveedor. La observacion anterior invirtio el sentido del flujo y queda anulada. 36343603 recibidos menos34165494 neto a devolver=2178109; ganancia explicita2178110, diferencia1peso conservada como redondeo. FC neta31330692, ECHEQ37910138, fecha14Dic2026. Sin invertir importes ni signos. Retenciones/intermediario ausentes, no cero. Inspeccion visual del original confirmada; OK_FC_NETA.",
+  "status": "HUMAN_VALIDATED_DOCUMENT",
+  "operation_status": "OK_FC_NETA",
+  "operation_date": "2026-12-14",
+  "net_billing_amount": 31330692,
+  "octopus_profit": 2178110,
+  "net_to_return": 34165494,
+  "supplier_returns_to_octopus": 36343603,
+  "rounding_difference": 1,
+  "source_url": "https://drive.google.com/file/d/1mFQoeXOuOOebyHZqWFgHo5WJY_QWAr0K/view"
+}
