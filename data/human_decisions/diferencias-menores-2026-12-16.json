@@ -1,0 +1,67 @@
+{
+  "recorded_at": "2026-12-16T21:25:02.954022+00:00",
+  "confirmed_by": "Luciano",
+  "user_statement": "Bueno, ya esta, resolveme eso de que hay una diferencia de un peso de0,01. Eso no cambia absolutamente nada. Resolve eso.",
+  "decision": "Cerrar las tres revisiones documentales identificadas de DIXI y Proteccion Inteligente OP205. Diferencias menores aceptadas, conservar cifras originales sin ajustes ni nuevas operaciones. No volver a plantearlas como pendientes.",
+  "status": "RESOLVED_MINOR_DIFFERENCES",
+  "drive_ids": [
+    "1VFuc2XbMFyySjux54U5awKt9HtUKkyGS",
+    "1iLgeTm7cJJiZJnb6gDlg1Ph1mkx_F472",
+    "1Pn8K1EFSDFRwxYeeeTFFpEkwqTu8IBgT"
+  ],
+  "financial_values_changed": false,
+  "other_missing_pages_identity_or_material_discrepancies_resolved": false,
+  "previous_documents": [
+    {
+      "drive_id": "1VFuc2XbMFyySjux54U5awKt9HtUKkyGS",
+      "file_name": "DetalleEcheque-JXON1W3DDEV2Z64-Emitidos-20261209.pdf",
+      "mime_type": "application/pdf",
+      "size_bytes": 3394,
+      "sha256": "b99ff4ac6055a1d2913284d2197d78b35e67bc143ec0d231740bba2853db8f76",
+      "visual_sha256": "",
+      "detected_at": "2026-12-09T19:41:58.945Z",
+      "folder_id": "1VWboZBnCz9_TAslOuI4OzZS5WpfVhx9q",
+      "folder_period": "2026-12",
+      "operation_ref": "Drive pagos 2026-12/DetalleEcheque-JXON1W3DDEV2Z64-Emitidos-20261209.pdf#drive_id_1VFuc2XbMFyySjux54U5awKt9HtUKkyGS",
+      "status": "REVISION",
+      "duplicate_of": "",
+      "duplicate_reason": "",
+      "source_url": "https://drive.google.com/file/d/1VFuc2XbMFyySjux54U5awKt9HtUKkyGS/view?usp=drivesdk",
+      "note": "Santander cheque1618/JXON1W3DDEV2Z64 a HYF22908199.76 emision02Dic pago09Dic2026. CuadroDIXI22908198 diferencia1.76; total certificado-retencion22908198.76 diferencia1.00.1pagina. Inspeccion visual completa. Campos faltantes no convertidos en cero. Respaldo contextual sin inferir rentabilidad; carpeta de carga diciembre, fecha economica visible preservada."
+    },
+    {
+      "drive_id": "1iLgeTm7cJJiZJnb6gDlg1Ph1mkx_F472",
+      "file_name": "HYF DISTRIBUCIONES S.A. RETENCION 02-12.pdf",
+      "mime_type": "application/pdf",
+      "size_bytes": 204463,
+      "sha256": "6eba11f30b963cfa5eee96b89a3327e54be3013ab9c414905c92c4ee633a9b22",
+      "visual_sha256": "",
+      "detected_at": "2026-12-09T19:41:58.945Z",
+      "folder_id": "1VWboZBnCz9_TAslOuI4OzZS5WpfVhx9q",
+      "folder_period": "2026-12",
+      "operation_ref": "Drive pagos 2026-12/HYF DISTRIBUCIONES S.A. RETENCION 02-12.pdf#drive_id_1iLgeTm7cJJiZJnb6gDlg1Ph1mkx_F472",
+      "status": "REVISION",
+      "duplicate_of": "",
+      "duplicate_reason": "",
+      "source_url": "https://drive.google.com/file/d/1iLgeTm7cJJiZJnb6gDlg1Ph1mkx_F472/view?usp=drivesdk",
+      "note": "DIXI EVENTOS SRL certificado60902Dic2026 a HYF FC00002-00000099 total23279189.54 retencion370990.78. Coincide total menos retencion con Santander22908198.76? Banco22908199.76: diferencia1.00 documentada; cuadro22908198. Alias DIXI confirmado por Luciano el 09Dic2026; REVISION solo por diferencia documental de 1.00, no corregir importes.1pagina. Inspeccion visual completa. Campos faltantes no convertidos en cero. Respaldo contextual sin inferir rentabilidad; carpeta de carga diciembre, fecha economica visible preservada."
+    },
+    {
+      "drive_id": "1Pn8K1EFSDFRwxYeeeTFFpEkwqTu8IBgT",
+      "file_name": "OP 1-205 HYF DISTRIBUCIONES FC 64164 168.pdf",
+      "mime_type": "application/pdf",
+      "size_bytes": 1109813,
+      "sha256": "894d7e77024395efb863a8893076efa5d865a7a0cadf9caedb2bb9b4e1048563",
+      "visual_sha256": "",
+      "detected_at": "2026-12-03T20:17:12.306Z",
+      "folder_id": "1VWboZBnCz9_TAslOuI4OzZS5WpfVhx9q",
+      "folder_period": "2026-12",
+      "operation_ref": "Drive Pagos Diciembre/OP 1-205 HYF DISTRIBUCIONES FC 64164 168.pdf#drive_id_1Pn8K1EFSDFRwxYeeeTFFpEkwqTu8IBgT",
+      "status": "REVISION",
+      "duplicate_of": "",
+      "duplicate_reason": "",
+      "source_url": "https://drive.google.com/file/d/1Pn8K1EFSDFRwxYeeeTFFpEkwqTu8IBgT/view?usp=drivesdk",
+      "note": "Decision de Luciano 14/12/2026: toda operacion con varias fechas de pago se imputa completa a la mas lejana, incluso entre meses; sin prorrateo. Evidencia data/human_decisions/fecha-mas-lejana-2026-12-14.json. FECHA RESUELTA 2026-12-17. Cuadro primario asociado validado; respaldo sigue REVISION solo por diferencias documentales/importes o pagina faltante. Antecedente anterior: REVISION: Proteccion Inteligente OP205 HYF FC64164/64168;total36482647.38,base30026870.27,retencion599194.01. OP indica cheque70891326 del16/12 por17941726.68 y327 del17/12 por17941726.69; comprobantes bancarios muestran ambos17941726.68. Contradiccion de0.01 sin resolver; no modificar importes ni generar rentabilidad. Seis paginas revisadas. Respaldo contextual: no agrega rentabilidad. Emision separada de vencimiento."
+    }
+  ]
+}

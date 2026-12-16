@@ -1,11 +1,11 @@
 {
-  "database_sha256": "bb0ce58267642a93208077354163f40364b19ad35b735a5666b648e90ba2e0cb",
+  "database_sha256": "1fd0b271ecbbb666ba55300dea10511481b227c0f02efb80c581ffa79d087c2f",
   "source_sha256": {
     "data/FACTURACION OCTOPUS.xlsx": "c1c7bd1b58766a7882e5b0e592f06940aa97c316d9cb103d090ccda46a4fd27c",
     "data/billing_source.json": "aa395030b451aaeeda794c4e064833629b14469ef2fc0e25925975b7dac315c7",
     "manual_rentability_operations.csv": "759cb7cbfa7e55fb2ddca3088f695abffa181fcdaff5de82a1e431f8bc20f452",
     "client_aliases.csv": "9a6190a80d579e2b26179f580a1cb23183f65418c3a35aa2b3d2d765e09b7e9b",
-    "source_documents.csv": "6477fb16658fa52ffd826333efb8974af4c7c51d48f79927e13d5112690dab61"
+    "source_documents.csv": "6bda82e74746e7d8508d92889602e4c8bfedc71de202c427608145ba443ee101"
   },
   "controls": {
     "as_of": "2026-12-16",
