@@ -1,14 +1,14 @@
 {
-  "database_sha256": "c7a771b6cd48f489af69e39156882b646503fa975f227fcafd73f2c3d4dca7eb",
+  "database_sha256": "f406476ab57e468fd28a5c78dd001bb217b3f0a69e0a9250b2bb4c116a32c4e9",
   "source_sha256": {
-    "data/FACTURACION OCTOPUS.xlsx": "e59fc7225433b5b00e8f617a96fcb575768a8c234dfca89b778ce6afebbbd4bd",
-    "data/billing_source.json": "b2d84e40b3fe2e6453238634f772fe44a259cd10041ebcf01c5afa660b0257fe",
-    "manual_rentability_operations.csv": "504c7f6cc3acc01bf958a1607860c537f4b5baaeff285d53c2b8c98c8ad459a8",
+    "data/FACTURACION OCTOPUS.xlsx": "c1c7bd1b58766a7882e5b0e592f06940aa97c316d9cb103d090ccda46a4fd27c",
+    "data/billing_source.json": "aa395030b451aaeeda794c4e064833629b14469ef2fc0e25925975b7dac315c7",
+    "manual_rentability_operations.csv": "597d048e70070749ff0dfc8451f09ee4abbeaa1e70162900dec55d733f5bc182",
     "client_aliases.csv": "9a6190a80d579e2b26179f580a1cb23183f65418c3a35aa2b3d2d765e09b7e9b",
-    "source_documents.csv": "a94889bda7c38ae3b4386b9c51b3729f3a2417d9245182a8a7055319a53d5303"
+    "source_documents.csv": "736a2bb00568b9520b8a09f46b37c31e24b92844834c84583626ee623dab8c68"
   },
   "controls": {
-    "as_of": "2026-12-15",
+    "as_of": "2026-12-16",
     "months": {
       "2025-01": {
         "billing_total": 1734932092.47,
@@ -3829,13 +3829,45 @@
         ]
       },
       "2026-12": {
-        "billing_total": 1697457009.19,
-        "billing_records": 93,
-        "validated_net": 1561505230.0,
-        "profit": 90517055.0,
-        "profitability": 0.05796782057527915,
-        "valid_operations": 31,
+        "billing_total": 1740267764.99,
+        "billing_records": 98,
+        "validated_net": 1939695942.0,
+        "profit": 112053998.0,
+        "profitability": 0.05776884694848735,
+        "valid_operations": 39,
         "rentability_ranking": [
+          {
+            "client_name": "Medipremium",
+            "client_key": "MEDIPREMIUM",
+            "facturacion_validada": 16916202.0,
+            "ganancia_octopus": 1427361.0,
+            "rentabilidad": 0.08437833740694277,
+            "operaciones": 1
+          },
+          {
+            "client_name": "Medical Cross",
+            "client_key": "MEDICAL CROSS",
+            "facturacion_validada": 10625701.0,
+            "ganancia_octopus": 894933.0,
+            "rentabilidad": 0.08422343147054485,
+            "operaciones": 1
+          },
+          {
+            "client_name": "Medicaid",
+            "client_key": "MEDICAID",
+            "facturacion_validada": 1805300.0,
+            "ganancia_octopus": 148374.0,
+            "rentabilidad": 0.0821880019941284,
+            "operaciones": 1
+          },
+          {
+            "client_name": "Cemair",
+            "client_key": "CEMAIR",
+            "facturacion_validada": 6580650.0,
+            "ganancia_octopus": 539024.0,
+            "rentabilidad": 0.08191044957564982,
+            "operaciones": 1
+          },
           {
             "client_name": "Imágenes del Parque",
             "client_key": "IMAGENES DEL PARQUE",
@@ -3877,12 +3909,20 @@
             "operaciones": 2
           },
           {
+            "client_name": "Mas Metros",
+            "client_key": "MAS METROS",
+            "facturacion_validada": 5019830.0,
+            "ganancia_octopus": 345372.0,
+            "rentabilidad": 0.06880153311964748,
+            "operaciones": 1
+          },
+          {
             "client_name": "Protección Inteligente",
             "client_key": "PROTECCION INTELIGENTE",
-            "facturacion_validada": 115123489.0,
-            "ganancia_octopus": 7483026.0,
-            "rentabilidad": 0.06499999318123516,
-            "operaciones": 1
+            "facturacion_validada": 296162058.0,
+            "ganancia_octopus": 19246053.0,
+            "rentabilidad": 0.06498487054678692,
+            "operaciones": 2
           },
           {
             "client_name": "Escalum",
@@ -3925,6 +3965,14 @@
             "operaciones": 2
           },
           {
+            "client_name": "PILAR S.A.",
+            "client_key": "PILAR",
+            "facturacion_validada": 100007579.0,
+            "ganancia_octopus": 5744489.0,
+            "rentabilidad": 0.05744053658173247,
+            "operaciones": 1
+          },
+          {
             "client_name": "Centro Médico Amenabar",
             "client_key": "CENTRO MEDICO AMENABAR",
             "facturacion_validada": 100051488.0,
@@ -3947,38 +3995,6 @@
             "ganancia_octopus": 10253677.0,
             "rentabilidad": 0.05696600837761153,
             "operaciones": 4
-          },
-          {
-            "client_name": "DROGUERIA VARADERO S. A.",
-            "client_key": "DROGUERIA VARADERO",
-            "facturacion_validada": 45538250.0,
-            "ganancia_octopus": 2346932.0,
-            "rentabilidad": 0.05153759751417764,
-            "operaciones": 1
-          },
-          {
-            "client_name": "FIDEICOMISO STAY HOME FIDEICOM",
-            "client_key": "FIDEICOMISO STAY HOME FIDEICOM",
-            "facturacion_validada": 23009107.0,
-            "ganancia_octopus": 1150455.0,
-            "rentabilidad": 0.049999984788631734,
-            "operaciones": 1
-          },
-          {
-            "client_name": "DAUMAS MOTOFLEX S.R.L.",
-            "client_key": "DAUMAS MOTOFLEX",
-            "facturacion_validada": 78686148.0,
-            "ganancia_octopus": 2709164.0,
-            "rentabilidad": 0.03442999903871263,
-            "operaciones": 2
-          },
-          {
-            "client_name": "Alimentaria Sustentable",
-            "client_key": "ALIMENTARIA SUSTENTABLE",
-            "facturacion_validada": 56300000.0,
-            "ganancia_octopus": 675600.0,
-            "rentabilidad": 0.012,
-            "operaciones": 1
           }
         ],
         "billing_ranking": [
@@ -4073,6 +4089,12 @@
             "registros": 1
           },
           {
+            "client_name": "STERI LAB SOCIEDAD DE RESP LTDA",
+            "client_key": "STERI LAB SOCIEDAD DE RESP LTDA",
+            "facturacion": 13500000.0,
+            "registros": 1
+          },
+          {
             "client_name": "Imágenes del Parque",
             "client_key": "IMAGENES DEL PARQUE",
             "facturacion": 12303460.45,
@@ -4085,34 +4107,28 @@
             "registros": 1
           },
           {
-            "client_name": "INNOVACION DE SERVICIOS LABORALES",
-            "client_key": "INNOVACION DE SERVICIOS LABORALES",
-            "facturacion": 9900784.5,
+            "client_name": "COMAGASI S A",
+            "client_key": "COMAGASI",
+            "facturacion": 10009470.26,
             "registros": 1
           },
           {
-            "client_name": "HT CONTENIDOS S. A.",
-            "client_key": "HT CONTENIDOS",
-            "facturacion": 8600812.13,
-            "registros": 1
-          },
-          {
-            "client_name": "Mas Metros",
-            "client_key": "MAS METROS",
-            "facturacion": 5019830.15,
+            "client_name": "CERVIO CARLOS HERNAN TOMAS",
+            "client_key": "CERVIO CARLOS HERNAN TOMAS",
+            "facturacion": 9989460.26,
             "registros": 1
           }
         ]
       }
     },
-    "published_clients": 113,
-    "valid_operations_all_dates": 451,
+    "published_clients": 114,
+    "valid_operations_all_dates": 458,
     "operation_states": {
       "OK": 281,
-      "OK_FC_NETA": 147,
+      "OK_FC_NETA": 154,
       "OK_TRANSFERENCIA_1_2": 23,
       "DUPLICADO": 14,
-      "REVISION": 2,
+      "REVISION": 3,
       "EXCLUIDO": 2,
       "NO_PROCESAR": 2,
       "VALIDADO_SIN_FC_NETA": 1
