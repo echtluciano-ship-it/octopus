@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_successful_scan": "2026-12-17T17:40:51.985Z",
+  "last_successful_scan": "2026-12-17T18:02:17.492Z",
   "folders": {
     "pendientes/2026-07": "1osCORCkNaQC6YwtD5slDIHgDC5u823cn",
     "pendientes/2026-08": "1ZjwyNrRSLepLwt1oRlNAp4tnD_7zPxJY",
@@ -14642,6 +14642,116 @@
       "folder_period": "2026-12",
       "source_type": "pagos",
       "url": "https://drive.google.com/file/d/1CiChtteTqMoqTP6PyAfr-uJdq3hg02B3/view?usp=drivesdk"
+    },
+    "1nXc8HOnU5ZtU_ssKcOcomW9kj0r_yRTV": {
+      "drive_id": "1nXc8HOnU5ZtU_ssKcOcomW9kj0r_yRTV",
+      "name": "PHOTO-2026-12-17-14-41-40.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 411279,
+      "modified_time": "2026-12-17T18:01:28.795Z",
+      "folder_id": "1EXyIDWP2nxFIxnp4HSldvv8o774zKtSY",
+      "folder_period": "2026-12",
+      "source_type": "pendientes",
+      "url": "https://drive.google.com/file/d/1nXc8HOnU5ZtU_ssKcOcomW9kj0r_yRTV/view?usp=drivesdk"
+    },
+    "1R4FbQyiV0ex1ur75xvqcgmI0Dq86LIAN": {
+      "drive_id": "1R4FbQyiV0ex1ur75xvqcgmI0Dq86LIAN",
+      "name": "PHOTO-2026-12-17-14-57-55.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 385721,
+      "modified_time": "2026-12-17T18:01:28.745Z",
+      "folder_id": "1EXyIDWP2nxFIxnp4HSldvv8o774zKtSY",
+      "folder_period": "2026-12",
+      "source_type": "pendientes",
+      "url": "https://drive.google.com/file/d/1R4FbQyiV0ex1ur75xvqcgmI0Dq86LIAN/view?usp=drivesdk"
+    },
+    "1y309zYwd-iiWQ2b_aEiOb5DXPtDtYp3d": {
+      "drive_id": "1y309zYwd-iiWQ2b_aEiOb5DXPtDtYp3d",
+      "name": "PHOTO-2026-12-17-14-57-23.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 390732,
+      "modified_time": "2026-12-17T18:01:28.736Z",
+      "folder_id": "1EXyIDWP2nxFIxnp4HSldvv8o774zKtSY",
+      "folder_period": "2026-12",
+      "source_type": "pendientes",
+      "url": "https://drive.google.com/file/d/1y309zYwd-iiWQ2b_aEiOb5DXPtDtYp3d/view?usp=drivesdk"
+    },
+    "1kLdKDzgyidGL4QQRgW8G-IAKDB5PJpKC": {
+      "drive_id": "1kLdKDzgyidGL4QQRgW8G-IAKDB5PJpKC",
+      "name": "PHOTO-2026-12-17-14-57-54.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 398154,
+      "modified_time": "2026-12-17T18:01:28.660Z",
+      "folder_id": "1EXyIDWP2nxFIxnp4HSldvv8o774zKtSY",
+      "folder_period": "2026-12",
+      "source_type": "pendientes",
+      "url": "https://drive.google.com/file/d/1kLdKDzgyidGL4QQRgW8G-IAKDB5PJpKC/view?usp=drivesdk"
+    },
+    "1Z10REhpS9yuK0ZDsV18y28MbE0yhOLx5": {
+      "drive_id": "1Z10REhpS9yuK0ZDsV18y28MbE0yhOLx5",
+      "name": "PHOTO-2026-12-17-14-57-44.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 98882,
+      "modified_time": "2026-12-17T18:01:06.837Z",
+      "folder_id": "1VWboZBnCz9_TAslOuI4OzZS5WpfVhx9q",
+      "folder_period": "2026-12",
+      "source_type": "pagos",
+      "url": "https://drive.google.com/file/d/1Z10REhpS9yuK0ZDsV18y28MbE0yhOLx5/view?usp=drivesdk"
+    },
+    "1Aj_gcyo4Xc922sV40Bem2uzJuK3FcHjz": {
+      "drive_id": "1Aj_gcyo4Xc922sV40Bem2uzJuK3FcHjz",
+      "name": "PHOTO-2026-12-17-14-58-06.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 119774,
+      "modified_time": "2026-12-17T18:01:06.820Z",
+      "folder_id": "1VWboZBnCz9_TAslOuI4OzZS5WpfVhx9q",
+      "folder_period": "2026-12",
+      "source_type": "pagos",
+      "url": "https://drive.google.com/file/d/1Aj_gcyo4Xc922sV40Bem2uzJuK3FcHjz/view?usp=drivesdk"
+    },
+    "12pI153LpsTR5DVE_-PLno1QEgHT4G5T3": {
+      "drive_id": "12pI153LpsTR5DVE_-PLno1QEgHT4G5T3",
+      "name": "PHOTO-2026-12-17-14-57-43.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 97418,
+      "modified_time": "2026-12-17T18:01:06.809Z",
+      "folder_id": "1VWboZBnCz9_TAslOuI4OzZS5WpfVhx9q",
+      "folder_period": "2026-12",
+      "source_type": "pagos",
+      "url": "https://drive.google.com/file/d/12pI153LpsTR5DVE_-PLno1QEgHT4G5T3/view?usp=drivesdk"
+    },
+    "15kuuFpHOM6ql_sgIBUG0TM-g9li7oUWG": {
+      "drive_id": "15kuuFpHOM6ql_sgIBUG0TM-g9li7oUWG",
+      "name": "certret cemair  hy f 122026.pdf",
+      "mime_type": "application/pdf",
+      "size_bytes": 10611,
+      "modified_time": "2026-12-17T18:01:06.738Z",
+      "folder_id": "1VWboZBnCz9_TAslOuI4OzZS5WpfVhx9q",
+      "folder_period": "2026-12",
+      "source_type": "pagos",
+      "url": "https://drive.google.com/file/d/15kuuFpHOM6ql_sgIBUG0TM-g9li7oUWG/view?usp=drivesdk"
+    },
+    "1bkiBaNo1jGYfePMxoy0XEI1ynhFDeHog": {
+      "drive_id": "1bkiBaNo1jGYfePMxoy0XEI1ynhFDeHog",
+      "name": "certret hyf mc 122026.pdf",
+      "mime_type": "application/pdf",
+      "size_bytes": 10627,
+      "modified_time": "2026-12-17T18:01:06.599Z",
+      "folder_id": "1VWboZBnCz9_TAslOuI4OzZS5WpfVhx9q",
+      "folder_period": "2026-12",
+      "source_type": "pagos",
+      "url": "https://drive.google.com/file/d/1bkiBaNo1jGYfePMxoy0XEI1ynhFDeHog/view?usp=drivesdk"
+    },
+    "1O5QfwNCrl6Em8I0d_sHMv5Bx-l--kskq": {
+      "drive_id": "1O5QfwNCrl6Em8I0d_sHMv5Bx-l--kskq",
+      "name": "certret mp hyf 122026.pdf",
+      "mime_type": "application/pdf",
+      "size_bytes": 10605,
+      "modified_time": "2026-12-17T18:01:06.567Z",
+      "folder_id": "1VWboZBnCz9_TAslOuI4OzZS5WpfVhx9q",
+      "folder_period": "2026-12",
+      "source_type": "pagos",
+      "url": "https://drive.google.com/file/d/1O5QfwNCrl6Em8I0d_sHMv5Bx-l--kskq/view?usp=drivesdk"
     }
   },
   "official_sources": {
@@ -14658,12 +14768,12 @@
   },
   "source_baseline": {
     "manual_legacy_sha256": "80af8347623eb486930bb5c480154497d47eabb7fb8c44881ef973a460a39c06",
-    "recorded_at": "2026-12-17T17:42:44+00:00"
+    "recorded_at": "2026-12-17T18:05:00+00:00"
   },
   "last_database_refresh": {
     "mode": "incremental",
-    "at": "2026-12-17T17:42:44+00:00",
-    "new_operations": 0,
+    "at": "2026-12-17T18:05:00+00:00",
+    "new_operations": 4,
     "updated_operations": 0
   },
   "last_closure_inventory": {

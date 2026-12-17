@@ -1,11 +1,11 @@
 {
-  "database_sha256": "b8e953e931e20b3e507dcef0c1b23f7f67075cabfe9ba8bc2728d984f4c72f5f",
+  "database_sha256": "160d63e4ff3ee6924515f1d26d2b26e6b1964f0d4e3732ee949f414dad9d4f18",
   "source_sha256": {
     "data/FACTURACION OCTOPUS.xlsx": "3ef3c3ed0a2e8f7e51672a5cda6906567f7e6d94e27418d6a9064467deb2f9bf",
     "data/billing_source.json": "840ac79e8fc7c107a29319766760830865c500a2db0d069bb8b8de190a59d837",
-    "manual_rentability_operations.csv": "759cb7cbfa7e55fb2ddca3088f695abffa181fcdaff5de82a1e431f8bc20f452",
+    "manual_rentability_operations.csv": "f0e2f0e7f5524148d7204a4746075a7ee52250dde40484ca74ac5db0f0cc4d0c",
     "client_aliases.csv": "9a6190a80d579e2b26179f580a1cb23183f65418c3a35aa2b3d2d765e09b7e9b",
-    "source_documents.csv": "7b30620c7931ba8663276e4955e8a101ca4089786ab80cd5663fcc6b164d9dff"
+    "source_documents.csv": "658191ef9621af177afb8fd85e5fa180af2a753ee9cd2a3091a7875750d01427"
   },
   "controls": {
     "as_of": "2026-12-17",
@@ -3831,34 +3831,34 @@
       "2026-12": {
         "billing_total": 1740267764.99,
         "billing_records": 98,
-        "validated_net": 2355127441.0,
-        "profit": 137596807.0,
-        "profitability": 0.05842435725753153,
-        "valid_operations": 45,
+        "validated_net": 2389729594.0,
+        "profit": 140540311.0,
+        "profitability": 0.058810131218553253,
+        "valid_operations": 49,
         "rentability_ranking": [
+          {
+            "client_name": "DGSAPIENS S.A.S",
+            "client_key": "DGSAPIENS",
+            "facturacion_validada": 6204520.0,
+            "ganancia_octopus": 553208.0,
+            "rentabilidad": 0.08916209473093809,
+            "operaciones": 1
+          },
           {
             "client_name": "Medipremium",
             "client_key": "MEDIPREMIUM",
-            "facturacion_validada": 16916202.0,
-            "ganancia_octopus": 1427361.0,
-            "rentabilidad": 0.08437833740694277,
-            "operaciones": 1
+            "facturacion_validada": 31658324.0,
+            "ganancia_octopus": 2670708.0,
+            "rentabilidad": 0.08436037233051251,
+            "operaciones": 2
           },
           {
             "client_name": "Medical Cross",
             "client_key": "MEDICAL CROSS",
-            "facturacion_validada": 10625701.0,
-            "ganancia_octopus": 894933.0,
-            "rentabilidad": 0.08422343147054485,
-            "operaciones": 1
-          },
-          {
-            "client_name": "Medicaid",
-            "client_key": "MEDICAID",
-            "facturacion_validada": 1805300.0,
-            "ganancia_octopus": 148374.0,
-            "rentabilidad": 0.0821880019941284,
-            "operaciones": 1
+            "facturacion_validada": 22972912.0,
+            "ganancia_octopus": 1935574.0,
+            "rentabilidad": 0.08425462126873598,
+            "operaciones": 2
           },
           {
             "client_name": "Cemair",
@@ -3867,6 +3867,14 @@
             "ganancia_octopus": 539024.0,
             "rentabilidad": 0.08191044957564982,
             "operaciones": 1
+          },
+          {
+            "client_name": "Medicaid",
+            "client_key": "MEDICAID",
+            "facturacion_validada": 3113600.0,
+            "ganancia_octopus": 254682.0,
+            "rentabilidad": 0.08179663412127441,
+            "operaciones": 2
           },
           {
             "client_name": "Imágenes del Parque",
@@ -3986,14 +3994,6 @@
             "facturacion_validada": 100051488.0,
             "ganancia_octopus": 5717050.0,
             "rentabilidad": 0.057141079201140914,
-            "operaciones": 2
-          },
-          {
-            "client_name": "Managing",
-            "client_key": "MANAGING",
-            "facturacion_validada": 33499573.0,
-            "ganancia_octopus": 1914166.0,
-            "rentabilidad": 0.057140011904032326,
             "operaciones": 2
           }
         ],
@@ -4122,10 +4122,10 @@
       }
     },
     "published_clients": 114,
-    "valid_operations_all_dates": 459,
+    "valid_operations_all_dates": 463,
     "operation_states": {
       "OK": 281,
-      "OK_FC_NETA": 155,
+      "OK_FC_NETA": 159,
       "OK_TRANSFERENCIA_1_2": 23,
       "DUPLICADO": 14,
       "REVISION": 2,
