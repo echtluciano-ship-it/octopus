@@ -1,11 +1,11 @@
 {
-  "database_sha256": "73abc471acd0d857339cc91c6066daf9679a1d2076eaeb208bf1a516c3bad305",
+  "database_sha256": "1de0b447ec9a02f8ae4e5e0874aaefbf5a05e6ec46023ac637b912d3dd2ab1c7",
   "source_sha256": {
-    "data/FACTURACION OCTOPUS.xlsx": "af382f3a8ca5992366cd1fb264bdbb6bcb3099a9fc4081595bb5e25c9643991a",
-    "data/billing_source.json": "caedf45a46fbb07d54762870f44673ca91ca28509c2c3fc9d13f09f329e1df94",
-    "manual_rentability_operations.csv": "51417b5ede54041dc8b416b6f38cfafe9746aea314105f582d697054ce9fc952",
+    "data/FACTURACION OCTOPUS.xlsx": "b6b6532cf151dcf74e843a9255f58a5d36203772c3dad372693c3055caf969f1",
+    "data/billing_source.json": "024025831d30a3c2d5856134307bfa0938b877deaf92361225026bd9878706fe",
+    "manual_rentability_operations.csv": "6cf78ab3b054247749e40521c8c04bac8528fbf7d6d69b036930403e724ba84c",
     "client_aliases.csv": "9a6190a80d579e2b26179f580a1cb23183f65418c3a35aa2b3d2d765e09b7e9b",
-    "source_documents.csv": "9475bbfc80ba8e2b77f1460134a4dbc41d5b6efb2d983d63af952685c57efa5c"
+    "source_documents.csv": "81bacc4d907db0cee6698aebcea88f57b641081651c319cf543d3ce5c2a606c4"
   },
   "controls": {
     "as_of": "2026-12-17",
@@ -3829,12 +3829,12 @@
         ]
       },
       "2026-12": {
-        "billing_total": 2043489323.2,
-        "billing_records": 125,
-        "validated_net": 2389729594.0,
-        "profit": 140540311.0,
-        "profitability": 0.058810131218553253,
-        "valid_operations": 49,
+        "billing_total": 2075143043.2,
+        "billing_records": 127,
+        "validated_net": 2463886392.0,
+        "profit": 146338122.0,
+        "profitability": 0.059393210042129246,
+        "valid_operations": 51,
         "rentability_ranking": [
           {
             "client_name": "DGSAPIENS S.A.S",
@@ -3893,6 +3893,14 @@
             "operaciones": 1
           },
           {
+            "client_name": "FV HOLDING SRL",
+            "client_key": "FV HOLDING",
+            "facturacion_validada": 65555986.0,
+            "ganancia_octopus": 5199883.0,
+            "rentabilidad": 0.07931972833113973,
+            "operaciones": 1
+          },
+          {
             "client_name": "LABORATORIOS JAYOR S.R.L.",
             "client_key": "LABORATORIOS JAYOR",
             "facturacion_validada": 155328637.0,
@@ -3922,6 +3930,14 @@
             "facturacion_validada": 31330692.0,
             "ganancia_octopus": 2178110.0,
             "rentabilidad": 0.0695200093250414,
+            "operaciones": 1
+          },
+          {
+            "client_name": "HT CONTENIDOS S. A.",
+            "client_key": "HT CONTENIDOS",
+            "facturacion_validada": 8600812.0,
+            "ganancia_octopus": 597928.0,
+            "rentabilidad": 0.0695199476514543,
             "operaciones": 1
           },
           {
@@ -3979,22 +3995,6 @@
             "ganancia_octopus": 10613531.0,
             "rentabilidad": 0.058981801198528264,
             "operaciones": 2
-          },
-          {
-            "client_name": "PILAR S.A.",
-            "client_key": "PILAR",
-            "facturacion_validada": 100007579.0,
-            "ganancia_octopus": 5744489.0,
-            "rentabilidad": 0.05744053658173247,
-            "operaciones": 1
-          },
-          {
-            "client_name": "Centro Médico Amenabar",
-            "client_key": "CENTRO MEDICO AMENABAR",
-            "facturacion_validada": 100051488.0,
-            "ganancia_octopus": 5717050.0,
-            "rentabilidad": 0.057141079201140914,
-            "operaciones": 2
           }
         ],
         "billing_ranking": [
@@ -4037,8 +4037,8 @@
           {
             "client_name": "SOLMARA S.A",
             "client_key": "SOLMARA",
-            "facturacion": 101534555.44,
-            "registros": 4
+            "facturacion": 117560675.44,
+            "registros": 5
           },
           {
             "client_name": "Drogueria Meta",
@@ -4107,25 +4107,25 @@
             "registros": 3
           },
           {
-            "client_name": "SANCOR COOPERATIVA DE SEGUROS",
-            "client_key": "SANCOR COOPERATIVA DE SEGUROS",
-            "facturacion": 15000000.0,
+            "client_name": "UP SOLUCIONES S.R.L.",
+            "client_key": "UP SOLUCIONES",
+            "facturacion": 15627600.0,
             "registros": 1
           },
           {
-            "client_name": "STERI LAB SOCIEDAD DE RESP LTDA",
-            "client_key": "STERI LAB SOCIEDAD DE RESP LTDA",
-            "facturacion": 13500000.0,
+            "client_name": "SANCOR COOPERATIVA DE SEGUROS",
+            "client_key": "SANCOR COOPERATIVA DE SEGUROS",
+            "facturacion": 15000000.0,
             "registros": 1
           }
         ]
       }
     },
     "published_clients": 114,
-    "valid_operations_all_dates": 466,
+    "valid_operations_all_dates": 470,
     "operation_states": {
       "OK": 281,
-      "OK_FC_NETA": 162,
+      "OK_FC_NETA": 166,
       "OK_TRANSFERENCIA_1_2": 23,
       "DUPLICADO": 14,
       "REVISION": 3,

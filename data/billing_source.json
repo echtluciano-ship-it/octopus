@@ -1,9 +1,9 @@
 {
   "drive_id": "13LybCGEaAD6e6cn9VTdoXD3N_-kbBjeV",
   "name": "FACTURACION OCTOPUS.xlsx",
-  "modified_time": "2026-12-17T19:25:17.450Z",
+  "modified_time": "2026-12-17T21:13:04.239Z",
   "checked_on": "2026-12-17",
-  "sha256": "af382f3a8ca5992366cd1fb264bdbb6bcb3099a9fc4081595bb5e25c9643991a",
+  "sha256": "b6b6532cf151dcf74e843a9255f58a5d36203772c3dad372693c3055caf969f1",
   "url": "https://docs.google.com/spreadsheets/d/13LybCGEaAD6e6cn9VTdoXD3N_-kbBjeV/edit",
-  "verification": "Retry17Dec16:30Argentina. Live export identical twice. Source owner completed NUNO invoices89-92 net amounts, plus4AQUALIS and2FV HOLDING invoices. Previous17complete invoices unchanged.27complete invoices added since preceding successful public version. No amounts invented. Evidence outputs/2026-12-17-1630/billing-diff.json; metadata19:25:17.450UTC."
+  "verification": "Two identical live exports17Dic18:17. All cells equal preceding authenticated snapshot; two previously uncommitted new invoices SOLMARA and UP SOLUCIONES net31653720 retained. No financial data edits from previous local version."
 }
