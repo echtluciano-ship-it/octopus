@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_successful_scan": "2026-12-17T17:15:23.063Z",
+  "last_successful_scan": "2026-12-17T17:40:51.985Z",
   "folders": {
     "pendientes/2026-07": "1osCORCkNaQC6YwtD5slDIHgDC5u823cn",
     "pendientes/2026-08": "1ZjwyNrRSLepLwt1oRlNAp4tnD_7zPxJY",
@@ -14609,6 +14609,39 @@
       "folder_period": "2026-12",
       "source_type": "pagos",
       "url": "https://drive.google.com/file/d/1UK-JDZLpSFvGDnNjVXMQ9LHBWV1hTyhv/view?usp=drivesdk"
+    },
+    "10EEbo5lpyHklntFC-jnCQtmqtZUATvep": {
+      "drive_id": "10EEbo5lpyHklntFC-jnCQtmqtZUATvep",
+      "name": "PHOTO-2026-12-17-14-38-33.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 98311,
+      "modified_time": "2026-12-17T17:40:24.233Z",
+      "folder_id": "1VWboZBnCz9_TAslOuI4OzZS5WpfVhx9q",
+      "folder_period": "2026-12",
+      "source_type": "pagos",
+      "url": "https://drive.google.com/file/d/10EEbo5lpyHklntFC-jnCQtmqtZUATvep/view?usp=drivesdk"
+    },
+    "1Gg-r2s2tcZfquzOjfdYubr1qms5POAn4": {
+      "drive_id": "1Gg-r2s2tcZfquzOjfdYubr1qms5POAn4",
+      "name": "PHOTO-2026-12-17-14-37-04.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 22461,
+      "modified_time": "2026-12-17T17:40:24.173Z",
+      "folder_id": "1VWboZBnCz9_TAslOuI4OzZS5WpfVhx9q",
+      "folder_period": "2026-12",
+      "source_type": "pagos",
+      "url": "https://drive.google.com/file/d/1Gg-r2s2tcZfquzOjfdYubr1qms5POAn4/view?usp=drivesdk"
+    },
+    "1CiChtteTqMoqTP6PyAfr-uJdq3hg02B3": {
+      "drive_id": "1CiChtteTqMoqTP6PyAfr-uJdq3hg02B3",
+      "name": "certret medicaid  hyf 122026.pdf",
+      "mime_type": "application/pdf",
+      "size_bytes": 10624,
+      "modified_time": "2026-12-17T17:40:24.266Z",
+      "folder_id": "1VWboZBnCz9_TAslOuI4OzZS5WpfVhx9q",
+      "folder_period": "2026-12",
+      "source_type": "pagos",
+      "url": "https://drive.google.com/file/d/1CiChtteTqMoqTP6PyAfr-uJdq3hg02B3/view?usp=drivesdk"
     }
   },
   "official_sources": {
@@ -14625,11 +14658,11 @@
   },
   "source_baseline": {
     "manual_legacy_sha256": "80af8347623eb486930bb5c480154497d47eabb7fb8c44881ef973a460a39c06",
-    "recorded_at": "2026-12-17T17:24:03+00:00"
+    "recorded_at": "2026-12-17T17:42:44+00:00"
   },
   "last_database_refresh": {
     "mode": "incremental",
-    "at": "2026-12-16T21:25:14+00:00",
+    "at": "2026-12-17T17:42:44+00:00",
     "new_operations": 0,
     "updated_operations": 0
   },
