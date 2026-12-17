@@ -14802,17 +14802,17 @@
     "facturacion_historica": {
       "drive_id": "13LybCGEaAD6e6cn9VTdoXD3N_-kbBjeV",
       "name": "FACTURACION OCTOPUS.xlsx",
-      "modified_time": "2026-12-17T19:07:53.874Z",
+      "modified_time": "2026-12-17T19:25:17.450Z",
       "checked_on": "2026-12-17",
-      "sha256": "ed2f38bd017203f0ff0ec2684ad7b965c690a399f41af8b6efc80daa97d8552c",
+      "sha256": "af382f3a8ca5992366cd1fb264bdbb6bcb3099a9fc4081595bb5e25c9643991a",
       "url": "https://docs.google.com/spreadsheets/d/13LybCGEaAD6e6cn9VTdoXD3N_-kbBjeV/edit",
-      "verification": "Official live export captured17Dec2026; two consecutive matching hashes required. 21 new named rows; net sum 188747898.37. Prior financial rows preserved. Previously transient #VALUE! and incomplete rows were being edited by source owner; final state recorded in outputs/2026-12-17-1553/billing-final-diff.json. Periodo normalized to December by existing loader; no economic payment dates altered. Authenticated metadata last observed19:07:53.874UTC. Four NUNO rows5499-5502 have missing invoice/net and do not affect published billing; data/update_reviews/2026-12-17-1558.json.",
-      "size_bytes": 496038
+      "verification": "Retry17Dec16:30Argentina. Live export identical twice. Source owner completed NUNO invoices89-92 net amounts, plus4AQUALIS and2FV HOLDING invoices. Previous17complete invoices unchanged.27complete invoices added since preceding successful public version. No amounts invented. Evidence outputs/2026-12-17-1630/billing-diff.json; metadata19:25:17.450UTC.",
+      "size_bytes": 498866
     }
   },
   "source_baseline": {
     "manual_legacy_sha256": "80af8347623eb486930bb5c480154497d47eabb7fb8c44881ef973a460a39c06",
-    "recorded_at": "2026-12-17T19:09:35+00:00"
+    "recorded_at": "2026-12-17T19:31:50+00:00"
   },
   "last_database_refresh": {
     "mode": "incremental",

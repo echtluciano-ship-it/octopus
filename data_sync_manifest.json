@@ -1,8 +1,8 @@
 {
-  "database_sha256": "18f918a36f7edcdf7d15ac6f8abef346e06e96c298eb4990071e72c1f6bda2ee",
+  "database_sha256": "73abc471acd0d857339cc91c6066daf9679a1d2076eaeb208bf1a516c3bad305",
   "source_sha256": {
-    "data/FACTURACION OCTOPUS.xlsx": "ed2f38bd017203f0ff0ec2684ad7b965c690a399f41af8b6efc80daa97d8552c",
-    "data/billing_source.json": "108527b9576dd382e4e780ccaa968fc23189239ccd455fc192ecc2972d1eaaa7",
+    "data/FACTURACION OCTOPUS.xlsx": "af382f3a8ca5992366cd1fb264bdbb6bcb3099a9fc4081595bb5e25c9643991a",
+    "data/billing_source.json": "caedf45a46fbb07d54762870f44673ca91ca28509c2c3fc9d13f09f329e1df94",
     "manual_rentability_operations.csv": "51417b5ede54041dc8b416b6f38cfafe9746aea314105f582d697054ce9fc952",
     "client_aliases.csv": "9a6190a80d579e2b26179f580a1cb23183f65418c3a35aa2b3d2d765e09b7e9b",
     "source_documents.csv": "9475bbfc80ba8e2b77f1460134a4dbc41d5b6efb2d983d63af952685c57efa5c"
@@ -3829,8 +3829,8 @@
         ]
       },
       "2026-12": {
-        "billing_total": 1929015663.36,
-        "billing_records": 115,
+        "billing_total": 2043489323.2,
+        "billing_records": 125,
         "validated_net": 2389729594.0,
         "profit": 140540311.0,
         "profitability": 0.058810131218553253,
@@ -4065,22 +4065,34 @@
             "registros": 3
           },
           {
+            "client_name": "FV HOLDING SRL",
+            "client_key": "FV HOLDING",
+            "facturacion": 65555987.0,
+            "registros": 2
+          },
+          {
+            "client_name": "AEQUALIS S A",
+            "client_key": "AEQUALIS",
+            "facturacion": 56630616.35,
+            "registros": 12
+          },
+          {
             "client_name": "DROGUERIA VARADERO S. A.",
             "client_key": "DROGUERIA VARADERO",
             "facturacion": 45538250.0,
             "registros": 4
           },
           {
-            "client_name": "AEQUALIS S A",
-            "client_key": "AEQUALIS",
-            "facturacion": 36991582.91,
-            "registros": 8
-          },
-          {
             "client_name": "FUNDACION SOLDADOS FUNDASOL",
             "client_key": "FUNDACION SOLDADOS FUNDASOL",
             "facturacion": 31330692.98,
             "registros": 2
+          },
+          {
+            "client_name": "NUNO S.R.L.",
+            "client_key": "NUNO",
+            "facturacion": 29278639.4,
+            "registros": 4
           },
           {
             "client_name": "ASOCIACION DEL PERSONAL AERO",
@@ -4104,18 +4116,6 @@
             "client_name": "STERI LAB SOCIEDAD DE RESP LTDA",
             "client_key": "STERI LAB SOCIEDAD DE RESP LTDA",
             "facturacion": 13500000.0,
-            "registros": 1
-          },
-          {
-            "client_name": "Imágenes del Parque",
-            "client_key": "IMAGENES DEL PARQUE",
-            "facturacion": 12303460.45,
-            "registros": 1
-          },
-          {
-            "client_name": "DIESEL FRENOS SRL",
-            "client_key": "DIESEL FRENOS",
-            "facturacion": 11252924.29,
             "registros": 1
           }
         ]
