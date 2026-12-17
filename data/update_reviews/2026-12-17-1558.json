@@ -1,0 +1,36 @@
+{
+  "status": "REVISION",
+  "pending_alias": "STERY LAB vs STERI LAB SOCIEDAD DE RESP LTDA. Cuadro1xg2QGVeBtn4KpmqTm4cAPZ6Puumc6RKP REVISION hasta respuesta.",
+  "billing_pending": [
+    {
+      "row": 5499,
+      "client": "NUNO S.R.L.",
+      "invoice": null,
+      "reason": "Falta Neto en fuente oficial, no suma."
+    },
+    {
+      "row": 5500,
+      "client": "NUNO S.R.L.",
+      "invoice": null,
+      "reason": "Falta Neto en fuente oficial, no suma."
+    },
+    {
+      "row": 5501,
+      "client": "NUNO S.R.L.",
+      "invoice": null,
+      "reason": "Falta Neto en fuente oficial, no suma."
+    },
+    {
+      "row": 5502,
+      "client": "NUNO S.R.L.",
+      "invoice": null,
+      "reason": "Falta Neto en fuente oficial, no suma."
+    }
+  ],
+  "resolved": [
+    "Ovniplast5490 formula #VALUE! corregida en fuente19:02UTC",
+    "Ovniplast5491 completada conFC001400000350 ynet7691711.04",
+    "Pregunta26Dec retirada: periodo mensual normalizado a01Dec por loader existente; las nuevas facturas SI suman al corte17Dec.",
+    "Final live version: transient Cemair and other partial input rows corrected by source owner. Final diff retained."
+  ]
+}

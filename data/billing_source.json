@@ -1,9 +1,9 @@
 {
   "drive_id": "13LybCGEaAD6e6cn9VTdoXD3N_-kbBjeV",
   "name": "FACTURACION OCTOPUS.xlsx",
-  "modified_time": "2026-12-17T17:19:49.889Z",
+  "modified_time": "2026-12-17T19:07:53.874Z",
   "checked_on": "2026-12-17",
-  "sha256": "3ef3c3ed0a2e8f7e51672a5cda6906567f7e6d94e27418d6a9064467deb2f9bf",
+  "sha256": "ed2f38bd017203f0ff0ec2684ad7b965c690a399f41af8b6efc80daa97d8552c",
   "url": "https://docs.google.com/spreadsheets/d/13LybCGEaAD6e6cn9VTdoXD3N_-kbBjeV/edit",
-  "verification": "Official live XLSX export identical in two consecutive checks. Authenticated metadata observed 2026-12-17T17:19:49.889Z. All populated financial rows identical to16Dec. Saves changed preparation of blank rows/dates/formulas only;0newinvoices. No missing values converted to zero. Evidence outputs/2026-12-17-update/billing-check-now.json."
+  "verification": "Official live export captured17Dec2026; two consecutive matching hashes required. 21 new named rows; net sum 188747898.37. Prior financial rows preserved. Previously transient #VALUE! and incomplete rows were being edited by source owner; final state recorded in outputs/2026-12-17-1553/billing-final-diff.json. Periodo normalized to December by existing loader; no economic payment dates altered. Authenticated metadata last observed19:07:53.874UTC. Four NUNO rows5499-5502 have missing invoice/net and do not affect published billing; data/update_reviews/2026-12-17-1558.json."
 }

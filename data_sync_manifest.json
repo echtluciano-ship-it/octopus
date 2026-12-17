@@ -1,11 +1,11 @@
 {
-  "database_sha256": "160d63e4ff3ee6924515f1d26d2b26e6b1964f0d4e3732ee949f414dad9d4f18",
+  "database_sha256": "18f918a36f7edcdf7d15ac6f8abef346e06e96c298eb4990071e72c1f6bda2ee",
   "source_sha256": {
-    "data/FACTURACION OCTOPUS.xlsx": "3ef3c3ed0a2e8f7e51672a5cda6906567f7e6d94e27418d6a9064467deb2f9bf",
-    "data/billing_source.json": "840ac79e8fc7c107a29319766760830865c500a2db0d069bb8b8de190a59d837",
-    "manual_rentability_operations.csv": "f0e2f0e7f5524148d7204a4746075a7ee52250dde40484ca74ac5db0f0cc4d0c",
+    "data/FACTURACION OCTOPUS.xlsx": "ed2f38bd017203f0ff0ec2684ad7b965c690a399f41af8b6efc80daa97d8552c",
+    "data/billing_source.json": "108527b9576dd382e4e780ccaa968fc23189239ccd455fc192ecc2972d1eaaa7",
+    "manual_rentability_operations.csv": "51417b5ede54041dc8b416b6f38cfafe9746aea314105f582d697054ce9fc952",
     "client_aliases.csv": "9a6190a80d579e2b26179f580a1cb23183f65418c3a35aa2b3d2d765e09b7e9b",
-    "source_documents.csv": "658191ef9621af177afb8fd85e5fa180af2a753ee9cd2a3091a7875750d01427"
+    "source_documents.csv": "9475bbfc80ba8e2b77f1460134a4dbc41d5b6efb2d983d63af952685c57efa5c"
   },
   "controls": {
     "as_of": "2026-12-17",
@@ -3829,8 +3829,8 @@
         ]
       },
       "2026-12": {
-        "billing_total": 1740267764.99,
-        "billing_records": 98,
+        "billing_total": 1929015663.36,
+        "billing_records": 115,
         "validated_net": 2389729594.0,
         "profit": 140540311.0,
         "profitability": 0.058810131218553253,
@@ -3999,16 +3999,16 @@
         ],
         "billing_ranking": [
           {
+            "client_name": "Ovniplast",
+            "client_key": "OVNIPLAST",
+            "facturacion": 272754511.14,
+            "registros": 17
+          },
+          {
             "client_name": "Wolfpack",
             "client_key": "WOLFPACK",
             "facturacion": 253605857.32,
             "registros": 10
-          },
-          {
-            "client_name": "Ovniplast",
-            "client_key": "OVNIPLAST",
-            "facturacion": 220551430.6,
-            "registros": 11
           },
           {
             "client_name": "LABORATORIOS JAYOR S.R.L.",
@@ -4033,6 +4033,12 @@
             "client_key": "LUIS ARCEO",
             "facturacion": 137141752.25,
             "registros": 6
+          },
+          {
+            "client_name": "SOLMARA S.A",
+            "client_key": "SOLMARA",
+            "facturacion": 101534555.44,
+            "registros": 4
           },
           {
             "client_name": "Drogueria Meta",
@@ -4083,6 +4089,12 @@
             "registros": 2
           },
           {
+            "client_name": "MINETECH SRL",
+            "client_key": "MINETECH",
+            "facturacion": 19492660.62,
+            "registros": 3
+          },
+          {
             "client_name": "SANCOR COOPERATIVA DE SEGUROS",
             "client_key": "SANCOR COOPERATIVA DE SEGUROS",
             "facturacion": 15000000.0,
@@ -4105,30 +4117,18 @@
             "client_key": "DIESEL FRENOS",
             "facturacion": 11252924.29,
             "registros": 1
-          },
-          {
-            "client_name": "COMAGASI S A",
-            "client_key": "COMAGASI",
-            "facturacion": 10009470.26,
-            "registros": 1
-          },
-          {
-            "client_name": "CERVIO CARLOS HERNAN TOMAS",
-            "client_key": "CERVIO CARLOS HERNAN TOMAS",
-            "facturacion": 9989460.26,
-            "registros": 1
           }
         ]
       }
     },
     "published_clients": 114,
-    "valid_operations_all_dates": 463,
+    "valid_operations_all_dates": 466,
     "operation_states": {
       "OK": 281,
-      "OK_FC_NETA": 159,
+      "OK_FC_NETA": 162,
       "OK_TRANSFERENCIA_1_2": 23,
       "DUPLICADO": 14,
-      "REVISION": 2,
+      "REVISION": 3,
       "EXCLUIDO": 2,
       "NO_PROCESAR": 2,
       "VALIDADO_SIN_FC_NETA": 1
