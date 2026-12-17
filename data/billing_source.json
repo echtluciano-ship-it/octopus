@@ -1,9 +1,9 @@
 {
   "drive_id": "13LybCGEaAD6e6cn9VTdoXD3N_-kbBjeV",
   "name": "FACTURACION OCTOPUS.xlsx",
-  "modified_time": "2026-12-16T21:05:54.165Z",
-  "checked_on": "2026-12-16",
-  "sha256": "c1c7bd1b58766a7882e5b0e592f06940aa97c316d9cb103d090ccda46a4fd27c",
+  "modified_time": "2026-12-17T17:19:49.889Z",
+  "checked_on": "2026-12-17",
+  "sha256": "3ef3c3ed0a2e8f7e51672a5cda6906567f7e6d94e27418d6a9064467deb2f9bf",
   "url": "https://docs.google.com/spreadsheets/d/13LybCGEaAD6e6cn9VTdoXD3N_-kbBjeV/edit",
-  "verification": "Latest authenticated official XLSX MD5 616e33b56bea778fa92784177c65b89d verified and identical to public live export. Additional saves changed formatting only: all raw cell values identical to first16Dec download. Five added invoices net42810755.80, no prior financial values changed. Evidence outputs/2026-12-16-update/."
+  "verification": "Official live XLSX export identical in two consecutive checks. Authenticated metadata observed 2026-12-17T17:19:49.889Z. All populated financial rows identical to16Dec. Saves changed preparation of blank rows/dates/formulas only;0newinvoices. No missing values converted to zero. Evidence outputs/2026-12-17-update/billing-check-now.json."
 }

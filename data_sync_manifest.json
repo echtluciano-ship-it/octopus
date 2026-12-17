@@ -1,14 +1,14 @@
 {
-  "database_sha256": "1fd0b271ecbbb666ba55300dea10511481b227c0f02efb80c581ffa79d087c2f",
+  "database_sha256": "4733ad87b6e6ca5a0b20be0e06a7c1a38a9fb863930141b0857bce7c21aba386",
   "source_sha256": {
-    "data/FACTURACION OCTOPUS.xlsx": "c1c7bd1b58766a7882e5b0e592f06940aa97c316d9cb103d090ccda46a4fd27c",
-    "data/billing_source.json": "aa395030b451aaeeda794c4e064833629b14469ef2fc0e25925975b7dac315c7",
+    "data/FACTURACION OCTOPUS.xlsx": "3ef3c3ed0a2e8f7e51672a5cda6906567f7e6d94e27418d6a9064467deb2f9bf",
+    "data/billing_source.json": "840ac79e8fc7c107a29319766760830865c500a2db0d069bb8b8de190a59d837",
     "manual_rentability_operations.csv": "759cb7cbfa7e55fb2ddca3088f695abffa181fcdaff5de82a1e431f8bc20f452",
     "client_aliases.csv": "9a6190a80d579e2b26179f580a1cb23183f65418c3a35aa2b3d2d765e09b7e9b",
-    "source_documents.csv": "6bda82e74746e7d8508d92889602e4c8bfedc71de202c427608145ba443ee101"
+    "source_documents.csv": "a378113606ee8f46cca54fc3ff51f0a7dd3fdb83b73214032f7e0f5a98014c6b"
   },
   "controls": {
-    "as_of": "2026-12-16",
+    "as_of": "2026-12-17",
     "months": {
       "2025-01": {
         "billing_total": 1734932092.47,
@@ -3831,10 +3831,10 @@
       "2026-12": {
         "billing_total": 1740267764.99,
         "billing_records": 98,
-        "validated_net": 1971026634.0,
-        "profit": 114232108.0,
-        "profitability": 0.0579556389698182,
-        "valid_operations": 40,
+        "validated_net": 2355127441.0,
+        "profit": 137596807.0,
+        "profitability": 0.05842435725753153,
+        "valid_operations": 45,
         "rentability_ranking": [
           {
             "client_name": "Medipremium",
@@ -3901,6 +3901,14 @@
             "operaciones": 1
           },
           {
+            "client_name": "MAGTIK S A",
+            "client_key": "MAGTIK",
+            "facturacion_validada": 28127720.0,
+            "ganancia_octopus": 1964460.0,
+            "rentabilidad": 0.06984071229377994,
+            "operaciones": 1
+          },
+          {
             "client_name": "Fundacion Soldados",
             "client_key": "FUNDACION SOLDADOS",
             "facturacion_validada": 31330692.0,
@@ -3927,10 +3935,10 @@
           {
             "client_name": "Protección Inteligente",
             "client_key": "PROTECCION INTELIGENTE",
-            "facturacion_validada": 296162058.0,
-            "ganancia_octopus": 19246053.0,
-            "rentabilidad": 0.06498487054678692,
-            "operaciones": 2
+            "facturacion_validada": 539449946.0,
+            "ganancia_octopus": 35052599.0,
+            "rentabilidad": 0.06497840858065448,
+            "operaciones": 5
           },
           {
             "client_name": "Escalum",
@@ -3946,14 +3954,6 @@
             "facturacion_validada": 24990133.0,
             "ganancia_octopus": 1619878.0,
             "rentabilidad": 0.06482070343523182,
-            "operaciones": 1
-          },
-          {
-            "client_name": "EXPANSION S.A.S.",
-            "client_key": "EXPANSION",
-            "facturacion_validada": 200107406.0,
-            "ganancia_octopus": 11857941.0,
-            "rentabilidad": 0.05925788173976929,
             "operaciones": 1
           },
           {

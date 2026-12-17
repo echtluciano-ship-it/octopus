@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_successful_scan": "2026-12-16T21:00:35.357Z",
+  "last_successful_scan": "2026-12-17T17:15:23.063Z",
   "folders": {
     "pendientes/2026-07": "1osCORCkNaQC6YwtD5slDIHgDC5u823cn",
     "pendientes/2026-08": "1ZjwyNrRSLepLwt1oRlNAp4tnD_7zPxJY",
@@ -14576,23 +14576,56 @@
       "folder_period": "2026-12",
       "source_type": "pagos",
       "url": "https://drive.google.com/file/d/1qUtEBic19Rdd60XAEmZZPUriJZmSMYQ-/view?usp=drivesdk"
+    },
+    "1vbcwgbpsWJwo4ttVoV6G0yGBQrYc6J1V": {
+      "drive_id": "1vbcwgbpsWJwo4ttVoV6G0yGBQrYc6J1V",
+      "name": "PHOTO-2026-12-17-14-01-19.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 29273,
+      "modified_time": "2026-12-17T17:14:22.381Z",
+      "folder_id": "1VWboZBnCz9_TAslOuI4OzZS5WpfVhx9q",
+      "folder_period": "2026-12",
+      "source_type": "pagos",
+      "url": "https://drive.google.com/file/d/1vbcwgbpsWJwo4ttVoV6G0yGBQrYc6J1V/view?usp=drivesdk"
+    },
+    "1k45juNiOxm7wwQvVhJu3Afp2stqIGlrL": {
+      "drive_id": "1k45juNiOxm7wwQvVhJu3Afp2stqIGlrL",
+      "name": "ORDEN_DE_PAGO_13881.pdf",
+      "mime_type": "application/pdf",
+      "size_bytes": 67753,
+      "modified_time": "2026-12-17T17:14:22.494Z",
+      "folder_id": "1VWboZBnCz9_TAslOuI4OzZS5WpfVhx9q",
+      "folder_period": "2026-12",
+      "source_type": "pagos",
+      "url": "https://drive.google.com/file/d/1k45juNiOxm7wwQvVhJu3Afp2stqIGlrL/view?usp=drivesdk"
+    },
+    "1UK-JDZLpSFvGDnNjVXMQ9LHBWV1hTyhv": {
+      "drive_id": "1UK-JDZLpSFvGDnNjVXMQ9LHBWV1hTyhv",
+      "name": "cert 2026-000152 - retencion fc hyf.pdf",
+      "mime_type": "application/pdf",
+      "size_bytes": 202653,
+      "modified_time": "2026-12-17T17:14:22.450Z",
+      "folder_id": "1VWboZBnCz9_TAslOuI4OzZS5WpfVhx9q",
+      "folder_period": "2026-12",
+      "source_type": "pagos",
+      "url": "https://drive.google.com/file/d/1UK-JDZLpSFvGDnNjVXMQ9LHBWV1hTyhv/view?usp=drivesdk"
     }
   },
   "official_sources": {
     "facturacion_historica": {
       "drive_id": "13LybCGEaAD6e6cn9VTdoXD3N_-kbBjeV",
       "name": "FACTURACION OCTOPUS.xlsx",
-      "modified_time": "2026-12-16T21:05:54.165Z",
-      "checked_on": "2026-12-16",
-      "sha256": "c1c7bd1b58766a7882e5b0e592f06940aa97c316d9cb103d090ccda46a4fd27c",
+      "modified_time": "2026-12-17T17:19:49.889Z",
+      "checked_on": "2026-12-17",
+      "sha256": "3ef3c3ed0a2e8f7e51672a5cda6906567f7e6d94e27418d6a9064467deb2f9bf",
       "url": "https://docs.google.com/spreadsheets/d/13LybCGEaAD6e6cn9VTdoXD3N_-kbBjeV/edit",
-      "verification": "Latest authenticated official XLSX MD5 616e33b56bea778fa92784177c65b89d verified and identical to public live export. Additional saves changed formatting only: all raw cell values identical to first16Dec download. Five added invoices net42810755.80, no prior financial values changed. Evidence outputs/2026-12-16-update/.",
-      "size_bytes": 497275
+      "verification": "Official live XLSX export identical in two consecutive checks. Authenticated metadata observed 2026-12-17T17:19:49.889Z. All populated financial rows identical to16Dec. Saves changed preparation of blank rows/dates/formulas only;0newinvoices. No missing values converted to zero. Evidence outputs/2026-12-17-update/billing-check-now.json.",
+      "size_bytes": 495279
     }
   },
   "source_baseline": {
     "manual_legacy_sha256": "80af8347623eb486930bb5c480154497d47eabb7fb8c44881ef973a460a39c06",
-    "recorded_at": "2026-12-16T21:25:14+00:00"
+    "recorded_at": "2026-12-17T17:24:03+00:00"
   },
   "last_database_refresh": {
     "mode": "incremental",
