@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_successful_scan": "2026-12-17T21:17:05.537Z",
+  "last_successful_scan": "2026-12-18T17:47:25.470Z",
   "folders": {
     "pendientes/2026-07": "1osCORCkNaQC6YwtD5slDIHgDC5u823cn",
     "pendientes/2026-08": "1ZjwyNrRSLepLwt1oRlNAp4tnD_7zPxJY",
@@ -14928,23 +14928,122 @@
       "folder_period": "2026-12",
       "source_type": "pagos",
       "url": "https://drive.google.com/file/d/1dK8eoRRxFfuWCRwAJRp4qU9If8RrODSw/view?usp=drivesdk"
+    },
+    "16Fr68ZYEcTuDZUlGfvlk8HY3Qnyujmt9": {
+      "drive_id": "16Fr68ZYEcTuDZUlGfvlk8HY3Qnyujmt9",
+      "name": "PHOTO-2026-12-18-14-24-51.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 425064,
+      "modified_time": "2026-12-18T17:46:46.894Z",
+      "folder_id": "1EXyIDWP2nxFIxnp4HSldvv8o774zKtSY",
+      "folder_period": "2026-12",
+      "source_type": "pendientes",
+      "url": "https://drive.google.com/file/d/16Fr68ZYEcTuDZUlGfvlk8HY3Qnyujmt9/view?usp=drivesdk"
+    },
+    "1nePjKK_BNwSjuV43i7scY0J5PZ4-b-9u": {
+      "drive_id": "1nePjKK_BNwSjuV43i7scY0J5PZ4-b-9u",
+      "name": "PHOTO-2026-12-18-14-11-37.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 338382,
+      "modified_time": "2026-12-18T17:46:46.738Z",
+      "folder_id": "1EXyIDWP2nxFIxnp4HSldvv8o774zKtSY",
+      "folder_period": "2026-12",
+      "source_type": "pendientes",
+      "url": "https://drive.google.com/file/d/1nePjKK_BNwSjuV43i7scY0J5PZ4-b-9u/view?usp=drivesdk"
+    },
+    "1xfAYE0C-475_YawH7Cpyw4lNPNYQzTdo": {
+      "drive_id": "1xfAYE0C-475_YawH7Cpyw4lNPNYQzTdo",
+      "name": "PHOTO-2026-12-18-14-28-17.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 316534,
+      "modified_time": "2026-12-18T17:46:46.644Z",
+      "folder_id": "1EXyIDWP2nxFIxnp4HSldvv8o774zKtSY",
+      "folder_period": "2026-12",
+      "source_type": "pendientes",
+      "url": "https://drive.google.com/file/d/1xfAYE0C-475_YawH7Cpyw4lNPNYQzTdo/view?usp=drivesdk"
+    },
+    "1WQlqZCpjDmtIvtCExMTKcsRRQEtSiHw6": {
+      "drive_id": "1WQlqZCpjDmtIvtCExMTKcsRRQEtSiHw6",
+      "name": "PHOTO-2026-12-18-13-42-19.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 17695,
+      "modified_time": "2026-12-18T17:46:46.617Z",
+      "folder_id": "1EXyIDWP2nxFIxnp4HSldvv8o774zKtSY",
+      "folder_period": "2026-12",
+      "source_type": "pendientes",
+      "url": "https://drive.google.com/file/d/1WQlqZCpjDmtIvtCExMTKcsRRQEtSiHw6/view?usp=drivesdk"
+    },
+    "1TofliL6uWQpTLUFVk_aHLDghCVszUDKw": {
+      "drive_id": "1TofliL6uWQpTLUFVk_aHLDghCVszUDKw",
+      "name": "ORDEN_DE_PAGO_13895.pdf",
+      "mime_type": "application/pdf",
+      "size_bytes": 55238,
+      "modified_time": "2026-12-18T17:46:25.959Z",
+      "folder_id": "1VWboZBnCz9_TAslOuI4OzZS5WpfVhx9q",
+      "folder_period": "2026-12",
+      "source_type": "pagos",
+      "url": "https://drive.google.com/file/d/1TofliL6uWQpTLUFVk_aHLDghCVszUDKw/view?usp=drivesdk"
+    },
+    "1xDOl36tBQ4KvqKaPOj-tdB1n3uw60Ydi": {
+      "drive_id": "1xDOl36tBQ4KvqKaPOj-tdB1n3uw60Ydi",
+      "name": "PHOTO-2026-12-18-12-05-35.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 52940,
+      "modified_time": "2026-12-18T17:46:25.905Z",
+      "folder_id": "1VWboZBnCz9_TAslOuI4OzZS5WpfVhx9q",
+      "folder_period": "2026-12",
+      "source_type": "pagos",
+      "url": "https://drive.google.com/file/d/1xDOl36tBQ4KvqKaPOj-tdB1n3uw60Ydi/view?usp=drivesdk"
+    },
+    "1Z0Am8BWfX9HkxO9BEFpUp17938dr9zJV": {
+      "drive_id": "1Z0Am8BWfX9HkxO9BEFpUp17938dr9zJV",
+      "name": "HYF.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "size_bytes": 10906,
+      "modified_time": "2026-12-18T17:46:25.712Z",
+      "folder_id": "1VWboZBnCz9_TAslOuI4OzZS5WpfVhx9q",
+      "folder_period": "2026-12",
+      "source_type": "pagos",
+      "url": "https://docs.google.com/spreadsheets/d/1Z0Am8BWfX9HkxO9BEFpUp17938dr9zJV/edit?usp=drivesdk&ouid=104113734634245258280&rtpof=true&sd=true"
+    },
+    "1yCaHasAPYa9iHJiOz32urHpvfACEZKmW": {
+      "drive_id": "1yCaHasAPYa9iHJiOz32urHpvfACEZKmW",
+      "name": "certret fc 77692 d espora.pdf",
+      "mime_type": "application/pdf",
+      "size_bytes": 10590,
+      "modified_time": "2026-12-18T17:46:25.692Z",
+      "folder_id": "1VWboZBnCz9_TAslOuI4OzZS5WpfVhx9q",
+      "folder_period": "2026-12",
+      "source_type": "pagos",
+      "url": "https://drive.google.com/file/d/1yCaHasAPYa9iHJiOz32urHpvfACEZKmW/view?usp=drivesdk"
+    },
+    "1RAy3hnXgVbbZTkNAbwNUvqbHIe_Dah_Q": {
+      "drive_id": "1RAy3hnXgVbbZTkNAbwNUvqbHIe_Dah_Q",
+      "name": "ORDEN_DE_PAGO_13895.pdf",
+      "mime_type": "application/pdf",
+      "size_bytes": 55238,
+      "modified_time": "2026-12-18T17:46:25.601Z",
+      "folder_id": "1VWboZBnCz9_TAslOuI4OzZS5WpfVhx9q",
+      "folder_period": "2026-12",
+      "source_type": "pagos",
+      "url": "https://drive.google.com/file/d/1RAy3hnXgVbbZTkNAbwNUvqbHIe_Dah_Q/view?usp=drivesdk"
     }
   },
   "official_sources": {
     "facturacion_historica": {
       "drive_id": "13LybCGEaAD6e6cn9VTdoXD3N_-kbBjeV",
       "name": "FACTURACION OCTOPUS.xlsx",
-      "modified_time": "2026-12-17T21:13:04.239Z",
-      "checked_on": "2026-12-17",
-      "sha256": "b6b6532cf151dcf74e843a9255f58a5d36203772c3dad372693c3055caf969f1",
+      "modified_time": "2026-12-18T17:08:05.665Z",
+      "checked_on": "2026-12-18",
+      "sha256": "8b3e81d7e636e87a6f25d9e4260dae8e48d18ef89495fe759ff7e6eb49ef6f3b",
       "url": "https://docs.google.com/spreadsheets/d/13LybCGEaAD6e6cn9VTdoXD3N_-kbBjeV/edit",
-      "verification": "Two identical live exports17Dic18:17. All cells equal preceding authenticated snapshot; two previously uncommitted new invoices SOLMARA and UP SOLUCIONES net31653720 retained. No financial data edits from previous local version.",
-      "size_bytes": 498956
+      "verification": "Authenticated official Drive download matches live export SHA.13newPLUSNOAinvoices net100000269.37;allpriorcellsunchanged.Evidence outputs/2026-12-18-1447/billing-diff.json.",
+      "size_bytes": 571911
     }
   },
   "source_baseline": {
     "manual_legacy_sha256": "80af8347623eb486930bb5c480154497d47eabb7fb8c44881ef973a460a39c06",
-    "recorded_at": "2026-12-17T21:20:09+00:00"
+    "recorded_at": "2026-12-18T17:50:12+00:00"
   },
   "last_database_refresh": {
     "mode": "incremental",

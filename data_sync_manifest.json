@@ -1,14 +1,14 @@
 {
-  "database_sha256": "1de0b447ec9a02f8ae4e5e0874aaefbf5a05e6ec46023ac637b912d3dd2ab1c7",
+  "database_sha256": "a59ab0356f56ce96a34a6ef44bd37b1419c4d24dde106c34e92fe138974d24d1",
   "source_sha256": {
-    "data/FACTURACION OCTOPUS.xlsx": "b6b6532cf151dcf74e843a9255f58a5d36203772c3dad372693c3055caf969f1",
-    "data/billing_source.json": "024025831d30a3c2d5856134307bfa0938b877deaf92361225026bd9878706fe",
-    "manual_rentability_operations.csv": "6cf78ab3b054247749e40521c8c04bac8528fbf7d6d69b036930403e724ba84c",
+    "data/FACTURACION OCTOPUS.xlsx": "8b3e81d7e636e87a6f25d9e4260dae8e48d18ef89495fe759ff7e6eb49ef6f3b",
+    "data/billing_source.json": "8934f57239bf2955b98c5af1794c5589c0656bea602285580768f0817f69de27",
+    "manual_rentability_operations.csv": "35f0a090edef07dec696ea3a96c5ae33a32ca500b572dd6d0a4405aff0156af6",
     "client_aliases.csv": "9a6190a80d579e2b26179f580a1cb23183f65418c3a35aa2b3d2d765e09b7e9b",
-    "source_documents.csv": "81bacc4d907db0cee6698aebcea88f57b641081651c319cf543d3ce5c2a606c4"
+    "source_documents.csv": "2ee761b3167b5f19759e82d52a7f7f8e8ee1ab083caab6c0ab2a90fe4442e70d"
   },
   "controls": {
-    "as_of": "2026-12-17",
+    "as_of": "2026-12-18",
     "months": {
       "2025-01": {
         "billing_total": 1734932092.47,
@@ -3829,12 +3829,12 @@
         ]
       },
       "2026-12": {
-        "billing_total": 2075143043.2,
-        "billing_records": 127,
-        "validated_net": 2463886392.0,
-        "profit": 146338122.0,
-        "profitability": 0.059393210042129246,
-        "valid_operations": 51,
+        "billing_total": 2175143312.57,
+        "billing_records": 140,
+        "validated_net": 2732690341.0,
+        "profit": 164511810.0,
+        "profitability": 0.060201409406599134,
+        "valid_operations": 57,
         "rentability_ranking": [
           {
             "client_name": "DGSAPIENS S.A.S",
@@ -3901,12 +3901,20 @@
             "operaciones": 1
           },
           {
+            "client_name": "Escalum",
+            "client_key": "ESCALUM",
+            "facturacion_validada": 176136429.0,
+            "ganancia_octopus": 13134860.0,
+            "rentabilidad": 0.07457208071363818,
+            "operaciones": 3
+          },
+          {
             "client_name": "LABORATORIOS JAYOR S.R.L.",
             "client_key": "LABORATORIOS JAYOR",
-            "facturacion_validada": 155328637.0,
-            "ganancia_octopus": 11112736.0,
-            "rentabilidad": 0.07154338191997398,
-            "operaciones": 3
+            "facturacion_validada": 192834147.0,
+            "ganancia_octopus": 13738122.0,
+            "rentabilidad": 0.07124320154770099,
+            "operaciones": 4
           },
           {
             "client_name": "LANIADO LAZARO DANIEL",
@@ -3949,6 +3957,14 @@
             "operaciones": 2
           },
           {
+            "client_name": "SYSPOINT SA",
+            "client_key": "SYSPOINT",
+            "facturacion_validada": 5008470.0,
+            "ganancia_octopus": 346113.0,
+            "rentabilidad": 0.06910553522333168,
+            "operaciones": 1
+          },
+          {
             "client_name": "Mas Metros",
             "client_key": "MAS METROS",
             "facturacion_validada": 5019830.0,
@@ -3965,14 +3981,6 @@
             "operaciones": 5
           },
           {
-            "client_name": "Escalum",
-            "client_key": "ESCALUM",
-            "facturacion_validada": 61987407.0,
-            "ganancia_octopus": 4023486.0,
-            "rentabilidad": 0.06490811916039656,
-            "operaciones": 2
-          },
-          {
             "client_name": "Draconis",
             "client_key": "DRACONIS",
             "facturacion_validada": 24990133.0,
@@ -3981,20 +3989,12 @@
             "operaciones": 1
           },
           {
-            "client_name": "Ovniplast",
-            "client_key": "OVNIPLAST",
-            "facturacion_validada": 250938995.0,
-            "ganancia_octopus": 14840041.0,
-            "rentabilidad": 0.059138042694400685,
-            "operaciones": 3
-          },
-          {
-            "client_name": "Alimentos Viandas",
-            "client_key": "ALIMENTOS VIANDAS",
-            "facturacion_validada": 179945861.0,
-            "ganancia_octopus": 10613531.0,
-            "rentabilidad": 0.058981801198528264,
-            "operaciones": 2
+            "client_name": "SAENZ VALIENTE & ASOCIADOS",
+            "client_key": "SAENZ VALIENTE ASOCIADOS",
+            "facturacion_validada": 31004870.0,
+            "ganancia_octopus": 1937804.0,
+            "rentabilidad": 0.06249998790512587,
+            "operaciones": 1
           }
         ],
         "billing_ranking": [
@@ -4051,6 +4051,12 @@
             "client_key": "PILAR",
             "facturacion": 100007581.97,
             "registros": 9
+          },
+          {
+            "client_name": "PLUS NOA SA",
+            "client_key": "PLUS NOA",
+            "facturacion": 100000269.37,
+            "registros": 13
           },
           {
             "client_name": "Vega y Camji",
@@ -4111,21 +4117,15 @@
             "client_key": "UP SOLUCIONES",
             "facturacion": 15627600.0,
             "registros": 1
-          },
-          {
-            "client_name": "SANCOR COOPERATIVA DE SEGUROS",
-            "client_key": "SANCOR COOPERATIVA DE SEGUROS",
-            "facturacion": 15000000.0,
-            "registros": 1
           }
         ]
       }
     },
     "published_clients": 114,
-    "valid_operations_all_dates": 470,
+    "valid_operations_all_dates": 474,
     "operation_states": {
       "OK": 281,
-      "OK_FC_NETA": 166,
+      "OK_FC_NETA": 170,
       "OK_TRANSFERENCIA_1_2": 23,
       "DUPLICADO": 14,
       "REVISION": 3,

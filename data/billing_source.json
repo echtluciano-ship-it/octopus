@@ -1,9 +1,9 @@
 {
   "drive_id": "13LybCGEaAD6e6cn9VTdoXD3N_-kbBjeV",
   "name": "FACTURACION OCTOPUS.xlsx",
-  "modified_time": "2026-12-17T21:13:04.239Z",
-  "checked_on": "2026-12-17",
-  "sha256": "b6b6532cf151dcf74e843a9255f58a5d36203772c3dad372693c3055caf969f1",
+  "modified_time": "2026-12-18T17:08:05.665Z",
+  "checked_on": "2026-12-18",
+  "sha256": "8b3e81d7e636e87a6f25d9e4260dae8e48d18ef89495fe759ff7e6eb49ef6f3b",
   "url": "https://docs.google.com/spreadsheets/d/13LybCGEaAD6e6cn9VTdoXD3N_-kbBjeV/edit",
-  "verification": "Two identical live exports17Dic18:17. All cells equal preceding authenticated snapshot; two previously uncommitted new invoices SOLMARA and UP SOLUCIONES net31653720 retained. No financial data edits from previous local version."
+  "verification": "Authenticated official Drive download matches live export SHA.13newPLUSNOAinvoices net100000269.37;allpriorcellsunchanged.Evidence outputs/2026-12-18-1447/billing-diff.json."
 }
