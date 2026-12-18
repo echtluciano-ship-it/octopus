@@ -1,0 +1,28 @@
+{
+  "confirmed_at": "2026-12-18T17:57:53.273404-03:00",
+  "confirmed_by": "Luciano",
+  "user_statement": "En estos dos cuadros que te acabo de pasar la fecha esta mal puesta, la fecha real es 23 del 12.",
+  "economic_date": "2026-12-23",
+  "original_printed_date": "2026-12-17",
+  "decision": "Fecha economica definitiva 23/12/2026 para estos dos cuadros. Ya estaban registrados y publicados con esa fecha a partir del respaldo bancario; esta confirmacion humana la ratifica. No duplicar operaciones ni alterar importes.",
+  "operations": [
+    {
+      "source_drive_id": "1nePjKK_BNwSjuV43i7scY0J5PZ4-b-9u",
+      "client_name": "SAENZ VALIENTE & ASOCIADOS",
+      "channel": "Espora",
+      "operation_date": "2026-12-23",
+      "net_billing_amount": 35011440.0,
+      "octopus_profit": 2887100.0
+    },
+    {
+      "source_drive_id": "16Fr68ZYEcTuDZUlGfvlk8HY3Qnyujmt9",
+      "client_name": "SAENZ VALIENTE & ASOCIADOS",
+      "channel": "Faro 18",
+      "operation_date": "2026-12-23",
+      "net_billing_amount": 6972440.0,
+      "octopus_profit": 453209.0
+    }
+  ],
+  "drive_action": "Renombrados ambos originales con FECHA CORRECTA 23-12-2026, conservando IDs, imagenes e importes. El17/12 impreso en las fotos queda como antecedente incorrecto.",
+  "scope": "Solo Espora y Faro18Tandil; no incluye SaenzValiente HYF."
+}
