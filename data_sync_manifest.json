@@ -1,11 +1,11 @@
 {
-  "database_sha256": "a59ab0356f56ce96a34a6ef44bd37b1419c4d24dde106c34e92fe138974d24d1",
+  "database_sha256": "12e95c4b2abf86fd3c85aea222416734627889d2323474838de579eb7316479d",
   "source_sha256": {
-    "data/FACTURACION OCTOPUS.xlsx": "8b3e81d7e636e87a6f25d9e4260dae8e48d18ef89495fe759ff7e6eb49ef6f3b",
-    "data/billing_source.json": "8934f57239bf2955b98c5af1794c5589c0656bea602285580768f0817f69de27",
-    "manual_rentability_operations.csv": "35f0a090edef07dec696ea3a96c5ae33a32ca500b572dd6d0a4405aff0156af6",
+    "data/FACTURACION OCTOPUS.xlsx": "c3d3215ce3a19e7ea0762abd870468980582dbb29a8c13e97efad9217fd71f88",
+    "data/billing_source.json": "cea8a6c312f74f17d55215993319edcd150bf85136238894e2da4e607591173a",
+    "manual_rentability_operations.csv": "03f59b42d41aa084565986b66cf786fe219cddffef53c814a9babc336f1ad186",
     "client_aliases.csv": "9a6190a80d579e2b26179f580a1cb23183f65418c3a35aa2b3d2d765e09b7e9b",
-    "source_documents.csv": "2ee761b3167b5f19759e82d52a7f7f8e8ee1ab083caab6c0ab2a90fe4442e70d"
+    "source_documents.csv": "d6408821682fcaf946071b1d28605a2efa0bc4660d1cbc068569eb96dc8dbf75"
   },
   "controls": {
     "as_of": "2026-12-18",
@@ -3829,8 +3829,8 @@
         ]
       },
       "2026-12": {
-        "billing_total": 2175143312.57,
-        "billing_records": 140,
+        "billing_total": 2569427994.21,
+        "billing_records": 167,
         "validated_net": 2732690341.0,
         "profit": 164511810.0,
         "profitability": 0.060201409406599134,
@@ -4023,6 +4023,12 @@
             "registros": 11
           },
           {
+            "client_name": "TEYLEM SA",
+            "client_key": "TEYLEM",
+            "facturacion": 164914522.36,
+            "registros": 7
+          },
+          {
             "client_name": "PLUS VIDA SRL",
             "client_key": "PLUS VIDA",
             "facturacion": 141507325.32999998,
@@ -4077,10 +4083,28 @@
             "registros": 2
           },
           {
+            "client_name": "ACTIVASALUD S.R.L",
+            "client_key": "ACTIVASALUD",
+            "facturacion": 64790742.510000005,
+            "registros": 6
+          },
+          {
             "client_name": "AEQUALIS S A",
             "client_key": "AEQUALIS",
             "facturacion": 56630616.35,
             "registros": 12
+          },
+          {
+            "client_name": "LOGISTICAL S. A.",
+            "client_key": "LOGISTICAL",
+            "facturacion": 49340743.65,
+            "registros": 4
+          },
+          {
+            "client_name": "FORAIN S. A.",
+            "client_key": "FORAIN",
+            "facturacion": 47000925.74,
+            "registros": 3
           },
           {
             "client_name": "DROGUERIA VARADERO S. A.",
@@ -4089,34 +4113,10 @@
             "registros": 4
           },
           {
-            "client_name": "FUNDACION SOLDADOS FUNDASOL",
-            "client_key": "FUNDACION SOLDADOS FUNDASOL",
-            "facturacion": 31330692.98,
-            "registros": 2
-          },
-          {
-            "client_name": "NUNO S.R.L.",
-            "client_key": "NUNO",
-            "facturacion": 29278639.4,
-            "registros": 4
-          },
-          {
-            "client_name": "ASOCIACION DEL PERSONAL AERO",
-            "client_key": "ASOCIACION DEL PERSONAL AERO",
-            "facturacion": 20113548.35,
-            "registros": 2
-          },
-          {
-            "client_name": "MINETECH SRL",
-            "client_key": "MINETECH",
-            "facturacion": 19492660.62,
+            "client_name": "EQUIS QUINCE S.A",
+            "client_key": "EQUIS QUINCE",
+            "facturacion": 38401284.9,
             "registros": 3
-          },
-          {
-            "client_name": "UP SOLUCIONES S.R.L.",
-            "client_key": "UP SOLUCIONES",
-            "facturacion": 15627600.0,
-            "registros": 1
           }
         ]
       }
