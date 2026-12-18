@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_successful_scan": "2026-12-18T21:00:45.427Z",
+  "last_successful_scan": "2026-12-18T21:06:33.806Z",
   "folders": {
     "pendientes/2026-07": "1osCORCkNaQC6YwtD5slDIHgDC5u823cn",
     "pendientes/2026-08": "1ZjwyNrRSLepLwt1oRlNAp4tnD_7zPxJY",
@@ -15034,9 +15034,9 @@
       "mime_type": "image/jpeg",
       "size_bytes": 454345,
       "modified_time": "2026-12-18T20:59:49.555Z",
-      "folder_id": "1EXyIDWP2nxFIxnp4HSldvv8o774zKtSY",
+      "folder_id": "1VWboZBnCz9_TAslOuI4OzZS5WpfVhx9q",
       "folder_period": "2026-12",
-      "source_type": "pendientes",
+      "source_type": "pagos",
       "url": "https://drive.google.com/file/d/1EVCwe1tu4xNIt2r5s4BCNSh8cOc_Wjq_/view?usp=drivesdk"
     },
     "1vk_J0Dzu5abWKl0O6XueToB-NwmmCwxq": {
@@ -15045,10 +15045,43 @@
       "mime_type": "application/pdf",
       "size_bytes": 43687,
       "modified_time": "2026-12-18T20:59:49.097Z",
+      "folder_id": "1VWboZBnCz9_TAslOuI4OzZS5WpfVhx9q",
+      "folder_period": "2026-12",
+      "source_type": "pagos",
+      "url": "https://drive.google.com/file/d/1vk_J0Dzu5abWKl0O6XueToB-NwmmCwxq/view?usp=drivesdk"
+    },
+    "1ksZftc16c_AE-IpjVgLqUAfaGENnAxGb": {
+      "drive_id": "1ksZftc16c_AE-IpjVgLqUAfaGENnAxGb",
+      "name": "PHOTO-2026-12-18-17-33-48.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 17857,
+      "modified_time": "2026-12-18T21:05:09.912Z",
       "folder_id": "1EXyIDWP2nxFIxnp4HSldvv8o774zKtSY",
       "folder_period": "2026-12",
       "source_type": "pendientes",
-      "url": "https://drive.google.com/file/d/1vk_J0Dzu5abWKl0O6XueToB-NwmmCwxq/view?usp=drivesdk"
+      "url": "https://drive.google.com/file/d/1ksZftc16c_AE-IpjVgLqUAfaGENnAxGb/view?usp=drivesdk"
+    },
+    "1uHmQ6_NpjN834tJ7LOYukN-Nd8QA4P4r": {
+      "drive_id": "1uHmQ6_NpjN834tJ7LOYukN-Nd8QA4P4r",
+      "name": "PHOTO-2026-12-18-17-28-38.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 18015,
+      "modified_time": "2026-12-18T21:05:09.895Z",
+      "folder_id": "1EXyIDWP2nxFIxnp4HSldvv8o774zKtSY",
+      "folder_period": "2026-12",
+      "source_type": "pendientes",
+      "url": "https://drive.google.com/file/d/1uHmQ6_NpjN834tJ7LOYukN-Nd8QA4P4r/view?usp=drivesdk"
+    },
+    "1KDwt-LnqgFiOoEHDpf13Icu3u5utn8jl": {
+      "drive_id": "1KDwt-LnqgFiOoEHDpf13Icu3u5utn8jl",
+      "name": "PHOTO-2026-12-18-17-39-31.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 17911,
+      "modified_time": "2026-12-18T21:05:09.874Z",
+      "folder_id": "1ABP5B59t76H7Mkhe5qLn0v02xseC8ScL",
+      "folder_period": "2027-01",
+      "source_type": "pendientes",
+      "url": "https://drive.google.com/file/d/1KDwt-LnqgFiOoEHDpf13Icu3u5utn8jl/view?usp=drivesdk"
     }
   },
   "official_sources": {
@@ -15065,12 +15098,12 @@
   },
   "source_baseline": {
     "manual_legacy_sha256": "80af8347623eb486930bb5c480154497d47eabb7fb8c44881ef973a460a39c06",
-    "recorded_at": "2026-12-18T21:03:24+00:00"
+    "recorded_at": "2026-12-18T21:08:15+00:00"
   },
   "last_database_refresh": {
     "mode": "incremental",
-    "at": "2026-12-17T18:05:00+00:00",
-    "new_operations": 4,
+    "at": "2026-12-18T21:08:15+00:00",
+    "new_operations": 3,
     "updated_operations": 0
   },
   "last_closure_inventory": {
