@@ -1,9 +1,9 @@
 {
   "drive_id": "13LybCGEaAD6e6cn9VTdoXD3N_-kbBjeV",
   "name": "FACTURACION OCTOPUS.xlsx",
-  "modified_time": "2026-12-20T11:25:21.844Z",
-  "checked_on": "2026-12-20",
-  "sha256": "ae2528142a8833ae70cc65673d7e5a201302b87abbd50c72bb2dde60bf5824cf",
+  "modified_time": "2026-12-21T20:33:39.512Z",
+  "checked_on": "2026-12-21",
+  "sha256": "16f7d32c22c30ef3c59e060655d874fa2dbe28eccdb604b5a5c4b76261d8f58b",
   "url": "https://docs.google.com/spreadsheets/d/13LybCGEaAD6e6cn9VTdoXD3N_-kbBjeV/edit",
-  "verification": "Authenticated Drive original. Two Celumania invoices added:153 November net20293900,154 December net4324438. No prior business rows changed;two blank placeholders replaced. Evidence outputs/2026-12-20-daily/billing-diff.json."
+  "verification": "Authenticated Drive original. Nine new business rows replace blank placeholders:8 Logistical signed corrections net+0.01 and1 Grupo Lumbrera net41482900. Prior business rows unchanged. Evidence outputs/2026-12-21-daily/billing-diff.json."
 }

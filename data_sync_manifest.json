@@ -1,14 +1,14 @@
 {
-  "database_sha256": "cae1ccb8df6cf11200dd6db143af1cd31d48b73ec82e3e77d28bede19128617c",
+  "database_sha256": "940a696e1474ef1b355dc2c8c74642c95dba4d7ac2c324a6763645e84fb1b7f7",
   "source_sha256": {
-    "data/FACTURACION OCTOPUS.xlsx": "ae2528142a8833ae70cc65673d7e5a201302b87abbd50c72bb2dde60bf5824cf",
-    "data/billing_source.json": "62d6c6a7e4ab6c5d754a78354cd527fe1ddbb51ec93299e7509cf385cfd237cc",
-    "manual_rentability_operations.csv": "0bd28650ad7eace142f3d46f2727ad83904cf5e534749bb213d2809842661bb9",
+    "data/FACTURACION OCTOPUS.xlsx": "16f7d32c22c30ef3c59e060655d874fa2dbe28eccdb604b5a5c4b76261d8f58b",
+    "data/billing_source.json": "2af4d53e7aad50fac98a49450511a3d4166595a3765f40e29b9981a1e42de90d",
+    "manual_rentability_operations.csv": "ab4a67d32dbbfdc65cbe702f7301007a2c54e04f6fa4566e4baa1c98c5693f45",
     "client_aliases.csv": "9a6190a80d579e2b26179f580a1cb23183f65418c3a35aa2b3d2d765e09b7e9b",
-    "source_documents.csv": "bbbe47c1eb6da28331320447fb9cab90c39e3fc16db4024a9bfeb02e9700131c"
+    "source_documents.csv": "08f30041766894fa3bd991e33c47252e0d22def387f41a903a31323eaa5aa7bf"
   },
   "controls": {
-    "as_of": "2026-12-20",
+    "as_of": "2026-12-21",
     "months": {
       "2025-01": {
         "billing_total": 1734932092.47,
@@ -3829,12 +3829,12 @@
         ]
       },
       "2026-12": {
-        "billing_total": 2573752432.21,
-        "billing_records": 168,
-        "validated_net": 2872704800.0,
-        "profit": 173108403.0,
-        "profitability": 0.060259725607726904,
-        "valid_operations": 59,
+        "billing_total": 2664576075.86,
+        "billing_records": 173,
+        "validated_net": 3052847792.0,
+        "profit": 184816354.0,
+        "profitability": 0.060539000497932455,
+        "valid_operations": 61,
         "rentability_ranking": [
           {
             "client_name": "DGSAPIENS S.A.S",
@@ -3975,10 +3975,10 @@
           {
             "client_name": "Protección Inteligente",
             "client_key": "PROTECCION INTELIGENTE",
-            "facturacion_validada": 591139441.0,
-            "ganancia_octopus": 38407935.0,
-            "rentabilidad": 0.06497271597210175,
-            "operaciones": 6
+            "facturacion_validada": 771282433.0,
+            "ganancia_octopus": 50115886.0,
+            "rentabilidad": 0.06497734663172343,
+            "operaciones": 8
           },
           {
             "client_name": "Draconis",
@@ -4065,6 +4065,12 @@
             "registros": 13
           },
           {
+            "client_name": "LOGISTICAL S. A.",
+            "client_key": "LOGISTICAL",
+            "facturacion": 98681487.3,
+            "registros": 8
+          },
+          {
             "client_name": "Vega y Camji",
             "client_key": "VEGA Y CAMJI",
             "facturacion": 87042481.22,
@@ -4095,12 +4101,6 @@
             "registros": 12
           },
           {
-            "client_name": "LOGISTICAL S. A.",
-            "client_key": "LOGISTICAL",
-            "facturacion": 49340743.65,
-            "registros": 4
-          },
-          {
             "client_name": "FORAIN S. A.",
             "client_key": "FORAIN",
             "facturacion": 47000925.74,
@@ -4113,19 +4113,19 @@
             "registros": 4
           },
           {
-            "client_name": "EQUIS QUINCE S.A",
-            "client_key": "EQUIS QUINCE",
-            "facturacion": 38401284.9,
-            "registros": 3
+            "client_name": "GRUPO LUMBRERA S.A.S",
+            "client_key": "GRUPO LUMBRERA",
+            "facturacion": 41482900.0,
+            "registros": 1
           }
         ]
       }
     },
     "published_clients": 114,
-    "valid_operations_all_dates": 476,
+    "valid_operations_all_dates": 478,
     "operation_states": {
       "OK": 281,
-      "OK_FC_NETA": 172,
+      "OK_FC_NETA": 174,
       "OK_TRANSFERENCIA_1_2": 23,
       "DUPLICADO": 14,
       "REVISION": 4,
