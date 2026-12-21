@@ -1,14 +1,14 @@
 {
-  "database_sha256": "5f744155e16fed8b79effeb655d1b7af1e325f0fa27bc32691e2a8f33e979a6f",
+  "database_sha256": "cae1ccb8df6cf11200dd6db143af1cd31d48b73ec82e3e77d28bede19128617c",
   "source_sha256": {
-    "data/FACTURACION OCTOPUS.xlsx": "c3d3215ce3a19e7ea0762abd870468980582dbb29a8c13e97efad9217fd71f88",
-    "data/billing_source.json": "cea8a6c312f74f17d55215993319edcd150bf85136238894e2da4e607591173a",
+    "data/FACTURACION OCTOPUS.xlsx": "ae2528142a8833ae70cc65673d7e5a201302b87abbd50c72bb2dde60bf5824cf",
+    "data/billing_source.json": "62d6c6a7e4ab6c5d754a78354cd527fe1ddbb51ec93299e7509cf385cfd237cc",
     "manual_rentability_operations.csv": "0bd28650ad7eace142f3d46f2727ad83904cf5e534749bb213d2809842661bb9",
     "client_aliases.csv": "9a6190a80d579e2b26179f580a1cb23183f65418c3a35aa2b3d2d765e09b7e9b",
     "source_documents.csv": "bbbe47c1eb6da28331320447fb9cab90c39e3fc16db4024a9bfeb02e9700131c"
   },
   "controls": {
-    "as_of": "2026-12-18",
+    "as_of": "2026-12-20",
     "months": {
       "2025-01": {
         "billing_total": 1734932092.47,
@@ -3537,8 +3537,8 @@
         ]
       },
       "2026-11": {
-        "billing_total": 4107293166.66,
-        "billing_records": 259,
+        "billing_total": 4127587066.66,
+        "billing_records": 260,
         "validated_net": 2628160820.0,
         "profit": 164763734.0,
         "profitability": 0.06269164837485097,
@@ -3829,12 +3829,12 @@
         ]
       },
       "2026-12": {
-        "billing_total": 2569427994.21,
-        "billing_records": 167,
-        "validated_net": 2821015305.0,
-        "profit": 169753067.0,
-        "profitability": 0.06017445800422554,
-        "valid_operations": 58,
+        "billing_total": 2573752432.21,
+        "billing_records": 168,
+        "validated_net": 2872704800.0,
+        "profit": 173108403.0,
+        "profitability": 0.060259725607726904,
+        "valid_operations": 59,
         "rentability_ranking": [
           {
             "client_name": "DGSAPIENS S.A.S",
@@ -3975,10 +3975,10 @@
           {
             "client_name": "Protección Inteligente",
             "client_key": "PROTECCION INTELIGENTE",
-            "facturacion_validada": 539449946.0,
-            "ganancia_octopus": 35052599.0,
-            "rentabilidad": 0.06497840858065448,
-            "operaciones": 5
+            "facturacion_validada": 591139441.0,
+            "ganancia_octopus": 38407935.0,
+            "rentabilidad": 0.06497271597210175,
+            "operaciones": 6
           },
           {
             "client_name": "Draconis",

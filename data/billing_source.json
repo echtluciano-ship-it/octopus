@@ -1,9 +1,9 @@
 {
   "drive_id": "13LybCGEaAD6e6cn9VTdoXD3N_-kbBjeV",
   "name": "FACTURACION OCTOPUS.xlsx",
-  "modified_time": "2026-12-18T20:59:32.186Z",
-  "checked_on": "2026-12-18",
-  "sha256": "c3d3215ce3a19e7ea0762abd870468980582dbb29a8c13e97efad9217fd71f88",
+  "modified_time": "2026-12-20T11:25:21.844Z",
+  "checked_on": "2026-12-20",
+  "sha256": "ae2528142a8833ae70cc65673d7e5a201302b87abbd50c72bb2dde60bf5824cf",
   "url": "https://docs.google.com/spreadsheets/d/13LybCGEaAD6e6cn9VTdoXD3N_-kbBjeV/edit",
-  "verification": "Authenticated Drive original and live export identical SHA.27newinvoices net394284681.64;all prior financial cells unchanged. Evidence outputs/2026-12-18-1800/billing-diff.json."
+  "verification": "Authenticated Drive original. Two Celumania invoices added:153 November net20293900,154 December net4324438. No prior business rows changed;two blank placeholders replaced. Evidence outputs/2026-12-20-daily/billing-diff.json."
 }
