@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_successful_scan": "2026-12-21T20:56:36.893Z",
+  "last_successful_scan": "2026-12-21T21:41:44.722Z",
   "folders": {
     "pendientes/2026-07": "1osCORCkNaQC6YwtD5slDIHgDC5u823cn",
     "pendientes/2026-08": "1ZjwyNrRSLepLwt1oRlNAp4tnD_7zPxJY",
@@ -15154,17 +15154,17 @@
     "facturacion_historica": {
       "drive_id": "13LybCGEaAD6e6cn9VTdoXD3N_-kbBjeV",
       "name": "FACTURACION OCTOPUS.xlsx",
-      "modified_time": "2026-12-21T20:33:39.512Z",
+      "modified_time": "2026-12-21T21:24:28.288Z",
       "checked_on": "2026-12-21",
-      "sha256": "16f7d32c22c30ef3c59e060655d874fa2dbe28eccdb604b5a5c4b76261d8f58b",
+      "sha256": "c21d352e1e8d64f27b177eb9aef3e702b543e9bf042462664b2645abebb1f580",
       "url": "https://docs.google.com/spreadsheets/d/13LybCGEaAD6e6cn9VTdoXD3N_-kbBjeV/edit",
-      "verification": "Authenticated Drive original. Nine new business rows replace blank placeholders:8 Logistical signed corrections net+0.01 and1 Grupo Lumbrera net41482900. Prior business rows unchanged. Evidence outputs/2026-12-21-daily/billing-diff.json.",
-      "size_bytes": 577295
+      "verification": "Authenticated Drive original equals live export byte for byte. All 5586 nonempty worksheet rows unchanged from prior loaded source. Evidence outputs/2026-12-21-1840/billing-diff.json.",
+      "size_bytes": 577307
     }
   },
   "source_baseline": {
     "manual_legacy_sha256": "80af8347623eb486930bb5c480154497d47eabb7fb8c44881ef973a460a39c06",
-    "recorded_at": "2026-12-21T20:59:11+00:00"
+    "recorded_at": "2026-12-21T21:42:49+00:00"
   },
   "last_database_refresh": {
     "mode": "incremental",

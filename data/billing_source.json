@@ -1,9 +1,9 @@
 {
   "drive_id": "13LybCGEaAD6e6cn9VTdoXD3N_-kbBjeV",
   "name": "FACTURACION OCTOPUS.xlsx",
-  "modified_time": "2026-12-21T20:33:39.512Z",
+  "modified_time": "2026-12-21T21:24:28.288Z",
   "checked_on": "2026-12-21",
-  "sha256": "16f7d32c22c30ef3c59e060655d874fa2dbe28eccdb604b5a5c4b76261d8f58b",
+  "sha256": "c21d352e1e8d64f27b177eb9aef3e702b543e9bf042462664b2645abebb1f580",
   "url": "https://docs.google.com/spreadsheets/d/13LybCGEaAD6e6cn9VTdoXD3N_-kbBjeV/edit",
-  "verification": "Authenticated Drive original. Nine new business rows replace blank placeholders:8 Logistical signed corrections net+0.01 and1 Grupo Lumbrera net41482900. Prior business rows unchanged. Evidence outputs/2026-12-21-daily/billing-diff.json."
+  "verification": "Authenticated Drive original equals live export byte for byte. All 5586 nonempty worksheet rows unchanged from prior loaded source. Evidence outputs/2026-12-21-1840/billing-diff.json."
 }
