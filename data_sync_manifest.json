@@ -1,14 +1,14 @@
 {
-  "database_sha256": "940a696e1474ef1b355dc2c8c74642c95dba4d7ac2c324a6763645e84fb1b7f7",
+  "database_sha256": "0078358b629619a9fa49a41c0e8f0eb18fb26999c281b5683f8b8412863d3f6d",
   "source_sha256": {
-    "data/FACTURACION OCTOPUS.xlsx": "c21d352e1e8d64f27b177eb9aef3e702b543e9bf042462664b2645abebb1f580",
-    "data/billing_source.json": "b0a33ef725b5fecf6ca9fa50561e86c5a5fe8c02f3b1c21165656103c42a083f",
-    "manual_rentability_operations.csv": "ab4a67d32dbbfdc65cbe702f7301007a2c54e04f6fa4566e4baa1c98c5693f45",
+    "data/FACTURACION OCTOPUS.xlsx": "bbd742675a82e7c0c970629e3b9880abc270d61fcc88ae4ec83d435b8237227b",
+    "data/billing_source.json": "d37481a0c851a27c23f6ea84a32b0ba9081b866761fafcfa6e802f5005bbcad8",
+    "manual_rentability_operations.csv": "c7aaa883768b3d9c76508c158043176bbd5cea13569716d7b4b11e4d0092addd",
     "client_aliases.csv": "9a6190a80d579e2b26179f580a1cb23183f65418c3a35aa2b3d2d765e09b7e9b",
-    "source_documents.csv": "08f30041766894fa3bd991e33c47252e0d22def387f41a903a31323eaa5aa7bf"
+    "source_documents.csv": "f02675c3cb9291e1b0c30ee4e9a379db5cf174a6a9ba54a1110c312d68f212b0"
   },
   "controls": {
-    "as_of": "2026-12-21",
+    "as_of": "2026-12-22",
     "months": {
       "2025-01": {
         "billing_total": 1734932092.47,
@@ -3829,12 +3829,12 @@
         ]
       },
       "2026-12": {
-        "billing_total": 2664576075.86,
-        "billing_records": 173,
-        "validated_net": 3052847792.0,
-        "profit": 184816354.0,
-        "profitability": 0.060539000497932455,
-        "valid_operations": 61,
+        "billing_total": 2770272310.93,
+        "billing_records": 176,
+        "validated_net": 3296312761.0,
+        "profit": 199088306.0,
+        "profitability": 0.06039727429857194,
+        "valid_operations": 66,
         "rentability_ranking": [
           {
             "client_name": "DGSAPIENS S.A.S",
@@ -3909,6 +3909,14 @@
             "operaciones": 3
           },
           {
+            "client_name": "Draconis",
+            "client_key": "DRACONIS",
+            "facturacion_validada": 47880863.0,
+            "ganancia_octopus": 3442864.0,
+            "rentabilidad": 0.07190480255128233,
+            "operaciones": 2
+          },
+          {
             "client_name": "LABORATORIOS JAYOR S.R.L.",
             "client_key": "LABORATORIOS JAYOR",
             "facturacion_validada": 192834147.0,
@@ -3981,14 +3989,6 @@
             "operaciones": 8
           },
           {
-            "client_name": "Draconis",
-            "client_key": "DRACONIS",
-            "facturacion_validada": 24990133.0,
-            "ganancia_octopus": 1619878.0,
-            "rentabilidad": 0.06482070343523182,
-            "operaciones": 1
-          },
-          {
             "client_name": "SAENZ VALIENTE & ASOCIADOS",
             "client_key": "SAENZ VALIENTE ASOCIADOS",
             "facturacion_validada": 31004870.0,
@@ -4045,6 +4045,12 @@
             "client_key": "SOLMARA",
             "facturacion": 117560675.44,
             "registros": 5
+          },
+          {
+            "client_name": "DAUMAS MOTOFLEX S.R.L.",
+            "client_key": "DAUMAS MOTOFLEX",
+            "facturacion": 105696235.07,
+            "registros": 3
           },
           {
             "client_name": "Drogueria Meta",
@@ -4111,24 +4117,18 @@
             "client_key": "DROGUERIA VARADERO",
             "facturacion": 45538250.0,
             "registros": 4
-          },
-          {
-            "client_name": "GRUPO LUMBRERA S.A.S",
-            "client_key": "GRUPO LUMBRERA",
-            "facturacion": 41482900.0,
-            "registros": 1
           }
         ]
       }
     },
-    "published_clients": 114,
+    "published_clients": 115,
     "valid_operations_all_dates": 478,
     "operation_states": {
       "OK": 281,
       "OK_FC_NETA": 174,
       "OK_TRANSFERENCIA_1_2": 23,
       "DUPLICADO": 14,
-      "REVISION": 4,
+      "REVISION": 5,
       "EXCLUIDO": 2,
       "NO_PROCESAR": 2,
       "VALIDADO_SIN_FC_NETA": 1
