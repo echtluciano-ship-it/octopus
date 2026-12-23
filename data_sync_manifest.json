@@ -1,14 +1,14 @@
 {
-  "database_sha256": "b09f55a6af4f05c6fefe96f4d81922ef4b6c81e6c1465cad8f956333412df447",
+  "database_sha256": "6c916d4814aed5296cce2ab603b2a4cc82acf8340c4d003d9b2dfe500011f1b1",
   "source_sha256": {
-    "data/FACTURACION OCTOPUS.xlsx": "1b533da9bae8dd1630634b75acd8cf4e133050032824aca94af5c747d51fec9a",
-    "data/billing_source.json": "e8fd8b5f381a33f8a7f63f7442b7f908d7851a2e3c9a7d8da6a793d6754f1b0d",
+    "data/FACTURACION OCTOPUS.xlsx": "e073f43615ac4950f3c5cf90cd9dd1ea71a2fff2f0ea8b9b9fd102ab55f32ee3",
+    "data/billing_source.json": "0da0f0464e8268e7b639a281ba8f27368caf8a6edfccceac7f6d4cc27adf99d3",
     "manual_rentability_operations.csv": "d924658df95a1d9c2091efd66f89223d2aa81f01329d85edf0ba17326f2a3f4f",
     "client_aliases.csv": "71c096d285b41e1d27001352b853324489030e4333a52584f2ca93c0a61e4e7a",
-    "source_documents.csv": "747ff7a45a1ab0c32c2dfb0f9e53d2304d30bcb5eed965baae07044b292253d2"
+    "source_documents.csv": "8482dad13b7b3fb50efeb0287b21cdf07547629bfef9f8996196832b2424e169"
   },
   "controls": {
-    "as_of": "2026-12-22",
+    "as_of": "2026-12-23",
     "months": {
       "2025-01": {
         "billing_total": 1734932092.47,
@@ -3829,12 +3829,12 @@
         ]
       },
       "2026-12": {
-        "billing_total": 2770272310.93,
-        "billing_records": 176,
-        "validated_net": 3355816893.0,
-        "profit": 201991804.0,
-        "profitability": 0.06019154514101792,
-        "valid_operations": 67,
+        "billing_total": 3020293262.5,
+        "billing_records": 192,
+        "validated_net": 3431565785.0,
+        "profit": 205737293.0,
+        "profitability": 0.05995434909023608,
+        "valid_operations": 70,
         "rentability_ranking": [
           {
             "client_name": "DGSAPIENS S.A.S",
@@ -3906,6 +3906,14 @@
             "facturacion_validada": 176136429.0,
             "ganancia_octopus": 13134860.0,
             "rentabilidad": 0.07457208071363818,
+            "operaciones": 3
+          },
+          {
+            "client_name": "SAENZ VALIENTE & ASOCIADOS",
+            "client_key": "SAENZ VALIENTE ASOCIADOS",
+            "facturacion_validada": 72988750.0,
+            "ganancia_octopus": 5278113.0,
+            "rentabilidad": 0.07231406209861109,
             "operaciones": 3
           },
           {
@@ -3987,14 +3995,6 @@
             "ganancia_octopus": 50115886.0,
             "rentabilidad": 0.06497734663172343,
             "operaciones": 8
-          },
-          {
-            "client_name": "SAENZ VALIENTE & ASOCIADOS",
-            "client_key": "SAENZ VALIENTE ASOCIADOS",
-            "facturacion_validada": 31004870.0,
-            "ganancia_octopus": 1937804.0,
-            "rentabilidad": 0.06249998790512587,
-            "operaciones": 1
           }
         ],
         "billing_ranking": [
@@ -4017,6 +4017,12 @@
             "registros": 7
           },
           {
+            "client_name": "PLUS NOA SA",
+            "client_key": "PLUS NOA",
+            "facturacion": 190000285.37,
+            "registros": 14
+          },
+          {
             "client_name": "Alimentos Viandas",
             "client_key": "ALIMENTOS VIANDAS",
             "facturacion": 179945864.26999998,
@@ -4027,6 +4033,12 @@
             "client_key": "TEYLEM",
             "facturacion": 164914522.36,
             "registros": 7
+          },
+          {
+            "client_name": "Centro Médico Amenabar",
+            "client_key": "CENTRO MEDICO AMENABAR",
+            "facturacion": 160020935.57,
+            "registros": 15
           },
           {
             "client_name": "PLUS VIDA SRL",
@@ -4063,12 +4075,6 @@
             "client_key": "PILAR",
             "facturacion": 100007581.97,
             "registros": 9
-          },
-          {
-            "client_name": "PLUS NOA SA",
-            "client_key": "PLUS NOA",
-            "facturacion": 100000269.37,
-            "registros": 13
           },
           {
             "client_name": "LOGISTICAL S. A.",
@@ -4111,12 +4117,6 @@
             "client_key": "FORAIN",
             "facturacion": 47000925.74,
             "registros": 3
-          },
-          {
-            "client_name": "DROGUERIA VARADERO S. A.",
-            "client_key": "DROGUERIA VARADERO",
-            "facturacion": 45538250.0,
-            "registros": 4
           }
         ]
       }

@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_successful_scan": "2026-12-23T01:53:53.117Z",
+  "last_successful_scan": "2026-12-23T21:00:38.158Z",
   "folders": {
     "pendientes/2026-07": "1osCORCkNaQC6YwtD5slDIHgDC5u823cn",
     "pendientes/2026-08": "1ZjwyNrRSLepLwt1oRlNAp4tnD_7zPxJY",
@@ -15247,23 +15247,78 @@
       "folder_period": "2026-12",
       "source_type": "pendientes",
       "url": "https://drive.google.com/file/d/1Z47d3_wa5SIaYlw5UoJw85Q4la3jBW2s/view?usp=drivesdk"
+    },
+    "1pjFjZ4ZwD60J3j5nW1toPY82MEejeA-Q": {
+      "drive_id": "1pjFjZ4ZwD60J3j5nW1toPY82MEejeA-Q",
+      "name": "PHOTO-2026-12-23-11-46-53.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 141489,
+      "modified_time": "2026-12-23T15:40:41.235Z",
+      "folder_id": "1VWboZBnCz9_TAslOuI4OzZS5WpfVhx9q",
+      "folder_period": "2026-12",
+      "source_type": "pagos",
+      "url": "https://drive.google.com/file/d/1pjFjZ4ZwD60J3j5nW1toPY82MEejeA-Q/view?usp=drivesdk"
+    },
+    "1oFphEcOwkcV7Df-0gttmuXMz1ZKMWrk-": {
+      "drive_id": "1oFphEcOwkcV7Df-0gttmuXMz1ZKMWrk-",
+      "name": "resbai ret distributidora espora 22 12 20 26 yani.pdf",
+      "mime_type": "application/pdf",
+      "size_bytes": 201740,
+      "modified_time": "2026-12-23T15:40:41.348Z",
+      "folder_id": "1VWboZBnCz9_TAslOuI4OzZS5WpfVhx9q",
+      "folder_period": "2026-12",
+      "source_type": "pagos",
+      "url": "https://drive.google.com/file/d/1oFphEcOwkcV7Df-0gttmuXMz1ZKMWrk-/view?usp=drivesdk"
+    },
+    "1AqLBItsx981Xr1ofHFW98HtMIGuSX3W5": {
+      "drive_id": "1AqLBItsx981Xr1ofHFW98HtMIGuSX3W5",
+      "name": "Espora.pdf",
+      "mime_type": "application/pdf",
+      "size_bytes": 84206,
+      "modified_time": "2026-12-23T15:40:41.325Z",
+      "folder_id": "1VWboZBnCz9_TAslOuI4OzZS5WpfVhx9q",
+      "folder_period": "2026-12",
+      "source_type": "pagos",
+      "url": "https://drive.google.com/file/d/1AqLBItsx981Xr1ofHFW98HtMIGuSX3W5/view?usp=drivesdk"
+    },
+    "1TRs3aQSvWCl2ENE7_bkIpf93IIvv4ZpH": {
+      "drive_id": "1TRs3aQSvWCl2ENE7_bkIpf93IIvv4ZpH",
+      "name": "Pagos efectuados_20261223_115048.pdf",
+      "mime_type": "application/pdf",
+      "size_bytes": 84329,
+      "modified_time": "2026-12-23T15:40:41.307Z",
+      "folder_id": "1VWboZBnCz9_TAslOuI4OzZS5WpfVhx9q",
+      "folder_period": "2026-12",
+      "source_type": "pagos",
+      "url": "https://drive.google.com/file/d/1TRs3aQSvWCl2ENE7_bkIpf93IIvv4ZpH/view?usp=drivesdk"
+    },
+    "1_vBqG8E6f5edz8MXi4vrDen6hAviQVoh": {
+      "drive_id": "1_vBqG8E6f5edz8MXi4vrDen6hAviQVoh",
+      "name": "30716524864_LRCNCL6464_1.pdf.pdf",
+      "mime_type": "application/pdf",
+      "size_bytes": 11745,
+      "modified_time": "2026-12-23T15:40:41.135Z",
+      "folder_id": "1VWboZBnCz9_TAslOuI4OzZS5WpfVhx9q",
+      "folder_period": "2026-12",
+      "source_type": "pagos",
+      "url": "https://drive.google.com/file/d/1_vBqG8E6f5edz8MXi4vrDen6hAviQVoh/view?usp=drivesdk"
     }
   },
   "official_sources": {
     "facturacion_historica": {
       "drive_id": "13LybCGEaAD6e6cn9VTdoXD3N_-kbBjeV",
       "name": "FACTURACION OCTOPUS.xlsx",
-      "modified_time": "2026-12-22T23:50:33.725Z",
-      "checked_on": "2026-12-22",
-      "sha256": "1b533da9bae8dd1630634b75acd8cf4e133050032824aca94af5c747d51fec9a",
+      "modified_time": "2026-12-23T19:24:26.138Z",
+      "checked_on": "2026-12-23",
+      "sha256": "e073f43615ac4950f3c5cf90cd9dd1ea71a2fff2f0ea8b9b9fd102ab55f32ee3",
       "url": "https://docs.google.com/spreadsheets/d/13LybCGEaAD6e6cn9VTdoXD3N_-kbBjeV/edit",
-      "verification": "Authenticated official Drive XLSX;all5586 nonempty worksheet rows unchanged. Evidence outputs/2026-12-22-daily/billing-diff.json.",
-      "size_bytes": 577383
+      "verification": "Authenticated official XLSX;16 new invoices Amenabar and Plus NOA,12 formula-only placeholders,no removed rows. Evidence outputs/2026-12-23-daily/billing-diff.json.",
+      "size_bytes": 574708
     }
   },
   "source_baseline": {
     "manual_legacy_sha256": "80af8347623eb486930bb5c480154497d47eabb7fb8c44881ef973a460a39c06",
-    "recorded_at": "2026-12-23T02:00:48+00:00"
+    "recorded_at": "2026-12-23T21:03:22+00:00"
   },
   "last_database_refresh": {
     "mode": "incremental",
