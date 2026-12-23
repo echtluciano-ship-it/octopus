@@ -1,9 +1,9 @@
 {
   "drive_id": "13LybCGEaAD6e6cn9VTdoXD3N_-kbBjeV",
   "name": "FACTURACION OCTOPUS.xlsx",
-  "modified_time": "2026-12-22T15:24:48.433Z",
+  "modified_time": "2026-12-22T23:50:33.725Z",
   "checked_on": "2026-12-22",
-  "sha256": "bbd742675a82e7c0c970629e3b9880abc270d61fcc88ae4ec83d435b8237227b",
+  "sha256": "1b533da9bae8dd1630634b75acd8cf4e133050032824aca94af5c747d51fec9a",
   "url": "https://docs.google.com/spreadsheets/d/13LybCGEaAD6e6cn9VTdoXD3N_-kbBjeV/edit",
-  "verification": "Authenticated official Drive XLSX. Three Daumas Motoflex invoices41,42,39 replace blank placeholders,net105696235.07;prior business rows unchanged. Evidence outputs/2026-12-22-1445/billing-diff.json."
+  "verification": "Authenticated official Drive XLSX;all5586 nonempty worksheet rows unchanged. Evidence outputs/2026-12-22-daily/billing-diff.json."
 }
