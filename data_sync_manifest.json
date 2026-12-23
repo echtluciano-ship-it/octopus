@@ -1,11 +1,11 @@
 {
-  "database_sha256": "2108a3d3ce8428cda7dbf4e1a107336a34458dc0949c361688b553d187692f5e",
+  "database_sha256": "b09f55a6af4f05c6fefe96f4d81922ef4b6c81e6c1465cad8f956333412df447",
   "source_sha256": {
     "data/FACTURACION OCTOPUS.xlsx": "1b533da9bae8dd1630634b75acd8cf4e133050032824aca94af5c747d51fec9a",
     "data/billing_source.json": "e8fd8b5f381a33f8a7f63f7442b7f908d7851a2e3c9a7d8da6a793d6754f1b0d",
-    "manual_rentability_operations.csv": "825c6446a45e69fed624bea6ad9c0dbc4f238270ca2f4d144ef29597c0704bc9",
-    "client_aliases.csv": "9a6190a80d579e2b26179f580a1cb23183f65418c3a35aa2b3d2d765e09b7e9b",
-    "source_documents.csv": "d93723dd785ddd819f5d8f5a1e99b0ff5b8a9b8fd24f397c013b93726bc12f96"
+    "manual_rentability_operations.csv": "d924658df95a1d9c2091efd66f89223d2aa81f01329d85edf0ba17326f2a3f4f",
+    "client_aliases.csv": "71c096d285b41e1d27001352b853324489030e4333a52584f2ca93c0a61e4e7a",
+    "source_documents.csv": "747ff7a45a1ab0c32c2dfb0f9e53d2304d30bcb5eed965baae07044b292253d2"
   },
   "controls": {
     "as_of": "2026-12-22",
@@ -3831,10 +3831,10 @@
       "2026-12": {
         "billing_total": 2770272310.93,
         "billing_records": 176,
-        "validated_net": 3296312761.0,
-        "profit": 199088306.0,
-        "profitability": 0.06039727429857194,
-        "valid_operations": 66,
+        "validated_net": 3355816893.0,
+        "profit": 201991804.0,
+        "profitability": 0.06019154514101792,
+        "valid_operations": 67,
         "rentability_ranking": [
           {
             "client_name": "DGSAPIENS S.A.S",
@@ -4121,14 +4121,14 @@
         ]
       }
     },
-    "published_clients": 115,
-    "valid_operations_all_dates": 478,
+    "published_clients": 116,
+    "valid_operations_all_dates": 479,
     "operation_states": {
       "OK": 281,
-      "OK_FC_NETA": 174,
+      "OK_FC_NETA": 175,
       "OK_TRANSFERENCIA_1_2": 23,
       "DUPLICADO": 14,
-      "REVISION": 6,
+      "REVISION": 5,
       "EXCLUIDO": 2,
       "NO_PROCESAR": 2,
       "VALIDADO_SIN_FC_NETA": 1

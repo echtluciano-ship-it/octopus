@@ -1,4 +1,4 @@
-﻿grupo,alias_name,alias_key,official_name,official_key,decision,source_sheet
+grupo,alias_name,alias_key,official_name,official_key,decision,source_sheet
 1,ACMED S A,ACMED,ACMED,ACMED,unificar,A-F
 manual-acmed,ACMED S,ACMED S,ACMED,ACMED,unificar,Revision manual
 2,ACTIVASALUD S.R.L.,ACTIVASALUD,ACTIVASALUD S.R.L,ACTIVASALUD,unificar,A-F
@@ -153,3 +153,4 @@ manual-2026-12-14,LANIADO LAZARO,LANIADO LAZARO,LANIADO LAZARO DANIEL,LANIADO LA
 manual-2026-12-14,LANIADO LAZARO DANIEL,LANIADO LAZARO DANIEL,LANIADO LAZARO DANIEL,LANIADO LAZARO DANIEL,unificar,Luciano confirmo en chat 2026-12-14: todo si
 manual-2026-12-14,BASIC A,BASIC A,BASICS S.A.,BASICS,unificar,Luciano confirmo en chat 2026-12-14: todo si
 manual-2026-12-14,BASICS S.A.,BASICS,BASICS S.A.,BASICS,unificar,Luciano confirmo en chat 2026-12-14: todo si
+manual-2026-12-22,ASOC MUTUAL DE CONDUCTORES,ASOC MUTUAL DE CONDUCTORES,MUTUAL ASOCIACION DE CONDUCTORES,MUTUAL ASOCIACION DE CONDUCTORES,unificar,"Luciano confirmo en chat 2026-12-22: Si, son ese cliente y proveedor"

@@ -1,0 +1,36 @@
+{
+  "confirmed_at": "2026-12-22T23:00:24.087777-03:00",
+  "confirmed_by": "Luciano",
+  "user_statement": "Sí, son ese cliente y proveedor",
+  "drive_id": "1Z47d3_wa5SIaYlw5UoJw85Q4la3jBW2s",
+  "source_url": "https://drive.google.com/file/d/1Z47d3_wa5SIaYlw5UoJw85Q4la3jBW2s/view",
+  "alias_mapping": {
+    "ASOC MUTUAL DE CONDUCTORES": "MUTUAL ASOCIACION DE CONDUCTORES"
+  },
+  "channel_confirmation": {
+    "visible": "REAL",
+    "canonical": "REAL COLOR SRL",
+    "scope": "this document"
+  },
+  "status": "OK_FC_NETA",
+  "economic_date": "2026-12-14",
+  "net_billing_amount": 59504132,
+  "octopus_profit": 2903498,
+  "previous_manual_record": {
+    "received_date": "2026-12-14",
+    "reference": "ECHEQ14-12 ASOC MUTUAL DE CONDUCTORES A REAL",
+    "client_name": "ASOC MUTUAL DE CONDUCTORES",
+    "channel": "REAL",
+    "check_amount": "68404480",
+    "net_billing_amount": "59504132",
+    "billed_amount": "59504132",
+    "octopus_profit": "2903498",
+    "status": "REVISION",
+    "operation_type": "NORMAL",
+    "source_path": "Drive pendientes 2026-12/PHOTO-2026-12-22-17-32-24.jpg#drive_id_1Z47d3_wa5SIaYlw5UoJw85Q4la3jBW2s",
+    "note": "REVISION identidad/alias: cuadro ASOC MUTUAL DE CONDUCTORES A REAL, ECHEQ14-12 68404480,FCneta59504132,ganancia2903498,neto devolver63495692,devuelve proveedor66399191,costo10.50%6247934,1.20%820854,retenciones2160000. Historica cliente MUTUAL ASOCIACION DE CONDUCTORES canal REAL COLOR SRL factura0021-00040181 noviembre net59504132.68 total72000000.54; candidato de cruce, no unificar alias nuevo sin confirmacion. Diferencia aritmetica proveedor menos neto2903499 versus ganancia explicita2903498 (1 peso), valor primario conservado. Fecha visible14Dic2026. Percepciones/intermediario ausentes no cero. Pendiente confirmar cliente/canal.",
+    "net_to_return": "63495692"
+  },
+  "rounding": "Preserve explicit profit; provider return less net differs by 1 peso, authorized tolerance.",
+  "billing": "Existing invoice0021-00040181 in November; no new billing row."
+}
