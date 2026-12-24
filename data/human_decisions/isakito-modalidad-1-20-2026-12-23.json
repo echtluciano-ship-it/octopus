@@ -1,0 +1,48 @@
+{
+  "confirmed_at": "2026-12-23T23:49:09.086687-03:00",
+  "confirmed_by": "Luciano",
+  "user_statement": "Sí, costos ya pagados; aplicar 1,20%",
+  "drive_ids": [
+    "1VI9XQia1muGsw8vmwdYwIsNGXAPFDyLY",
+    "1xZlkpJxqIUZfwo9s9xVGpyk0pUtEgOBy"
+  ],
+  "status": "OK_TRANSFERENCIA_1_2",
+  "operation_type": "TRANSFERENCIA_1_2",
+  "denominator": "Visible ECHEQ amount per document; not historical net billing",
+  "economic_dates_preserved": [
+    "2026-12-29",
+    "2026-12-30"
+  ],
+  "previous_manual_records": [
+    {
+      "received_date": "2026-12-30",
+      "reference": "ECHEQ 2026-12-30",
+      "client_name": "Isakito",
+      "channel": "HYF",
+      "check_amount": "27278795",
+      "net_billing_amount": "",
+      "billed_amount": "",
+      "octopus_profit": "327346",
+      "status": "REVISION",
+      "operation_type": "NORMAL",
+      "source_path": "Drive pendientes 2026-12/PHOTO-2026-12-23-21-18-59.jpg#drive_id_1xZlkpJxqIUZfwo9s9xVGpyk0pUtEgOBy",
+      "note": "Modalidad pendiente de confirmacion humana:cuadro sin facturado,1.20%327346,ret1044773,devolver27996222=ECHEQ+ret-ganancia. OP23912 y cheque4243 aceptado por27278795.37 del30Dic coinciden;Historica agosto FC60546/60547 net23247041. No inferir costos previamente pagados ni sustituir denominador hasta respuesta;consulta enviada a Luciano. Inspeccion visual completa,identidad unica,fecha economica futura al corte23Dic. Importes faltantes no convertidos en cero.",
+      "net_to_return": "27996222"
+    },
+    {
+      "received_date": "2026-12-29",
+      "reference": "ECHEQ 2026-12-29",
+      "client_name": "Isakito",
+      "channel": "Espora",
+      "check_amount": "33937809",
+      "net_billing_amount": "",
+      "billed_amount": "",
+      "octopus_profit": "407254",
+      "status": "REVISION",
+      "operation_type": "NORMAL",
+      "source_path": "Drive pendientes 2026-12/PHOTO-2026-12-23-21-17-17.jpg#drive_id_1VI9XQia1muGsw8vmwdYwIsNGXAPFDyLY",
+      "note": "Modalidad pendiente de confirmacion humana:cuadro sin facturado,1.20%407254,ret1284127,devolver34814682=ECHEQ+ret-ganancia. OP23810 por33937809.94 del29Dic coincide;Historica junio FC64410/64417 net28635721.47. No inferir costos previamente pagados ni sustituir denominador hasta respuesta;consulta enviada a Luciano. Inspeccion visual completa,identidad unica,fecha economica futura al corte23Dic. Importes faltantes no convertidos en cero.",
+      "net_to_return": "34814682"
+    }
+  ]
+}
