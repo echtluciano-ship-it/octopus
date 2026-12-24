@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_successful_scan": "2026-12-24T03:06:08.791Z",
+  "last_successful_scan": "2026-12-24T16:09:05.653Z",
   "folders": {
     "pendientes/2026-07": "1osCORCkNaQC6YwtD5slDIHgDC5u823cn",
     "pendientes/2026-08": "1ZjwyNrRSLepLwt1oRlNAp4tnD_7zPxJY",
@@ -15555,6 +15555,83 @@
       "folder_period": "2026-12",
       "source_type": "pendientes",
       "url": "https://drive.google.com/file/d/1fcyzAvywnhoMTwSVLN8OWnFu23Q0HM2t/view?usp=drivesdk"
+    },
+    "1xaXhftP2xYBngXQfW8QCc-L9Ckyn3KBV": {
+      "drive_id": "1xaXhftP2xYBngXQfW8QCc-L9Ckyn3KBV",
+      "name": "PHOTO-2026-12-23-23-50-03.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 17681,
+      "modified_time": "2026-12-24T16:07:35.979Z",
+      "folder_id": "1EXyIDWP2nxFIxnp4HSldvv8o774zKtSY",
+      "folder_period": "2026-12",
+      "source_type": "pendientes",
+      "url": "https://drive.google.com/file/d/1xaXhftP2xYBngXQfW8QCc-L9Ckyn3KBV/view?usp=drivesdk"
+    },
+    "1A0LsuAIoP_rAiCJFE8ZPs2PUpvFFSnf-": {
+      "drive_id": "1A0LsuAIoP_rAiCJFE8ZPs2PUpvFFSnf-",
+      "name": "PHOTO-2026-12-23-23-55-54.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 17497,
+      "modified_time": "2026-12-24T16:07:35.873Z",
+      "folder_id": "1EXyIDWP2nxFIxnp4HSldvv8o774zKtSY",
+      "folder_period": "2026-12",
+      "source_type": "pendientes",
+      "url": "https://drive.google.com/file/d/1A0LsuAIoP_rAiCJFE8ZPs2PUpvFFSnf-/view?usp=drivesdk"
+    },
+    "1E9wgS5EZxONYpgcSdhXxaZdvhxO-w8WY": {
+      "drive_id": "1E9wgS5EZxONYpgcSdhXxaZdvhxO-w8WY",
+      "name": "PHOTO-2026-12-24-00-00-51.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 18343,
+      "modified_time": "2026-12-24T16:07:35.630Z",
+      "folder_id": "1EXyIDWP2nxFIxnp4HSldvv8o774zKtSY",
+      "folder_period": "2026-12",
+      "source_type": "pendientes",
+      "url": "https://drive.google.com/file/d/1E9wgS5EZxONYpgcSdhXxaZdvhxO-w8WY/view?usp=drivesdk"
+    },
+    "18izGhQpUJGHmOX11ggxnOZ3geZBze55z": {
+      "drive_id": "18izGhQpUJGHmOX11ggxnOZ3geZBze55z",
+      "name": "Cheque492_HYF DISTRIBUCIONES S.A._33711676789.pdf",
+      "mime_type": "application/pdf",
+      "size_bytes": 4997,
+      "modified_time": "2026-12-24T16:07:58.239Z",
+      "folder_id": "1VWboZBnCz9_TAslOuI4OzZS5WpfVhx9q",
+      "folder_period": "2026-12",
+      "source_type": "pagos",
+      "url": "https://drive.google.com/file/d/18izGhQpUJGHmOX11ggxnOZ3geZBze55z/view?usp=drivesdk"
+    },
+    "1tfxgTZtYreSHeg_G5W1qNjo5EXn5cvF1": {
+      "drive_id": "1tfxgTZtYreSHeg_G5W1qNjo5EXn5cvF1",
+      "name": "OP 00012-00008369.pdf",
+      "mime_type": "application/pdf",
+      "size_bytes": 61353,
+      "modified_time": "2026-12-24T16:07:58.130Z",
+      "folder_id": "1VWboZBnCz9_TAslOuI4OzZS5WpfVhx9q",
+      "folder_period": "2026-12",
+      "source_type": "pagos",
+      "url": "https://drive.google.com/file/d/1tfxgTZtYreSHeg_G5W1qNjo5EXn5cvF1/view?usp=drivesdk"
+    },
+    "1o4my1Nl6J89mqK2Ky9q5l_2oylVro1Rf": {
+      "drive_id": "1o4my1Nl6J89mqK2Ky9q5l_2oylVro1Rf",
+      "name": "OP 00012-00008366.pdf",
+      "mime_type": "application/pdf",
+      "size_bytes": 61377,
+      "modified_time": "2026-12-24T16:07:58.096Z",
+      "folder_id": "1VWboZBnCz9_TAslOuI4OzZS5WpfVhx9q",
+      "folder_period": "2026-12",
+      "source_type": "pagos",
+      "url": "https://drive.google.com/file/d/1o4my1Nl6J89mqK2Ky9q5l_2oylVro1Rf/view?usp=drivesdk"
+    },
+    "1wTQdINg4AT2sogosfIjt9a1Qisul914E": {
+      "drive_id": "1wTQdINg4AT2sogosfIjt9a1Qisul914E",
+      "name": "Cheque489_DISTRIBUIDORA ESPORA SRL_30708609982.pdf",
+      "mime_type": "application/pdf",
+      "size_bytes": 4973,
+      "modified_time": "2026-12-24T16:07:57.915Z",
+      "folder_id": "1VWboZBnCz9_TAslOuI4OzZS5WpfVhx9q",
+      "folder_period": "2026-12",
+      "source_type": "pagos",
+      "url": "https://drive.google.com/file/d/1wTQdINg4AT2sogosfIjt9a1Qisul914E/view?usp=drivesdk"
     }
   },
   "official_sources": {
@@ -15571,13 +15648,13 @@
   },
   "source_baseline": {
     "manual_legacy_sha256": "80af8347623eb486930bb5c480154497d47eabb7fb8c44881ef973a460a39c06",
-    "recorded_at": "2026-12-24T03:08:30+00:00"
+    "recorded_at": "2026-12-24T16:11:14+00:00"
   },
   "last_database_refresh": {
     "mode": "incremental",
-    "at": "2026-12-24T02:49:21+00:00",
+    "at": "2026-12-24T16:11:14+00:00",
     "new_operations": 0,
-    "updated_operations": 2
+    "updated_operations": 0
   },
   "last_closure_inventory": {
     "period": "2026-10",
