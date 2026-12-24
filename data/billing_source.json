@@ -1,9 +1,9 @@
 {
   "drive_id": "13LybCGEaAD6e6cn9VTdoXD3N_-kbBjeV",
   "name": "FACTURACION OCTOPUS.xlsx",
-  "modified_time": "2026-12-23T19:24:26.138Z",
+  "modified_time": "2026-12-24T02:37:22.148Z",
   "checked_on": "2026-12-23",
-  "sha256": "e073f43615ac4950f3c5cf90cd9dd1ea71a2fff2f0ea8b9b9fd102ab55f32ee3",
+  "sha256": "b2cead7168457bac1c24055871751a61c8d7b08096c91e001732ab5da8369d3d",
   "url": "https://docs.google.com/spreadsheets/d/13LybCGEaAD6e6cn9VTdoXD3N_-kbBjeV/edit",
-  "verification": "Authenticated official XLSX;16 new invoices Amenabar and Plus NOA,12 formula-only placeholders,no removed rows. Evidence outputs/2026-12-23-daily/billing-diff.json."
+  "verification": "Authenticated official XLSX;all5614 nonempty rows economically unchanged. Evidence outputs/2026-12-23-2339/billing-diff.json."
 }

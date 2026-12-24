@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_successful_scan": "2026-12-23T21:00:38.158Z",
+  "last_successful_scan": "2026-12-24T02:39:32.178Z",
   "folders": {
     "pendientes/2026-07": "1osCORCkNaQC6YwtD5slDIHgDC5u823cn",
     "pendientes/2026-08": "1ZjwyNrRSLepLwt1oRlNAp4tnD_7zPxJY",
@@ -15302,23 +15302,243 @@
       "folder_period": "2026-12",
       "source_type": "pagos",
       "url": "https://drive.google.com/file/d/1_vBqG8E6f5edz8MXi4vrDen6hAviQVoh/view?usp=drivesdk"
+    },
+    "1w7Hhz4VR2tMG_TV3z-6vHSEKepQeTslF": {
+      "drive_id": "1w7Hhz4VR2tMG_TV3z-6vHSEKepQeTslF",
+      "name": "1c6f9669-d0d4-46c0-904b-3ce95567cbb7.JPG",
+      "mime_type": "image/jpeg",
+      "size_bytes": 240906,
+      "modified_time": "2026-12-24T02:37:22.571Z",
+      "folder_id": "1EXyIDWP2nxFIxnp4HSldvv8o774zKtSY",
+      "folder_period": "2026-12",
+      "source_type": "pendientes",
+      "url": "https://drive.google.com/file/d/1w7Hhz4VR2tMG_TV3z-6vHSEKepQeTslF/view?usp=drivesdk"
+    },
+    "1qWGPKGf6TN7lNVhM2kY4mKuCHtHTDSne": {
+      "drive_id": "1qWGPKGf6TN7lNVhM2kY4mKuCHtHTDSne",
+      "name": "3f386b36-61b6-4299-9b29-c47f94dc3ace.JPG",
+      "mime_type": "image/jpeg",
+      "size_bytes": 160605,
+      "modified_time": "2026-12-24T02:37:21.892Z",
+      "folder_id": "1EXyIDWP2nxFIxnp4HSldvv8o774zKtSY",
+      "folder_period": "2026-12",
+      "source_type": "pendientes",
+      "url": "https://drive.google.com/file/d/1qWGPKGf6TN7lNVhM2kY4mKuCHtHTDSne/view?usp=drivesdk"
+    },
+    "1NshQR1KCC9lJX5LdrN3-W1kNNNPaYm0P": {
+      "drive_id": "1NshQR1KCC9lJX5LdrN3-W1kNNNPaYm0P",
+      "name": "PHOTO-2026-12-23-21-09-50.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 114143,
+      "modified_time": "2026-12-24T02:36:58.373Z",
+      "folder_id": "1EXyIDWP2nxFIxnp4HSldvv8o774zKtSY",
+      "folder_period": "2026-12",
+      "source_type": "pendientes",
+      "url": "https://drive.google.com/file/d/1NshQR1KCC9lJX5LdrN3-W1kNNNPaYm0P/view?usp=drivesdk"
+    },
+    "1xZlkpJxqIUZfwo9s9xVGpyk0pUtEgOBy": {
+      "drive_id": "1xZlkpJxqIUZfwo9s9xVGpyk0pUtEgOBy",
+      "name": "PHOTO-2026-12-23-21-18-59.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 363452,
+      "modified_time": "2026-12-24T02:36:56.829Z",
+      "folder_id": "1EXyIDWP2nxFIxnp4HSldvv8o774zKtSY",
+      "folder_period": "2026-12",
+      "source_type": "pendientes",
+      "url": "https://drive.google.com/file/d/1xZlkpJxqIUZfwo9s9xVGpyk0pUtEgOBy/view?usp=drivesdk"
+    },
+    "1VI9XQia1muGsw8vmwdYwIsNGXAPFDyLY": {
+      "drive_id": "1VI9XQia1muGsw8vmwdYwIsNGXAPFDyLY",
+      "name": "PHOTO-2026-12-23-21-17-17.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 231608,
+      "modified_time": "2026-12-24T02:36:56.808Z",
+      "folder_id": "1EXyIDWP2nxFIxnp4HSldvv8o774zKtSY",
+      "folder_period": "2026-12",
+      "source_type": "pendientes",
+      "url": "https://drive.google.com/file/d/1VI9XQia1muGsw8vmwdYwIsNGXAPFDyLY/view?usp=drivesdk"
+    },
+    "1hcXwWuCu0xXM_jpcIMJjUI89MdVw3oHQ": {
+      "drive_id": "1hcXwWuCu0xXM_jpcIMJjUI89MdVw3oHQ",
+      "name": "MINUTA_DE_RETENCIÓN_I.B._100082293.pdf",
+      "mime_type": "application/pdf",
+      "size_bytes": 35238,
+      "modified_time": "2026-12-24T02:38:45.605Z",
+      "folder_id": "1VWboZBnCz9_TAslOuI4OzZS5WpfVhx9q",
+      "folder_period": "2026-12",
+      "source_type": "pagos",
+      "url": "https://drive.google.com/file/d/1hcXwWuCu0xXM_jpcIMJjUI89MdVw3oHQ/view?usp=drivesdk"
+    },
+    "1wIvUOpN7qFd3GHhik_q1gkBW1c8Rjw8p": {
+      "drive_id": "1wIvUOpN7qFd3GHhik_q1gkBW1c8Rjw8p",
+      "name": "MINUTA_DE_PAGO_100192802.pdf",
+      "mime_type": "application/pdf",
+      "size_bytes": 34761,
+      "modified_time": "2026-12-24T02:38:45.589Z",
+      "folder_id": "1VWboZBnCz9_TAslOuI4OzZS5WpfVhx9q",
+      "folder_period": "2026-12",
+      "source_type": "pagos",
+      "url": "https://drive.google.com/file/d/1wIvUOpN7qFd3GHhik_q1gkBW1c8Rjw8p/view?usp=drivesdk"
+    },
+    "1YFGVR-tmcxR5TAh_-JrM0kNKD3lA1k9U": {
+      "drive_id": "1YFGVR-tmcxR5TAh_-JrM0kNKD3lA1k9U",
+      "name": "MINUTA_DE_RETENCIÓN_I.B._100082292.pdf",
+      "mime_type": "application/pdf",
+      "size_bytes": 35279,
+      "modified_time": "2026-12-24T02:38:45.526Z",
+      "folder_id": "1VWboZBnCz9_TAslOuI4OzZS5WpfVhx9q",
+      "folder_period": "2026-12",
+      "source_type": "pagos",
+      "url": "https://drive.google.com/file/d/1YFGVR-tmcxR5TAh_-JrM0kNKD3lA1k9U/view?usp=drivesdk"
+    },
+    "1fP-WUdSGiyhV76wUu43QdLlbdTj3HTEQ": {
+      "drive_id": "1fP-WUdSGiyhV76wUu43QdLlbdTj3HTEQ",
+      "name": "MINUTA_DE_RETENCIÓN_GANANCIAS_50863.pdf",
+      "mime_type": "application/pdf",
+      "size_bytes": 35095,
+      "modified_time": "2026-12-24T02:38:45.481Z",
+      "folder_id": "1VWboZBnCz9_TAslOuI4OzZS5WpfVhx9q",
+      "folder_period": "2026-12",
+      "source_type": "pagos",
+      "url": "https://drive.google.com/file/d/1fP-WUdSGiyhV76wUu43QdLlbdTj3HTEQ/view?usp=drivesdk"
+    },
+    "1QItZCyhfxZQMzy7sPIEe50Xk938S1ANY": {
+      "drive_id": "1QItZCyhfxZQMzy7sPIEe50Xk938S1ANY",
+      "name": "MINUTA_DE_RETENCIÓN_GANANCIAS_50864.pdf",
+      "mime_type": "application/pdf",
+      "size_bytes": 35058,
+      "modified_time": "2026-12-24T02:38:45.382Z",
+      "folder_id": "1VWboZBnCz9_TAslOuI4OzZS5WpfVhx9q",
+      "folder_period": "2026-12",
+      "source_type": "pagos",
+      "url": "https://drive.google.com/file/d/1QItZCyhfxZQMzy7sPIEe50Xk938S1ANY/view?usp=drivesdk"
+    },
+    "1zbCADoz27oor7xdY-l5t3pAk7LsHXo8g": {
+      "drive_id": "1zbCADoz27oor7xdY-l5t3pAk7LsHXo8g",
+      "name": "Pagos efectuados_20261223_115048.pdf",
+      "mime_type": "application/pdf",
+      "size_bytes": 84329,
+      "modified_time": "2026-12-24T02:38:43.235Z",
+      "folder_id": "1VWboZBnCz9_TAslOuI4OzZS5WpfVhx9q",
+      "folder_period": "2026-12",
+      "source_type": "pagos",
+      "url": "https://drive.google.com/file/d/1zbCADoz27oor7xdY-l5t3pAk7LsHXo8g/view?usp=drivesdk"
+    },
+    "1CLW05zaMfROS6UsufKPEFDHIp7DeKQpc": {
+      "drive_id": "1CLW05zaMfROS6UsufKPEFDHIp7DeKQpc",
+      "name": "Espora.pdf",
+      "mime_type": "application/pdf",
+      "size_bytes": 84206,
+      "modified_time": "2026-12-24T02:38:43.201Z",
+      "folder_id": "1VWboZBnCz9_TAslOuI4OzZS5WpfVhx9q",
+      "folder_period": "2026-12",
+      "source_type": "pagos",
+      "url": "https://drive.google.com/file/d/1CLW05zaMfROS6UsufKPEFDHIp7DeKQpc/view?usp=drivesdk"
+    },
+    "1SeK9n-dHIcUDkHBBkytejL3Zok9rJyu1": {
+      "drive_id": "1SeK9n-dHIcUDkHBBkytejL3Zok9rJyu1",
+      "name": "MINUTA_DE_PAGO_100192801.pdf",
+      "mime_type": "application/pdf",
+      "size_bytes": 34693,
+      "modified_time": "2026-12-24T02:38:43.162Z",
+      "folder_id": "1VWboZBnCz9_TAslOuI4OzZS5WpfVhx9q",
+      "folder_period": "2026-12",
+      "source_type": "pagos",
+      "url": "https://drive.google.com/file/d/1SeK9n-dHIcUDkHBBkytejL3Zok9rJyu1/view?usp=drivesdk"
+    },
+    "1yIsM2sCSjG4hD0YnyM2T2cpsbCjPGgXE": {
+      "drive_id": "1yIsM2sCSjG4hD0YnyM2T2cpsbCjPGgXE",
+      "name": "MINUTA_DE_RETENCIÓN_GANANCIAS_50864.pdf",
+      "mime_type": "application/pdf",
+      "size_bytes": 35058,
+      "modified_time": "2026-12-24T02:38:43.109Z",
+      "folder_id": "1VWboZBnCz9_TAslOuI4OzZS5WpfVhx9q",
+      "folder_period": "2026-12",
+      "source_type": "pagos",
+      "url": "https://drive.google.com/file/d/1yIsM2sCSjG4hD0YnyM2T2cpsbCjPGgXE/view?usp=drivesdk"
+    },
+    "12J7-oub9ouae_qjaBOu9klenRCnxmTJ-": {
+      "drive_id": "12J7-oub9ouae_qjaBOu9klenRCnxmTJ-",
+      "name": "MINUTA_DE_RETENCIÓN_I.B._100082292.pdf",
+      "mime_type": "application/pdf",
+      "size_bytes": 35279,
+      "modified_time": "2026-12-24T02:38:43.089Z",
+      "folder_id": "1VWboZBnCz9_TAslOuI4OzZS5WpfVhx9q",
+      "folder_period": "2026-12",
+      "source_type": "pagos",
+      "url": "https://drive.google.com/file/d/12J7-oub9ouae_qjaBOu9klenRCnxmTJ-/view?usp=drivesdk"
+    },
+    "1shaZr2DB_IoAvW4eXwaYmrYPCB0N3-yo": {
+      "drive_id": "1shaZr2DB_IoAvW4eXwaYmrYPCB0N3-yo",
+      "name": "MINUTA_DE_PAGO_100192802.pdf",
+      "mime_type": "application/pdf",
+      "size_bytes": 34761,
+      "modified_time": "2026-12-24T02:38:43.087Z",
+      "folder_id": "1VWboZBnCz9_TAslOuI4OzZS5WpfVhx9q",
+      "folder_period": "2026-12",
+      "source_type": "pagos",
+      "url": "https://drive.google.com/file/d/1shaZr2DB_IoAvW4eXwaYmrYPCB0N3-yo/view?usp=drivesdk"
+    },
+    "1mpa_g9A6R9RY5g6_GAB8l3gyG6eKp61C": {
+      "drive_id": "1mpa_g9A6R9RY5g6_GAB8l3gyG6eKp61C",
+      "name": "ListadoChequesEmitidos - 2026-12-23T130958.868.pdf",
+      "mime_type": "application/pdf",
+      "size_bytes": 4689,
+      "modified_time": "2026-12-24T02:38:43.028Z",
+      "folder_id": "1VWboZBnCz9_TAslOuI4OzZS5WpfVhx9q",
+      "folder_period": "2026-12",
+      "source_type": "pagos",
+      "url": "https://drive.google.com/file/d/1mpa_g9A6R9RY5g6_GAB8l3gyG6eKp61C/view?usp=drivesdk"
+    },
+    "1RN5A11SlIUobzleAcXbnLKfEI_RVCpsx": {
+      "drive_id": "1RN5A11SlIUobzleAcXbnLKfEI_RVCpsx",
+      "name": "MINUTA_DE_PAGO_100192801.pdf",
+      "mime_type": "application/pdf",
+      "size_bytes": 34693,
+      "modified_time": "2026-12-24T02:38:43.026Z",
+      "folder_id": "1VWboZBnCz9_TAslOuI4OzZS5WpfVhx9q",
+      "folder_period": "2026-12",
+      "source_type": "pagos",
+      "url": "https://drive.google.com/file/d/1RN5A11SlIUobzleAcXbnLKfEI_RVCpsx/view?usp=drivesdk"
+    },
+    "1HVyrMnodl1a-LLF_AEmrg3sDuCUpwIAw": {
+      "drive_id": "1HVyrMnodl1a-LLF_AEmrg3sDuCUpwIAw",
+      "name": "MINUTA_DE_RETENCIÓN_I.B._100082293.pdf",
+      "mime_type": "application/pdf",
+      "size_bytes": 35238,
+      "modified_time": "2026-12-24T02:38:43.010Z",
+      "folder_id": "1VWboZBnCz9_TAslOuI4OzZS5WpfVhx9q",
+      "folder_period": "2026-12",
+      "source_type": "pagos",
+      "url": "https://drive.google.com/file/d/1HVyrMnodl1a-LLF_AEmrg3sDuCUpwIAw/view?usp=drivesdk"
+    },
+    "1mmObQmD5eAo2mHBzEB4WSZDbXOhEvfeD": {
+      "drive_id": "1mmObQmD5eAo2mHBzEB4WSZDbXOhEvfeD",
+      "name": "MINUTA_DE_RETENCIÓN_GANANCIAS_50863.pdf",
+      "mime_type": "application/pdf",
+      "size_bytes": 35095,
+      "modified_time": "2026-12-24T02:38:42.979Z",
+      "folder_id": "1VWboZBnCz9_TAslOuI4OzZS5WpfVhx9q",
+      "folder_period": "2026-12",
+      "source_type": "pagos",
+      "url": "https://drive.google.com/file/d/1mmObQmD5eAo2mHBzEB4WSZDbXOhEvfeD/view?usp=drivesdk"
     }
   },
   "official_sources": {
     "facturacion_historica": {
       "drive_id": "13LybCGEaAD6e6cn9VTdoXD3N_-kbBjeV",
       "name": "FACTURACION OCTOPUS.xlsx",
-      "modified_time": "2026-12-23T19:24:26.138Z",
+      "modified_time": "2026-12-24T02:37:22.148Z",
       "checked_on": "2026-12-23",
-      "sha256": "e073f43615ac4950f3c5cf90cd9dd1ea71a2fff2f0ea8b9b9fd102ab55f32ee3",
+      "sha256": "b2cead7168457bac1c24055871751a61c8d7b08096c91e001732ab5da8369d3d",
       "url": "https://docs.google.com/spreadsheets/d/13LybCGEaAD6e6cn9VTdoXD3N_-kbBjeV/edit",
-      "verification": "Authenticated official XLSX;16 new invoices Amenabar and Plus NOA,12 formula-only placeholders,no removed rows. Evidence outputs/2026-12-23-daily/billing-diff.json.",
-      "size_bytes": 574708
+      "verification": "Authenticated official XLSX;all5614 nonempty rows economically unchanged. Evidence outputs/2026-12-23-2339/billing-diff.json.",
+      "size_bytes": 578831
     }
   },
   "source_baseline": {
     "manual_legacy_sha256": "80af8347623eb486930bb5c480154497d47eabb7fb8c44881ef973a460a39c06",
-    "recorded_at": "2026-12-23T21:03:22+00:00"
+    "recorded_at": "2026-12-24T02:43:06+00:00"
   },
   "last_database_refresh": {
     "mode": "incremental",

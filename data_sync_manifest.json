@@ -1,11 +1,11 @@
 {
-  "database_sha256": "6c916d4814aed5296cce2ab603b2a4cc82acf8340c4d003d9b2dfe500011f1b1",
+  "database_sha256": "0e42ba11a66ee049c1e7812bbbba4a24156e390b2d527bdd294c091fe16d7dd0",
   "source_sha256": {
-    "data/FACTURACION OCTOPUS.xlsx": "e073f43615ac4950f3c5cf90cd9dd1ea71a2fff2f0ea8b9b9fd102ab55f32ee3",
-    "data/billing_source.json": "0da0f0464e8268e7b639a281ba8f27368caf8a6edfccceac7f6d4cc27adf99d3",
-    "manual_rentability_operations.csv": "d924658df95a1d9c2091efd66f89223d2aa81f01329d85edf0ba17326f2a3f4f",
+    "data/FACTURACION OCTOPUS.xlsx": "b2cead7168457bac1c24055871751a61c8d7b08096c91e001732ab5da8369d3d",
+    "data/billing_source.json": "970f2eaf83e54a61e1c07073ebbdaa98d42679600ac9f8d03ef97c1a897e6eed",
+    "manual_rentability_operations.csv": "b077948db60578910eb4a1031d82153c4972ceff8c1a4c01e0d6397555294711",
     "client_aliases.csv": "71c096d285b41e1d27001352b853324489030e4333a52584f2ca93c0a61e4e7a",
-    "source_documents.csv": "8482dad13b7b3fb50efeb0287b21cdf07547629bfef9f8996196832b2424e169"
+    "source_documents.csv": "c0d7f129e20c4158ef9c66bb61fde4bc5fd467ff3b6180516e0d5bf75e240b52"
   },
   "controls": {
     "as_of": "2026-12-23",
@@ -4122,13 +4122,13 @@
       }
     },
     "published_clients": 116,
-    "valid_operations_all_dates": 479,
+    "valid_operations_all_dates": 482,
     "operation_states": {
       "OK": 281,
-      "OK_FC_NETA": 175,
+      "OK_FC_NETA": 178,
       "OK_TRANSFERENCIA_1_2": 23,
       "DUPLICADO": 14,
-      "REVISION": 5,
+      "REVISION": 7,
       "EXCLUIDO": 2,
       "NO_PROCESAR": 2,
       "VALIDADO_SIN_FC_NETA": 1
