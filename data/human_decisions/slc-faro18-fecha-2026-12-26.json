@@ -1,0 +1,26 @@
+{
+  "confirmed_by": "Luciano",
+  "confirmed_at": "2026-12-26T14:51:56.484421-03:00",
+  "user_statement": "24/12 toma",
+  "economic_date": "2026-12-24",
+  "original_printed_date": "2026-12-29",
+  "source_drive_id": "1ZUvrQaJ2cFcnJ1Smhm_FLmZ_7MRR9_xF",
+  "support_drive_id": "13qX_CchaiiT5TpWzNyhyXvrU_TJ4uHQM",
+  "decision": "Fecha confirmada para este cuadro. Se vincula el comprobante como respaldo por fecha elegida, pagador, destinatario e importe con diferencia de $0,93. Una sola operación, sin crear alias ni inferir la factura 94.",
+  "previous_record": {
+    "received_date": "2026-12-29",
+    "reference": "ECHEQ 2026-12-29",
+    "client_name": "SLC",
+    "channel": "Faro 18",
+    "check_amount": "6057127",
+    "net_billing_amount": "5005890",
+    "billed_amount": "5005890",
+    "octopus_profit": "325383",
+    "status": "REVISION",
+    "operation_type": "NORMAL",
+    "source_path": "Drive pendientes 2026-12/PHOTO-2026-12-25-19-58-07.jpg#drive_id_1ZUvrQaJ2cFcnJ1Smhm_FLmZ_7MRR9_xF",
+    "note": "Cuadro SLC - FARO 18 indica ECHEQ 29/12/26. Posible respaldo 13qX_CchaiiT5TpWzNyhyXvrU_TJ4uHQM, transferencia LRCPD4V340 SLC RECURSOS HUMANOS SRL a El Faro Dieciocho, envio 24/12/26 por 6057127.93, diferencia 0.93 y distinto instrumento. Sin cruce seguro con factura 94 en Historica. Costo 250295, retenciones y percepciones en blanco, DEVOLVER CLIENTE 5381332, intermediario 100118. Diferencia aritmetica 325382 frente a ganancia expresa 325383. Pendiente confirmacion de identidad y fecha, sin unificar alias ni publicar. Inspeccion visual completa. Se conservan importes del cuadro, sin duplicar facturas ni convertir campos vacios en cero.",
+    "net_to_return": "5806832"
+  },
+  "previous_support_note": "Actualizacion 26/12: posible cuadro 1ZUvrQaJ2cFcnJ1Smhm_FLmZ_7MRR9_xF SLC-Faro 18 ECHEQ 29/12 por 6057127, frente a transferencia 24/12 por 6057127.93. Instrumento y fecha diferentes, sin confirmar identidad ni factura. Antecedente: Comprobante Galicia LRCPD4V340, una pagina inspeccionada visualmente: envio24/12/2026 por6057127.93; pagador SLC RECURSOS HUMANOS SRL CUIT30716779676; destinatario El Faro Dieciocho de Tandil CUIT30718086481; concepto Factura descripcion94. Sin cuadro primario ni cruce inequivoco con Facturacion Historica: no hay cliente SLC/RECURSOS HUMANOS ni alias confirmado; referencia94 insuficiente para atribuir factura/canal/cliente. REVISION documental pendiente de factura y cuadro o identificacion confirmada. No inferir FCneta,ganancia,rentabilidad ni acreditacion definitiva; faltantes no cero. Fecha visible preservada sin crear operacion."
+}

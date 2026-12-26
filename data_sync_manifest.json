@@ -1,11 +1,11 @@
 {
-  "database_sha256": "a91f893e9799414f7f3a60cc8775b0f736ebb8c069a99232b63435070243f525",
+  "database_sha256": "2b6aff18a7fcea4273c3298f0bd994ba270f5b3b682ef3f0ce868cabd41e5e8e",
   "source_sha256": {
     "data/FACTURACION OCTOPUS.xlsx": "fe50e2682c5b8da0a7ed1c26a1141a3619c34625d188d190b934c5a18cde61bd",
     "data/billing_source.json": "867c1e9d1c792efcebae0462e3a806b151132f46a6438fa5c009de1f33563c28",
-    "manual_rentability_operations.csv": "1866b2921aa15bcbc9ffb6eed8bfa0a26c711dcc6728d0bca986a9a93defae93",
+    "manual_rentability_operations.csv": "1a4ffd2196a2e4180287b281513b4e56efc492af91b0082ac11d914fb693c5c5",
     "client_aliases.csv": "71c096d285b41e1d27001352b853324489030e4333a52584f2ca93c0a61e4e7a",
-    "source_documents.csv": "f63e043d509875e90479e8925a9121f7acf04224bb47313d1e08ed5ad0a4b7fa"
+    "source_documents.csv": "398e3e374e07ebbff9f47b129142b75fa76f39975cc4ffde8b72d50e10ad0fce"
   },
   "controls": {
     "as_of": "2026-12-26",
@@ -3831,10 +3831,10 @@
       "2026-12": {
         "billing_total": 3020293262.5,
         "billing_records": 192,
-        "validated_net": 3630164332.0,
-        "profit": 216568212.0,
-        "profitability": 0.05965796371556658,
-        "valid_operations": 74,
+        "validated_net": 3635170222.0,
+        "profit": 216893595.0,
+        "profitability": 0.059665320123762834,
+        "valid_operations": 75,
         "rentability_ranking": [
           {
             "client_name": "DGSAPIENS S.A.S",
@@ -3989,12 +3989,12 @@
             "operaciones": 1
           },
           {
-            "client_name": "Protección Inteligente",
-            "client_key": "PROTECCION INTELIGENTE",
-            "facturacion_validada": 771282433.0,
-            "ganancia_octopus": 50115886.0,
-            "rentabilidad": 0.06497734663172343,
-            "operaciones": 8
+            "client_name": "SLC",
+            "client_key": "SLC",
+            "facturacion_validada": 5005890.0,
+            "ganancia_octopus": 325383.0,
+            "rentabilidad": 0.06500002996470158,
+            "operaciones": 1
           }
         ],
         "billing_ranking": [
@@ -4121,14 +4121,14 @@
         ]
       }
     },
-    "published_clients": 116,
-    "valid_operations_all_dates": 489,
+    "published_clients": 117,
+    "valid_operations_all_dates": 490,
     "operation_states": {
       "OK": 281,
-      "OK_FC_NETA": 183,
+      "OK_FC_NETA": 184,
       "OK_TRANSFERENCIA_1_2": 25,
       "DUPLICADO": 14,
-      "REVISION": 7,
+      "REVISION": 6,
       "EXCLUIDO": 2,
       "NO_PROCESAR": 2,
       "VALIDADO_SIN_FC_NETA": 1
