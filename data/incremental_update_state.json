@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_successful_scan": "2026-12-24T21:01:58.920Z",
+  "last_successful_scan": "2026-12-26T06:39:07.453Z",
   "folders": {
     "pendientes/2026-07": "1osCORCkNaQC6YwtD5slDIHgDC5u823cn",
     "pendientes/2026-08": "1ZjwyNrRSLepLwt1oRlNAp4tnD_7zPxJY",
@@ -15632,23 +15632,34 @@
       "folder_period": "2026-12",
       "source_type": "pagos",
       "url": "https://drive.google.com/file/d/1wTQdINg4AT2sogosfIjt9a1Qisul914E/view?usp=drivesdk"
+    },
+    "13qX_CchaiiT5TpWzNyhyXvrU_TJ4uHQM": {
+      "drive_id": "13qX_CchaiiT5TpWzNyhyXvrU_TJ4uHQM",
+      "name": "Comprobante_LRCPD4V340.pdf",
+      "mime_type": "application/pdf",
+      "size_bytes": 11767,
+      "modified_time": "2026-12-24T23:06:07.978Z",
+      "folder_id": "1VWboZBnCz9_TAslOuI4OzZS5WpfVhx9q",
+      "folder_period": "2026-12",
+      "source_type": "pagos",
+      "url": "https://drive.google.com/file/d/13qX_CchaiiT5TpWzNyhyXvrU_TJ4uHQM/view?usp=drivesdk"
     }
   },
   "official_sources": {
     "facturacion_historica": {
       "drive_id": "13LybCGEaAD6e6cn9VTdoXD3N_-kbBjeV",
       "name": "FACTURACION OCTOPUS.xlsx",
-      "modified_time": "2026-12-24T02:56:50.720Z",
-      "checked_on": "2026-12-24",
-      "sha256": "61d44473a20a57277e7ea6c49f4c9b632d10f1c8c7a96c3f4384ad71d6515270",
+      "modified_time": "2026-12-25T15:11:56.011Z",
+      "checked_on": "2026-12-26",
+      "sha256": "2c9544d014824f0499e569abec0221a0773213f43ddafc6d229d1d4fb3d423b0",
       "url": "https://docs.google.com/spreadsheets/d/13LybCGEaAD6e6cn9VTdoXD3N_-kbBjeV/edit",
-      "verification": "Authenticated official XLSX;all5614 nonempty rows economically unchanged. Evidence outputs/2026-12-24-0006/billing-diff.json.",
-      "size_bytes": 578308
+      "verification": "Authenticated official XLSX; all nonempty worksheet values unchanged. Evidence outputs/2026-12-26-daily/billing-diff.json.",
+      "size_bytes": 578517
     }
   },
   "source_baseline": {
     "manual_legacy_sha256": "80af8347623eb486930bb5c480154497d47eabb7fb8c44881ef973a460a39c06",
-    "recorded_at": "2026-12-24T16:11:14+00:00"
+    "recorded_at": "2026-12-26T06:42:06+00:00"
   },
   "last_database_refresh": {
     "mode": "incremental",

@@ -1,14 +1,14 @@
 {
-  "database_sha256": "08989f369e0a8905b14fcb94cedf390b82a7cf9ecdbfd8f6d0ccae74608d48e2",
+  "database_sha256": "31ab31f8f9a979b59dc590362193edcf329be28d384ab8f9232afda14727ce17",
   "source_sha256": {
-    "data/FACTURACION OCTOPUS.xlsx": "61d44473a20a57277e7ea6c49f4c9b632d10f1c8c7a96c3f4384ad71d6515270",
-    "data/billing_source.json": "04bbe6b3be9fd32d8979cf3d0bb73eb4859a5aa4cb13b9be833946fc43b3f3e7",
+    "data/FACTURACION OCTOPUS.xlsx": "2c9544d014824f0499e569abec0221a0773213f43ddafc6d229d1d4fb3d423b0",
+    "data/billing_source.json": "9420f7a460248efdd78c79dd1d5010e6ce7d78192255abbde383fd6675d1fab1",
     "manual_rentability_operations.csv": "11536235c7e3af3e290fffe469dcb95fcea39ce6510e9722c8fe1a6f00e21489",
     "client_aliases.csv": "71c096d285b41e1d27001352b853324489030e4333a52584f2ca93c0a61e4e7a",
-    "source_documents.csv": "8493ef6efae9caeb78d5f7417a809e6d96add0340e166188582294f546d29b15"
+    "source_documents.csv": "5d9660897b28f29fb62acd8259db8d5dc1552d4d9941563d2771d58a97d0a909"
   },
   "controls": {
-    "as_of": "2026-12-24",
+    "as_of": "2026-12-26",
     "months": {
       "2025-01": {
         "billing_total": 1734932092.47,
