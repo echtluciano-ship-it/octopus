@@ -1,8 +1,8 @@
 {
-  "database_sha256": "36940b0e0fc5a316ea3ab3cbb504f9ef3376527c8e151c7f5869674e76967303",
+  "database_sha256": "1be4e44bfd36c20baf8f95e75ac1a9c90cfc53fdceb66ad8964f1fc91999347c",
   "source_sha256": {
-    "data/FACTURACION OCTOPUS.xlsx": "9cca0116c6bfbb162e812382a94db5ab71ee964fa4878ffeab36de45151a02d6",
-    "data/billing_source.json": "774904d1d381ffe8f09761559e230f5384787057d4c474feca7ff5344c570a22",
+    "data/FACTURACION OCTOPUS.xlsx": "6ba8bf352ba0b59b841c693f4d70b446905702d57e55cf7f16594d89b8e3ceb1",
+    "data/billing_source.json": "1e5a4ace21a8f8e4a288b8ae85d4480fd20e9d83b3632b451cf8d0dbb12f38a3",
     "manual_rentability_operations.csv": "1a4ffd2196a2e4180287b281513b4e56efc492af91b0082ac11d914fb693c5c5",
     "client_aliases.csv": "71c096d285b41e1d27001352b853324489030e4333a52584f2ca93c0a61e4e7a",
     "source_documents.csv": "398e3e374e07ebbff9f47b129142b75fa76f39975cc4ffde8b72d50e10ad0fce"
@@ -3829,8 +3829,8 @@
         ]
       },
       "2026-12": {
-        "billing_total": 3020293262.5,
-        "billing_records": 192,
+        "billing_total": 3174431895.41,
+        "billing_records": 197,
         "validated_net": 3735232342.0,
         "profit": 222596825.0,
         "profitability": 0.059593836371852664,
@@ -4071,6 +4071,12 @@
             "registros": 6
           },
           {
+            "client_name": "Protección Inteligente",
+            "client_key": "PROTECCION INTELIGENTE",
+            "facturacion": 100014071.24,
+            "registros": 2
+          },
+          {
             "client_name": "PILAR S.A.",
             "client_key": "PILAR",
             "facturacion": 100007581.97,
@@ -4111,12 +4117,6 @@
             "client_key": "AEQUALIS",
             "facturacion": 56630616.35,
             "registros": 12
-          },
-          {
-            "client_name": "FORAIN S. A.",
-            "client_key": "FORAIN",
-            "facturacion": 47000925.74,
-            "registros": 3
           }
         ]
       }
