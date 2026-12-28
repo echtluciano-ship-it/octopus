@@ -1,14 +1,14 @@
 {
-  "database_sha256": "2b6aff18a7fcea4273c3298f0bd994ba270f5b3b682ef3f0ce868cabd41e5e8e",
+  "database_sha256": "36940b0e0fc5a316ea3ab3cbb504f9ef3376527c8e151c7f5869674e76967303",
   "source_sha256": {
-    "data/FACTURACION OCTOPUS.xlsx": "fe50e2682c5b8da0a7ed1c26a1141a3619c34625d188d190b934c5a18cde61bd",
-    "data/billing_source.json": "867c1e9d1c792efcebae0462e3a806b151132f46a6438fa5c009de1f33563c28",
+    "data/FACTURACION OCTOPUS.xlsx": "9cca0116c6bfbb162e812382a94db5ab71ee964fa4878ffeab36de45151a02d6",
+    "data/billing_source.json": "774904d1d381ffe8f09761559e230f5384787057d4c474feca7ff5344c570a22",
     "manual_rentability_operations.csv": "1a4ffd2196a2e4180287b281513b4e56efc492af91b0082ac11d914fb693c5c5",
     "client_aliases.csv": "71c096d285b41e1d27001352b853324489030e4333a52584f2ca93c0a61e4e7a",
     "source_documents.csv": "398e3e374e07ebbff9f47b129142b75fa76f39975cc4ffde8b72d50e10ad0fce"
   },
   "controls": {
-    "as_of": "2026-12-26",
+    "as_of": "2026-12-28",
     "months": {
       "2025-01": {
         "billing_total": 1734932092.47,
@@ -3831,10 +3831,10 @@
       "2026-12": {
         "billing_total": 3020293262.5,
         "billing_records": 192,
-        "validated_net": 3635170222.0,
-        "profit": 216893595.0,
-        "profitability": 0.059665320123762834,
-        "valid_operations": 75,
+        "validated_net": 3735232342.0,
+        "profit": 222596825.0,
+        "profitability": 0.059593836371852664,
+        "valid_operations": 77,
         "rentability_ranking": [
           {
             "client_name": "DGSAPIENS S.A.S",

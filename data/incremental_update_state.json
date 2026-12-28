@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_successful_scan": "2026-12-26T20:57:17.937Z",
+  "last_successful_scan": "2026-12-28T06:28:27.401Z",
   "folders": {
     "pendientes/2026-07": "1osCORCkNaQC6YwtD5slDIHgDC5u823cn",
     "pendientes/2026-08": "1ZjwyNrRSLepLwt1oRlNAp4tnD_7zPxJY",
@@ -15693,17 +15693,17 @@
     "facturacion_historica": {
       "drive_id": "13LybCGEaAD6e6cn9VTdoXD3N_-kbBjeV",
       "name": "FACTURACION OCTOPUS.xlsx",
-      "modified_time": "2026-12-26T12:22:16.312Z",
-      "checked_on": "2026-12-26",
-      "sha256": "fe50e2682c5b8da0a7ed1c26a1141a3619c34625d188d190b934c5a18cde61bd",
+      "modified_time": "2026-12-27T21:16:58.648Z",
+      "checked_on": "2026-12-28",
+      "sha256": "9cca0116c6bfbb162e812382a94db5ab71ee964fa4878ffeab36de45151a02d6",
       "url": "https://docs.google.com/spreadsheets/d/13LybCGEaAD6e6cn9VTdoXD3N_-kbBjeV/edit",
-      "verification": "Authenticated official XLSX. All nonempty worksheet values unchanged. Evidence outputs/2026-12-26-1326/billing-diff.json.",
-      "size_bytes": 574882
+      "verification": "Authenticated official XLSX. All nonempty worksheet values unchanged. Evidence outputs/2026-12-28-daily/billing-diff.json.",
+      "size_bytes": 575004
     }
   },
   "source_baseline": {
     "manual_legacy_sha256": "80af8347623eb486930bb5c480154497d47eabb7fb8c44881ef973a460a39c06",
-    "recorded_at": "2026-12-26T17:52:08+00:00"
+    "recorded_at": "2026-12-28T06:29:56+00:00"
   },
   "last_database_refresh": {
     "mode": "incremental",
