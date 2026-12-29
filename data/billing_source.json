@@ -1,9 +1,9 @@
 {
   "drive_id": "13LybCGEaAD6e6cn9VTdoXD3N_-kbBjeV",
   "name": "FACTURACION OCTOPUS.xlsx",
-  "modified_time": "2026-12-28T13:38:31.826Z",
-  "checked_on": "2026-12-28",
-  "sha256": "6ba8bf352ba0b59b841c693f4d70b446905702d57e55cf7f16594d89b8e3ceb1",
+  "modified_time": "2026-12-29T16:18:37.654Z",
+  "checked_on": "2026-12-29",
+  "sha256": "359ffaa2e2bdf66d1a7a0e81b25343932be1352fedf82d11940dc3881e50a430",
   "url": "https://docs.google.com/spreadsheets/d/13LybCGEaAD6e6cn9VTdoXD3N_-kbBjeV/edit",
-  "verification": "Authenticated official XLSX. Five new invoices Faro 18 numbers 94-98; five blank formula rows replaced. Existing rentability amounts and confirmed dates preserved. Evidence outputs/2026-12-28-1216/billing-diff.json."
+  "verification": "Official XLSX changed during verification and was downloaded again. Both downloaded revisions retain identical nonempty worksheet values. Latest revision verified against metadata MD5. Evidence outputs/2026-12-29-1317/billing-diff.json and billing-latest-metadata.json. No accounting changes."
 }
