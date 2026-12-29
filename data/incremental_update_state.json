@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_successful_scan": "2026-12-28T20:58:36.343Z",
+  "last_successful_scan": "2026-12-29T03:11:14.820Z",
   "folders": {
     "pendientes/2026-07": "1osCORCkNaQC6YwtD5slDIHgDC5u823cn",
     "pendientes/2026-08": "1ZjwyNrRSLepLwt1oRlNAp4tnD_7zPxJY",
@@ -15720,6 +15720,83 @@
       "folder_period": "2026-12",
       "source_type": "pagos",
       "url": "https://drive.google.com/file/d/12CG8CpNCYINGkH3KvGFIHqONQ6zxQLtw/view?usp=drivesdk"
+    },
+    "1iLqLOf0WdHRkMcsd0U4mwG0Ldpe2WfZd": {
+      "drive_id": "1iLqLOf0WdHRkMcsd0U4mwG0Ldpe2WfZd",
+      "name": "PHOTO-2026-12-28-16-55-19.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 527484,
+      "modified_time": "2026-12-29T03:08:23.728Z",
+      "folder_id": "1EXyIDWP2nxFIxnp4HSldvv8o774zKtSY",
+      "folder_period": "2026-12",
+      "source_type": "pendientes",
+      "url": "https://drive.google.com/file/d/1iLqLOf0WdHRkMcsd0U4mwG0Ldpe2WfZd/view?usp=drivesdk"
+    },
+    "1PPryfv3nVabZUzK2KVKvp6PnZWKAIdo6": {
+      "drive_id": "1PPryfv3nVabZUzK2KVKvp6PnZWKAIdo6",
+      "name": "PHOTO-2026-12-28-15-09-16.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 392614,
+      "modified_time": "2026-12-29T03:08:23.347Z",
+      "folder_id": "1EXyIDWP2nxFIxnp4HSldvv8o774zKtSY",
+      "folder_period": "2026-12",
+      "source_type": "pendientes",
+      "url": "https://drive.google.com/file/d/1PPryfv3nVabZUzK2KVKvp6PnZWKAIdo6/view?usp=drivesdk"
+    },
+    "1q9B9zvrBs583TdcmNR-hvdZJODkgw0Wp": {
+      "drive_id": "1q9B9zvrBs583TdcmNR-hvdZJODkgw0Wp",
+      "name": "PHOTO-2026-12-28-16-59-52.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 248078,
+      "modified_time": "2026-12-29T03:08:23.236Z",
+      "folder_id": "1EXyIDWP2nxFIxnp4HSldvv8o774zKtSY",
+      "folder_period": "2026-12",
+      "source_type": "pendientes",
+      "url": "https://drive.google.com/file/d/1q9B9zvrBs583TdcmNR-hvdZJODkgw0Wp/view?usp=drivesdk"
+    },
+    "1296UI4xWczhRs2I6E3GuEUOZ19P761nl": {
+      "drive_id": "1296UI4xWczhRs2I6E3GuEUOZ19P761nl",
+      "name": "A_ECHEQ EMITIDO A EL FARO DIECIOCHO DE TANDIL SRL No. 268 17.12.26.png",
+      "mime_type": "image/png",
+      "size_bytes": 32667,
+      "modified_time": "2026-12-29T03:10:02.466Z",
+      "folder_id": "1VWboZBnCz9_TAslOuI4OzZS5WpfVhx9q",
+      "folder_period": "2026-12",
+      "source_type": "pagos",
+      "url": "https://drive.google.com/file/d/1296UI4xWczhRs2I6E3GuEUOZ19P761nl/view?usp=drivesdk"
+    },
+    "16wbJCPtKdtoUKD6KhZvOm40hgrVYgkVC": {
+      "drive_id": "16wbJCPtKdtoUKD6KhZvOm40hgrVYgkVC",
+      "name": "A_El_Faro_Dieciocho_De_Tandil_OP_20261217.pdf",
+      "mime_type": "application/pdf",
+      "size_bytes": 272135,
+      "modified_time": "2026-12-29T03:10:02.557Z",
+      "folder_id": "1VWboZBnCz9_TAslOuI4OzZS5WpfVhx9q",
+      "folder_period": "2026-12",
+      "source_type": "pagos",
+      "url": "https://drive.google.com/file/d/16wbJCPtKdtoUKD6KhZvOm40hgrVYgkVC/view?usp=drivesdk"
+    },
+    "1pw1bdn2vngwYV3-62vI1QO6poVW_npM4": {
+      "drive_id": "1pw1bdn2vngwYV3-62vI1QO6poVW_npM4",
+      "name": "A_El_Faro_Dieciocho_De_Tandil_RG_20261217.pdf",
+      "mime_type": "application/pdf",
+      "size_bytes": 265131,
+      "modified_time": "2026-12-29T03:10:02.515Z",
+      "folder_id": "1VWboZBnCz9_TAslOuI4OzZS5WpfVhx9q",
+      "folder_period": "2026-12",
+      "source_type": "pagos",
+      "url": "https://drive.google.com/file/d/1pw1bdn2vngwYV3-62vI1QO6poVW_npM4/view?usp=drivesdk"
+    },
+    "1Gi0i-hvOFBCQ2ovHvmWhBVYGLB1rxOXm": {
+      "drive_id": "1Gi0i-hvOFBCQ2ovHvmWhBVYGLB1rxOXm",
+      "name": "A_PAGO EL FARO DIECIOCHO DE TANDIL SRL TRANSF 17.12.26.pdf",
+      "mime_type": "application/pdf",
+      "size_bytes": 30036,
+      "modified_time": "2026-12-29T03:10:02.484Z",
+      "folder_id": "1VWboZBnCz9_TAslOuI4OzZS5WpfVhx9q",
+      "folder_period": "2026-12",
+      "source_type": "pagos",
+      "url": "https://drive.google.com/file/d/1Gi0i-hvOFBCQ2ovHvmWhBVYGLB1rxOXm/view?usp=drivesdk"
     }
   },
   "official_sources": {
@@ -15736,13 +15813,13 @@
   },
   "source_baseline": {
     "manual_legacy_sha256": "80af8347623eb486930bb5c480154497d47eabb7fb8c44881ef973a460a39c06",
-    "recorded_at": "2026-12-28T21:00:48+00:00"
+    "recorded_at": "2026-12-29T03:16:11+00:00"
   },
   "last_database_refresh": {
     "mode": "incremental",
-    "at": "2026-12-28T21:00:48+00:00",
-    "new_operations": 0,
-    "updated_operations": 0
+    "at": "2026-12-29T03:16:11+00:00",
+    "new_operations": 3,
+    "updated_operations": 1
   },
   "last_closure_inventory": {
     "period": "2026-10",

@@ -1,14 +1,14 @@
 {
-  "database_sha256": "ffae6a9939db63c9b8d3713f6b118e57cd31f4ef411d92281baf6e14af30eb66",
+  "database_sha256": "0c8e638d1ed7a56199b80c08d5a6496d8e037e3da3ec8037926f60054022ec8c",
   "source_sha256": {
     "data/FACTURACION OCTOPUS.xlsx": "6ba8bf352ba0b59b841c693f4d70b446905702d57e55cf7f16594d89b8e3ceb1",
     "data/billing_source.json": "1e5a4ace21a8f8e4a288b8ae85d4480fd20e9d83b3632b451cf8d0dbb12f38a3",
-    "manual_rentability_operations.csv": "1a4ffd2196a2e4180287b281513b4e56efc492af91b0082ac11d914fb693c5c5",
+    "manual_rentability_operations.csv": "47b8d0737d3f124754fef8918631a21f2f44231ebfdd72b43d07373772286f56",
     "client_aliases.csv": "71c096d285b41e1d27001352b853324489030e4333a52584f2ca93c0a61e4e7a",
-    "source_documents.csv": "8b2ae7e3cebf2f023e7dc19edce46b937ed516c2ed6837acdaf9cec3db3f2261"
+    "source_documents.csv": "61edc66518402ee2b28dde6a0446b737d45a72d8f074584b9f4c57fc7499ec20"
   },
   "controls": {
-    "as_of": "2026-12-28",
+    "as_of": "2026-12-29",
     "months": {
       "2025-01": {
         "billing_total": 1734932092.47,
@@ -3831,11 +3831,19 @@
       "2026-12": {
         "billing_total": 3174431895.41,
         "billing_records": 197,
-        "validated_net": 3735232342.0,
-        "profit": 222596825.0,
-        "profitability": 0.059593836371852664,
-        "valid_operations": 77,
+        "validated_net": 3888623900.0,
+        "profit": 230191463.0,
+        "profitability": 0.059196124109611115,
+        "valid_operations": 80,
         "rentability_ranking": [
+          {
+            "client_name": "MINETECH SRL",
+            "client_key": "MINETECH",
+            "facturacion_validada": 9476470.0,
+            "ganancia_octopus": 896436.0,
+            "rentabilidad": 0.09459598352551109,
+            "operaciones": 1
+          },
           {
             "client_name": "DGSAPIENS S.A.S",
             "client_key": "DGSAPIENS",
@@ -3987,14 +3995,6 @@
             "ganancia_octopus": 345372.0,
             "rentabilidad": 0.06880153311964748,
             "operaciones": 1
-          },
-          {
-            "client_name": "SLC",
-            "client_key": "SLC",
-            "facturacion_validada": 5005890.0,
-            "ganancia_octopus": 325383.0,
-            "rentabilidad": 0.06500002996470158,
-            "operaciones": 1
           }
         ],
         "billing_ranking": [
@@ -4122,13 +4122,13 @@
       }
     },
     "published_clients": 117,
-    "valid_operations_all_dates": 490,
+    "valid_operations_all_dates": 491,
     "operation_states": {
       "OK": 281,
-      "OK_FC_NETA": 184,
+      "OK_FC_NETA": 185,
       "OK_TRANSFERENCIA_1_2": 25,
       "DUPLICADO": 14,
-      "REVISION": 6,
+      "REVISION": 8,
       "EXCLUIDO": 2,
       "NO_PROCESAR": 2,
       "VALIDADO_SIN_FC_NETA": 1
