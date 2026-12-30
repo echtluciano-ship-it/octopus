@@ -1,11 +1,11 @@
 {
-  "database_sha256": "ccbcf3e26a79fdcb0af8b48daa4afbe8c0f244e7ebc443c2df2c7eb9b71b2ef1",
+  "database_sha256": "38337a49768687c6e7ae19641bd90f8702464a5b3ec977e071baa16487b67598",
   "source_sha256": {
     "data/FACTURACION OCTOPUS.xlsx": "a66fea25b355f599dca5b40918f3e0c3e1f4f5c0239fd77a1bf5f53ee13688bd",
     "data/billing_source.json": "8f3e47f0e2aed95e0219ca5eb500e8538d6364001ed239b9bec436d8c12b781e",
-    "manual_rentability_operations.csv": "47b8d0737d3f124754fef8918631a21f2f44231ebfdd72b43d07373772286f56",
+    "manual_rentability_operations.csv": "4c8280a9e07f5976e53235e547da99675d65a5a0ec34d81e2508d793341699f9",
     "client_aliases.csv": "71c096d285b41e1d27001352b853324489030e4333a52584f2ca93c0a61e4e7a",
-    "source_documents.csv": "055622acef34e5d971f770321916903538216fb470ea2eeaeb5c73d0c3072395"
+    "source_documents.csv": "d9a932e0e8ee8688d90b40b7e9a2f3490fe9d5a19ed67d64155c083fdf5111fa"
   },
   "controls": {
     "as_of": "2026-12-29",
@@ -3831,10 +3831,10 @@
       "2026-12": {
         "billing_total": 3174431895.41,
         "billing_records": 197,
-        "validated_net": 3888623900.0,
-        "profit": 230191463.0,
-        "profitability": 0.059196124109611115,
-        "valid_operations": 80,
+        "validated_net": 3941634465.0,
+        "profit": 233821312.0,
+        "profitability": 0.05932090204615156,
+        "valid_operations": 82,
         "rentability_ranking": [
           {
             "client_name": "MINETECH SRL",
@@ -3906,6 +3906,14 @@
             "facturacion_validada": 65555986.0,
             "ganancia_octopus": 5199883.0,
             "rentabilidad": 0.07931972833113973,
+            "operaciones": 1
+          },
+          {
+            "client_name": "ASHI S.A",
+            "client_key": "ASHI",
+            "facturacion_validada": 38001205.0,
+            "ganancia_octopus": 2845610.0,
+            "rentabilidad": 0.07488209913343537,
             "operaciones": 1
           },
           {
@@ -3986,14 +3994,6 @@
             "facturacion_validada": 5008470.0,
             "ganancia_octopus": 346113.0,
             "rentabilidad": 0.06910553522333168,
-            "operaciones": 1
-          },
-          {
-            "client_name": "Mas Metros",
-            "client_key": "MAS METROS",
-            "facturacion_validada": 5019830.0,
-            "ganancia_octopus": 345372.0,
-            "rentabilidad": 0.06880153311964748,
             "operaciones": 1
           }
         ],
@@ -4121,14 +4121,14 @@
         ]
       }
     },
-    "published_clients": 117,
-    "valid_operations_all_dates": 491,
+    "published_clients": 118,
+    "valid_operations_all_dates": 494,
     "operation_states": {
       "OK": 281,
-      "OK_FC_NETA": 185,
+      "OK_FC_NETA": 188,
       "OK_TRANSFERENCIA_1_2": 25,
       "DUPLICADO": 14,
-      "REVISION": 8,
+      "REVISION": 10,
       "EXCLUIDO": 2,
       "NO_PROCESAR": 2,
       "VALIDADO_SIN_FC_NETA": 1

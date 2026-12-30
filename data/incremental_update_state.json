@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_successful_scan": "2026-12-29T20:57:31.403Z",
+  "last_successful_scan": "2026-12-30T00:04:37.609Z",
   "folders": {
     "pendientes/2026-07": "1osCORCkNaQC6YwtD5slDIHgDC5u823cn",
     "pendientes/2026-08": "1ZjwyNrRSLepLwt1oRlNAp4tnD_7zPxJY",
@@ -15841,6 +15841,83 @@
       "folder_period": "2026-12",
       "source_type": "pagos",
       "url": "https://drive.google.com/file/d/1H8Dr6Eh94uLA3Gnhrwpoz41LHzQP2MV8/view?usp=drivesdk"
+    },
+    "1GG1r7MjeAW_xRYnBZCQNLDDIRNisjScj": {
+      "drive_id": "1GG1r7MjeAW_xRYnBZCQNLDDIRNisjScj",
+      "name": "PHOTO-2026-12-29-15-32-16.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 499733,
+      "modified_time": "2026-12-30T00:01:32.907Z",
+      "folder_id": "1EXyIDWP2nxFIxnp4HSldvv8o774zKtSY",
+      "folder_period": "2026-12",
+      "source_type": "pendientes",
+      "url": "https://drive.google.com/file/d/1GG1r7MjeAW_xRYnBZCQNLDDIRNisjScj/view?usp=drivesdk"
+    },
+    "1N3NTuMZolCcgw2m48uZFrTAuIJ5An5XK": {
+      "drive_id": "1N3NTuMZolCcgw2m48uZFrTAuIJ5An5XK",
+      "name": "PHOTO-2026-12-29-15-40-12.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 358398,
+      "modified_time": "2026-12-30T00:01:32.748Z",
+      "folder_id": "1ABP5B59t76H7Mkhe5qLn0v02xseC8ScL",
+      "folder_period": "2027-01",
+      "source_type": "pendientes",
+      "url": "https://drive.google.com/file/d/1N3NTuMZolCcgw2m48uZFrTAuIJ5An5XK/view?usp=drivesdk"
+    },
+    "11-opS_ozaibpnrwCVckp6YHjAUOd3j-2": {
+      "drive_id": "11-opS_ozaibpnrwCVckp6YHjAUOd3j-2",
+      "name": "PHOTO-2026-12-29-15-53-43.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 369060,
+      "modified_time": "2026-12-30T00:01:32.681Z",
+      "folder_id": "1EXyIDWP2nxFIxnp4HSldvv8o774zKtSY",
+      "folder_period": "2026-12",
+      "source_type": "pendientes",
+      "url": "https://drive.google.com/file/d/11-opS_ozaibpnrwCVckp6YHjAUOd3j-2/view?usp=drivesdk"
+    },
+    "19SzOg4fyTVQD3l4ir4uFA1BcFb6NQDDP": {
+      "drive_id": "19SzOg4fyTVQD3l4ir4uFA1BcFb6NQDDP",
+      "name": "PHOTO-2026-12-29-15-21-33.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 339871,
+      "modified_time": "2026-12-30T00:01:32.542Z",
+      "folder_id": "1EXyIDWP2nxFIxnp4HSldvv8o774zKtSY",
+      "folder_period": "2026-12",
+      "source_type": "pendientes",
+      "url": "https://drive.google.com/file/d/19SzOg4fyTVQD3l4ir4uFA1BcFb6NQDDP/view?usp=drivesdk"
+    },
+    "1ExI69QWrUkxGMvL_G82CEDkugU9gI2V5": {
+      "drive_id": "1ExI69QWrUkxGMvL_G82CEDkugU9gI2V5",
+      "name": "PHOTO-2026-12-29-15-26-37.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 392562,
+      "modified_time": "2026-12-30T00:01:58.175Z",
+      "folder_id": "1ABP5B59t76H7Mkhe5qLn0v02xseC8ScL",
+      "folder_period": "2027-01",
+      "source_type": "pendientes",
+      "url": "https://drive.google.com/file/d/1ExI69QWrUkxGMvL_G82CEDkugU9gI2V5/view?usp=drivesdk"
+    },
+    "1wmmBm1iG0kGr8mBM89epAGeUgOqz4a2S": {
+      "drive_id": "1wmmBm1iG0kGr8mBM89epAGeUgOqz4a2S",
+      "name": "PHOTO-2026-12-29-15-40-12.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 358398,
+      "modified_time": "2026-12-30T00:01:58.080Z",
+      "folder_id": "1ABP5B59t76H7Mkhe5qLn0v02xseC8ScL",
+      "folder_period": "2027-01",
+      "source_type": "pendientes",
+      "url": "https://drive.google.com/file/d/1wmmBm1iG0kGr8mBM89epAGeUgOqz4a2S/view?usp=drivesdk"
+    },
+    "1cRuJyd3wKNOCMVFGrt0QyXEnndEZIPcv": {
+      "drive_id": "1cRuJyd3wKNOCMVFGrt0QyXEnndEZIPcv",
+      "name": "PHOTO-2026-12-29-15-05-45.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 76523,
+      "modified_time": "2026-12-30T00:03:30.311Z",
+      "folder_id": "1VWboZBnCz9_TAslOuI4OzZS5WpfVhx9q",
+      "folder_period": "2026-12",
+      "source_type": "pagos",
+      "url": "https://drive.google.com/file/d/1cRuJyd3wKNOCMVFGrt0QyXEnndEZIPcv/view?usp=drivesdk"
     }
   },
   "official_sources": {
@@ -15857,13 +15934,13 @@
   },
   "source_baseline": {
     "manual_legacy_sha256": "80af8347623eb486930bb5c480154497d47eabb7fb8c44881ef973a460a39c06",
-    "recorded_at": "2026-12-29T20:59:27+00:00"
+    "recorded_at": "2026-12-30T00:07:54+00:00"
   },
   "last_database_refresh": {
     "mode": "incremental",
-    "at": "2026-12-29T03:16:11+00:00",
-    "new_operations": 3,
-    "updated_operations": 1
+    "at": "2026-12-30T00:07:54+00:00",
+    "new_operations": 5,
+    "updated_operations": 0
   },
   "last_closure_inventory": {
     "period": "2026-10",
