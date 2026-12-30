@@ -1,14 +1,14 @@
 {
-  "database_sha256": "b915be9a04b1078396659718991cab9a14e452df08fc7a791ce6dc31afddaccf",
+  "database_sha256": "82dfbb968ab9e224db473049b4717dfe9f73e392f384fa37530f3cf6c18724f2",
   "source_sha256": {
-    "data/FACTURACION OCTOPUS.xlsx": "801cc4030c615c534468e8476e4cba5f3ad9d785f796d9d4dab1ce03081d49b9",
-    "data/billing_source.json": "e1ae05adbbc94db0a734deb1cdd9f80eed331ffdf57dcd6963b98098b7acfafa",
+    "data/FACTURACION OCTOPUS.xlsx": "1badf4972034c4cbdc112863379d92f7bf016f5ef1635195dafb48002f528c5c",
+    "data/billing_source.json": "2490a03c259bc1e5f3335942bde7b93980fc96350ce7a7dd387e90c217729b77",
     "manual_rentability_operations.csv": "ad6705e7ebf8140c6929c40cde30b06d8210597a489cdfc971ea324d3dfe0e2e",
     "client_aliases.csv": "71c096d285b41e1d27001352b853324489030e4333a52584f2ca93c0a61e4e7a",
-    "source_documents.csv": "71e0a58fb7f19767248bc7c668e0123f362e8e9b5a291d0b5a605b7c12369808"
+    "source_documents.csv": "2c33d1e04d26347195e2e383239acf1e5e09f95ae0c95a00872df2573d38adb0"
   },
   "controls": {
-    "as_of": "2026-12-29",
+    "as_of": "2026-12-30",
     "months": {
       "2025-01": {
         "billing_total": 1734932092.47,
@@ -3829,12 +3829,12 @@
         ]
       },
       "2026-12": {
-        "billing_total": 3174431895.41,
-        "billing_records": 197,
-        "validated_net": 3997604032.0,
-        "profit": 238277930.0,
-        "profitability": 0.05960518552929056,
-        "valid_operations": 84,
+        "billing_total": 3389271997.21,
+        "billing_records": 213,
+        "validated_net": 4099007476.0,
+        "profit": 242935095.0,
+        "profitability": 0.05926680944653149,
+        "valid_operations": 87,
         "rentability_ranking": [
           {
             "client_name": "MINETECH SRL",
@@ -3981,20 +3981,20 @@
             "operaciones": 1
           },
           {
+            "client_name": "Vega y Camji",
+            "client_key": "VEGA Y CAMJI",
+            "facturacion_validada": 26941480.0,
+            "ganancia_octopus": 1868176.0,
+            "rentabilidad": 0.06934199605960771,
+            "operaciones": 1
+          },
+          {
             "client_name": "Aeronáuticos",
             "client_key": "AERONAUTICOS",
             "facturacion_validada": 20113548.0,
             "ganancia_octopus": 1392630.0,
             "rentabilidad": 0.06923840587448818,
             "operaciones": 2
-          },
-          {
-            "client_name": "SYSPOINT SA",
-            "client_key": "SYSPOINT",
-            "facturacion_validada": 5008470.0,
-            "ganancia_octopus": 346113.0,
-            "rentabilidad": 0.06910553522333168,
-            "operaciones": 1
           }
         ],
         "billing_ranking": [
@@ -4029,6 +4029,12 @@
             "registros": 11
           },
           {
+            "client_name": "DAUMAS MOTOFLEX S.R.L.",
+            "client_key": "DAUMAS MOTOFLEX",
+            "facturacion": 165289256.19,
+            "registros": 5
+          },
+          {
             "client_name": "TEYLEM SA",
             "client_key": "TEYLEM",
             "facturacion": 164914522.36,
@@ -4057,12 +4063,6 @@
             "client_key": "SOLMARA",
             "facturacion": 117560675.44,
             "registros": 5
-          },
-          {
-            "client_name": "DAUMAS MOTOFLEX S.R.L.",
-            "client_key": "DAUMAS MOTOFLEX",
-            "facturacion": 105696235.07,
-            "registros": 3
           },
           {
             "client_name": "Drogueria Meta",
@@ -4101,6 +4101,12 @@
             "registros": 3
           },
           {
+            "client_name": "MUTUAL ASOCIACION DE CONDUCTORES",
+            "client_key": "MUTUAL ASOCIACION DE CONDUCTORES",
+            "facturacion": 66113694.44,
+            "registros": 1
+          },
+          {
             "client_name": "FV HOLDING SRL",
             "client_key": "FV HOLDING",
             "facturacion": 65555987.0,
@@ -4111,12 +4117,6 @@
             "client_key": "ACTIVASALUD",
             "facturacion": 64790742.510000005,
             "registros": 6
-          },
-          {
-            "client_name": "AEQUALIS S A",
-            "client_key": "AEQUALIS",
-            "facturacion": 56630616.35,
-            "registros": 12
           }
         ]
       }
