@@ -1,11 +1,11 @@
 {
-  "database_sha256": "38337a49768687c6e7ae19641bd90f8702464a5b3ec977e071baa16487b67598",
+  "database_sha256": "b915be9a04b1078396659718991cab9a14e452df08fc7a791ce6dc31afddaccf",
   "source_sha256": {
-    "data/FACTURACION OCTOPUS.xlsx": "a66fea25b355f599dca5b40918f3e0c3e1f4f5c0239fd77a1bf5f53ee13688bd",
-    "data/billing_source.json": "8f3e47f0e2aed95e0219ca5eb500e8538d6364001ed239b9bec436d8c12b781e",
-    "manual_rentability_operations.csv": "4c8280a9e07f5976e53235e547da99675d65a5a0ec34d81e2508d793341699f9",
+    "data/FACTURACION OCTOPUS.xlsx": "801cc4030c615c534468e8476e4cba5f3ad9d785f796d9d4dab1ce03081d49b9",
+    "data/billing_source.json": "e1ae05adbbc94db0a734deb1cdd9f80eed331ffdf57dcd6963b98098b7acfafa",
+    "manual_rentability_operations.csv": "ad6705e7ebf8140c6929c40cde30b06d8210597a489cdfc971ea324d3dfe0e2e",
     "client_aliases.csv": "71c096d285b41e1d27001352b853324489030e4333a52584f2ca93c0a61e4e7a",
-    "source_documents.csv": "d9a932e0e8ee8688d90b40b7e9a2f3490fe9d5a19ed67d64155c083fdf5111fa"
+    "source_documents.csv": "71e0a58fb7f19767248bc7c668e0123f362e8e9b5a291d0b5a605b7c12369808"
   },
   "controls": {
     "as_of": "2026-12-29",
@@ -3831,10 +3831,10 @@
       "2026-12": {
         "billing_total": 3174431895.41,
         "billing_records": 197,
-        "validated_net": 3941634465.0,
-        "profit": 233821312.0,
-        "profitability": 0.05932090204615156,
-        "valid_operations": 82,
+        "validated_net": 3997604032.0,
+        "profit": 238277930.0,
+        "profitability": 0.05960518552929056,
+        "valid_operations": 84,
         "rentability_ranking": [
           {
             "client_name": "MINETECH SRL",
@@ -3909,20 +3909,20 @@
             "operaciones": 1
           },
           {
+            "client_name": "Escalum",
+            "client_key": "ESCALUM",
+            "facturacion_validada": 232105996.0,
+            "ganancia_octopus": 17591478.0,
+            "rentabilidad": 0.07579070900003806,
+            "operaciones": 5
+          },
+          {
             "client_name": "ASHI S.A",
             "client_key": "ASHI",
             "facturacion_validada": 38001205.0,
             "ganancia_octopus": 2845610.0,
             "rentabilidad": 0.07488209913343537,
             "operaciones": 1
-          },
-          {
-            "client_name": "Escalum",
-            "client_key": "ESCALUM",
-            "facturacion_validada": 176136429.0,
-            "ganancia_octopus": 13134860.0,
-            "rentabilidad": 0.07457208071363818,
-            "operaciones": 3
           },
           {
             "client_name": "SAENZ VALIENTE & ASOCIADOS",
@@ -4122,10 +4122,10 @@
       }
     },
     "published_clients": 118,
-    "valid_operations_all_dates": 494,
+    "valid_operations_all_dates": 497,
     "operation_states": {
       "OK": 281,
-      "OK_FC_NETA": 188,
+      "OK_FC_NETA": 191,
       "OK_TRANSFERENCIA_1_2": 25,
       "DUPLICADO": 14,
       "REVISION": 10,

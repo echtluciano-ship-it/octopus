@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_successful_scan": "2026-12-30T00:04:37.609Z",
+  "last_successful_scan": "2026-12-30T02:47:19.563Z",
   "folders": {
     "pendientes/2026-07": "1osCORCkNaQC6YwtD5slDIHgDC5u823cn",
     "pendientes/2026-08": "1ZjwyNrRSLepLwt1oRlNAp4tnD_7zPxJY",
@@ -15918,23 +15918,56 @@
       "folder_period": "2026-12",
       "source_type": "pagos",
       "url": "https://drive.google.com/file/d/1cRuJyd3wKNOCMVFGrt0QyXEnndEZIPcv/view?usp=drivesdk"
+    },
+    "1438bHPEGSs5au4NHfJG6gwtyM2qVVxbL": {
+      "drive_id": "1438bHPEGSs5au4NHfJG6gwtyM2qVVxbL",
+      "name": "PHOTO-2026-12-29-23-16-21.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 17693,
+      "modified_time": "2026-12-30T02:46:30.677Z",
+      "folder_id": "1EXyIDWP2nxFIxnp4HSldvv8o774zKtSY",
+      "folder_period": "2026-12",
+      "source_type": "pendientes",
+      "url": "https://drive.google.com/file/d/1438bHPEGSs5au4NHfJG6gwtyM2qVVxbL/view?usp=drivesdk"
+    },
+    "191iJnYNNoG6HvNO-vSRusobmiVzReicJ": {
+      "drive_id": "191iJnYNNoG6HvNO-vSRusobmiVzReicJ",
+      "name": "PHOTO-2026-12-29-23-02-28.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 17453,
+      "modified_time": "2026-12-30T02:46:30.490Z",
+      "folder_id": "1EXyIDWP2nxFIxnp4HSldvv8o774zKtSY",
+      "folder_period": "2026-12",
+      "source_type": "pendientes",
+      "url": "https://drive.google.com/file/d/191iJnYNNoG6HvNO-vSRusobmiVzReicJ/view?usp=drivesdk"
+    },
+    "1FGG2WmOznRSWMMgvzM0Rb9cUtcFxQ-nX": {
+      "drive_id": "1FGG2WmOznRSWMMgvzM0Rb9cUtcFxQ-nX",
+      "name": "PHOTO-2026-12-29-22-54-02.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 17592,
+      "modified_time": "2026-12-30T02:46:14.878Z",
+      "folder_id": "1ABP5B59t76H7Mkhe5qLn0v02xseC8ScL",
+      "folder_period": "2027-01",
+      "source_type": "pendientes",
+      "url": "https://drive.google.com/file/d/1FGG2WmOznRSWMMgvzM0Rb9cUtcFxQ-nX/view?usp=drivesdk"
     }
   },
   "official_sources": {
     "facturacion_historica": {
       "drive_id": "13LybCGEaAD6e6cn9VTdoXD3N_-kbBjeV",
       "name": "FACTURACION OCTOPUS.xlsx",
-      "modified_time": "2026-12-29T19:05:40.639Z",
+      "modified_time": "2026-12-30T02:34:28.416Z",
       "checked_on": "2026-12-29",
-      "sha256": "a66fea25b355f599dca5b40918f3e0c3e1f4f5c0239fd77a1bf5f53ee13688bd",
+      "sha256": "801cc4030c615c534468e8476e4cba5f3ad9d785f796d9d4dab1ce03081d49b9",
       "url": "https://docs.google.com/spreadsheets/d/13LybCGEaAD6e6cn9VTdoXD3N_-kbBjeV/edit",
-      "verification": "Official XLSX revision downloaded and MD5 verified. All nonempty worksheet values unchanged. Evidence outputs/2026-12-29-1757/billing-diff.json. No accounting changes.",
-      "size_bytes": 575430
+      "verification": "Official XLSX revision downloaded and MD5 verified. All worksheet values unchanged. Evidence outputs/2026-12-29-2347/billing-diff.json. No accounting changes.",
+      "size_bytes": 579318
     }
   },
   "source_baseline": {
     "manual_legacy_sha256": "80af8347623eb486930bb5c480154497d47eabb7fb8c44881ef973a460a39c06",
-    "recorded_at": "2026-12-30T00:07:54+00:00"
+    "recorded_at": "2026-12-30T02:51:03+00:00"
   },
   "last_database_refresh": {
     "mode": "incremental",
