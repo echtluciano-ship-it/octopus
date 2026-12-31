@@ -1,9 +1,9 @@
 {
   "drive_id": "13LybCGEaAD6e6cn9VTdoXD3N_-kbBjeV",
   "name": "FACTURACION OCTOPUS.xlsx",
-  "modified_time": "2026-12-31T00:31:50.376Z",
-  "checked_on": "2026-12-30",
-  "sha256": "954eba550942f159a4fb17feeb49719dfaa28040838f5eb1d8a61ffe0b92c014",
+  "modified_time": "2026-12-31T12:36:52.680Z",
+  "checked_on": "2026-12-31",
+  "sha256": "1c6f900903a1ac1e43014d4c6009a60e780affae8402da5fcc238f7f6c495fa0",
   "url": "https://docs.google.com/spreadsheets/d/13LybCGEaAD6e6cn9VTdoXD3N_-kbBjeV/edit",
-  "verification": "Final live official revision MD5 verified after freshness check detected second save. All worksheet values unchanged in both revisions. Evidence outputs/2026-12-30-2133/billing-live-diff.json. No accounting changes."
+  "verification": "Official live XLSX revision downloaded and MD5 verified. All nonempty worksheet values unchanged. Evidence outputs/2026-12-31-1800/billing-diff.json. No accounting changes."
 }

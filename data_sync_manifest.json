@@ -1,14 +1,14 @@
 {
-  "database_sha256": "f96cd38fd173751cbef5541a56263777db172c939b03ff7eac57058a7f932206",
+  "database_sha256": "5840a97b234cab84df894d63aade5a5663ad44424f9dee46583150df261d2833",
   "source_sha256": {
-    "data/FACTURACION OCTOPUS.xlsx": "954eba550942f159a4fb17feeb49719dfaa28040838f5eb1d8a61ffe0b92c014",
-    "data/billing_source.json": "cf743317d21be9889262392fb8ae35b5898b99a6751151b963a3d4b33f02c554",
-    "manual_rentability_operations.csv": "29d7a27ff5eabf1de64ff166fae521976f18f03a157484bebad0df61c7d2fbd0",
+    "data/FACTURACION OCTOPUS.xlsx": "1c6f900903a1ac1e43014d4c6009a60e780affae8402da5fcc238f7f6c495fa0",
+    "data/billing_source.json": "11301f885a12563d483653d1b24eb27fa301d7f85d0be6e992177920c4178cdd",
+    "manual_rentability_operations.csv": "3922db85cc710e39eb9cb1864ccc2b67f571e960952e6b3a7c3fda269766440f",
     "client_aliases.csv": "71c096d285b41e1d27001352b853324489030e4333a52584f2ca93c0a61e4e7a",
-    "source_documents.csv": "485ff0bd5d1ec601f04c6653d519e6950f24bd0b3f6f87b7168dc740d4279fd3"
+    "source_documents.csv": "022e9cc7dfa3f05d61106a304cf4aa505272ca7f3bd1e62020b66832339da96c"
   },
   "controls": {
-    "as_of": "2026-12-30",
+    "as_of": "2026-12-31",
     "months": {
       "2025-01": {
         "billing_total": 1734932092.47,
@@ -3831,18 +3831,18 @@
       "2026-12": {
         "billing_total": 3389271997.21,
         "billing_records": 213,
-        "validated_net": 4099007476.0,
-        "profit": 242935095.0,
-        "profitability": 0.05926680944653149,
-        "valid_operations": 87,
+        "validated_net": 4139308068.0,
+        "profit": 244550806.0,
+        "profitability": 0.05908011725209915,
+        "valid_operations": 89,
         "rentability_ranking": [
           {
             "client_name": "MINETECH SRL",
             "client_key": "MINETECH",
-            "facturacion_validada": 9476470.0,
-            "ganancia_octopus": 896436.0,
-            "rentabilidad": 0.09459598352551109,
-            "operaciones": 1
+            "facturacion_validada": 16808100.0,
+            "ganancia_octopus": 1587038.0,
+            "rentabilidad": 0.094421023197149,
+            "operaciones": 2
           },
           {
             "client_name": "DGSAPIENS S.A.S",
@@ -4122,10 +4122,10 @@
       }
     },
     "published_clients": 118,
-    "valid_operations_all_dates": 499,
+    "valid_operations_all_dates": 501,
     "operation_states": {
       "OK": 281,
-      "OK_FC_NETA": 193,
+      "OK_FC_NETA": 195,
       "OK_TRANSFERENCIA_1_2": 25,
       "DUPLICADO": 14,
       "REVISION": 10,

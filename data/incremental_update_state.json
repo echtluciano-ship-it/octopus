@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_successful_scan": "2026-12-31T00:33:48.962Z",
+  "last_successful_scan": "2026-12-31T21:03:21.3940902Z",
   "folders": {
     "pendientes/2026-07": "1osCORCkNaQC6YwtD5slDIHgDC5u823cn",
     "pendientes/2026-08": "1ZjwyNrRSLepLwt1oRlNAp4tnD_7zPxJY",
@@ -16039,23 +16039,45 @@
       "folder_period": "2027-01",
       "source_type": "pendientes",
       "url": "https://drive.google.com/file/d/1DcpABJgUrdNch4GTn_iTMpfCGTjdXBdN/view?usp=drivesdk"
+    },
+    "1XODAU5dvl-xKEPg4zKKEyZDFgWbPEkaL": {
+      "drive_id": "1XODAU5dvl-xKEPg4zKKEyZDFgWbPEkaL",
+      "name": "PHOTO-2026-12-31-12-13-48.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 464786,
+      "modified_time": "2026-12-31T17:24:29.618Z",
+      "folder_id": "1ABP5B59t76H7Mkhe5qLn0v02xseC8ScL",
+      "folder_period": "2027-01",
+      "source_type": "pendientes",
+      "url": "https://drive.google.com/file/d/1XODAU5dvl-xKEPg4zKKEyZDFgWbPEkaL/view?usp=drivesdk"
+    },
+    "1qbXR0NgGIAOMRxTb8dvhUcUR9K_Ov1RZ": {
+      "drive_id": "1qbXR0NgGIAOMRxTb8dvhUcUR9K_Ov1RZ",
+      "name": "PHOTO-2026-12-30-23-01-30.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 13659,
+      "modified_time": "2026-12-31T02:13:07.418Z",
+      "folder_id": "1EXyIDWP2nxFIxnp4HSldvv8o774zKtSY",
+      "folder_period": "2026-12",
+      "source_type": "pendientes",
+      "url": "https://drive.google.com/file/d/1qbXR0NgGIAOMRxTb8dvhUcUR9K_Ov1RZ/view?usp=drivesdk"
     }
   },
   "official_sources": {
     "facturacion_historica": {
       "drive_id": "13LybCGEaAD6e6cn9VTdoXD3N_-kbBjeV",
       "name": "FACTURACION OCTOPUS.xlsx",
-      "modified_time": "2026-12-31T00:31:50.376Z",
-      "checked_on": "2026-12-30",
-      "sha256": "954eba550942f159a4fb17feeb49719dfaa28040838f5eb1d8a61ffe0b92c014",
+      "modified_time": "2026-12-31T12:36:52.680Z",
+      "checked_on": "2026-12-31",
+      "sha256": "1c6f900903a1ac1e43014d4c6009a60e780affae8402da5fcc238f7f6c495fa0",
       "url": "https://docs.google.com/spreadsheets/d/13LybCGEaAD6e6cn9VTdoXD3N_-kbBjeV/edit",
-      "verification": "Final live official revision MD5 verified after freshness check detected second save. All worksheet values unchanged in both revisions. Evidence outputs/2026-12-30-2133/billing-live-diff.json. No accounting changes.",
-      "size_bytes": 579837
+      "verification": "Official live XLSX revision downloaded and MD5 verified. All nonempty worksheet values unchanged. Evidence outputs/2026-12-31-1800/billing-diff.json. No accounting changes.",
+      "size_bytes": 576304
     }
   },
   "source_baseline": {
     "manual_legacy_sha256": "80af8347623eb486930bb5c480154497d47eabb7fb8c44881ef973a460a39c06",
-    "recorded_at": "2026-12-31T00:38:58+00:00"
+    "recorded_at": "2026-12-31T21:07:00+00:00"
   },
   "last_database_refresh": {
     "mode": "incremental",
@@ -16148,35 +16170,29 @@
     "publication_evidence": "Final GitHub/Render result in automation memory and outputs/2026-11-27-evening-update/result.json."
   },
   "last_run_summary": {
-    "scan_started_at": "2026-12-03T20:17:12.306Z",
-    "scanned_candidates": 36,
-    "known_unchanged": 20,
-    "new": 16,
-    "modified_content_documents": 0,
+    "detected": 252,
+    "known": 250,
+    "new": 2,
+    "modified": 0,
     "duplicates": 0,
-    "new_rentability_operations": 8,
-    "effective_today": 2,
-    "future_operations": 6,
-    "new_document_reviews": 1,
-    "previous_rentability_reviews": 3,
-    "billing_changed": true,
-    "billing_added": 4,
-    "billing_net_added": 103348119.59,
-    "affected_months": [
-      "2026-12"
-    ],
+    "valid_operations_added": 2,
+    "new_review": 0,
+    "review_total": 27,
     "affected_clients": [
-      "Drogueria Meta",
-      "Proteccion Inteligente",
-      "Ovniplast",
-      "LABORATORIOS JAYOR S.R.L.",
-      "ASOCIACION DEL PERSONAL AERO"
+      "DAUMAS MOTOFLEX",
+      "MINETECH"
     ],
-    "evidence": "outputs\\2026-12-03-evening",
-    "tests": "29 passed",
-    "verify_sync": "PASS 2026-12-03;live SHA matched;24months;109published clients",
-    "local_smoke": "PASS December metrics and rankings;Drogueria Meta,Ovniplast,Proteccion Inteligente cards. Existing dark contrast/clipped long metrics remain; full DOM values compared.",
-    "review": "OP205 HYF: one cent discrepancy between OP and bank receipt. Prior Stay Home alias unresolved.",
-    "date_resolution": "OP201 provides18+19December;19December used as last same-month maturity; original board18December retained in reference and note."
+    "affected_months": [
+      "2026-12",
+      "2027-01"
+    ],
+    "billing_values_changed": false,
+    "billing_revision_changed": true,
+    "date_effect": "Existing Minetech Espora operation net7331630/profit690602 becomes effective31Dec2026; no new source row.",
+    "status": "LOCAL_VERIFIED",
+    "tests_passed": 29,
+    "verify_sync_as_of": "2026-12-31",
+    "published_clients": 118,
+    "local_visual_verified": true
   }
 }
