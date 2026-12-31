@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_successful_scan": "2026-12-30T21:03:50.068Z",
+  "last_successful_scan": "2026-12-31T00:33:48.962Z",
   "folders": {
     "pendientes/2026-07": "1osCORCkNaQC6YwtD5slDIHgDC5u823cn",
     "pendientes/2026-08": "1ZjwyNrRSLepLwt1oRlNAp4tnD_7zPxJY",
@@ -16017,23 +16017,45 @@
       "folder_period": "2027-01",
       "source_type": "pagos",
       "url": "https://drive.google.com/file/d/1Yu6sxXklL9vNyzqTDyyt4DB-c53tS0M6/view?usp=drivesdk"
+    },
+    "1CCK4CzqPTp9hlqgl2r-VU1w6w0_IljbS": {
+      "drive_id": "1CCK4CzqPTp9hlqgl2r-VU1w6w0_IljbS",
+      "name": "PHOTO-2026-12-30-21-08-18.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 17754,
+      "modified_time": "2026-12-31T00:33:04.495Z",
+      "folder_id": "1ABP5B59t76H7Mkhe5qLn0v02xseC8ScL",
+      "folder_period": "2027-01",
+      "source_type": "pendientes",
+      "url": "https://drive.google.com/file/d/1CCK4CzqPTp9hlqgl2r-VU1w6w0_IljbS/view?usp=drivesdk"
+    },
+    "1DcpABJgUrdNch4GTn_iTMpfCGTjdXBdN": {
+      "drive_id": "1DcpABJgUrdNch4GTn_iTMpfCGTjdXBdN",
+      "name": "PHOTO-2026-12-30-17-33-39.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 334614,
+      "modified_time": "2026-12-30T23:15:25.423Z",
+      "folder_id": "1ABP5B59t76H7Mkhe5qLn0v02xseC8ScL",
+      "folder_period": "2027-01",
+      "source_type": "pendientes",
+      "url": "https://drive.google.com/file/d/1DcpABJgUrdNch4GTn_iTMpfCGTjdXBdN/view?usp=drivesdk"
     }
   },
   "official_sources": {
     "facturacion_historica": {
       "drive_id": "13LybCGEaAD6e6cn9VTdoXD3N_-kbBjeV",
       "name": "FACTURACION OCTOPUS.xlsx",
-      "modified_time": "2026-12-30T18:35:37.565Z",
+      "modified_time": "2026-12-31T00:31:50.376Z",
       "checked_on": "2026-12-30",
-      "sha256": "1badf4972034c4cbdc112863379d92f7bf016f5ef1635195dafb48002f528c5c",
+      "sha256": "954eba550942f159a4fb17feeb49719dfaa28040838f5eb1d8a61ffe0b92c014",
       "url": "https://docs.google.com/spreadsheets/d/13LybCGEaAD6e6cn9VTdoXD3N_-kbBjeV/edit",
-      "verification": "Official live revision MD5 verified.16 new December invoice rows;no removed invoices. Evidence outputs/2026-12-30-1800/billing-diff.json. Existing names and source values preserved.",
-      "size_bytes": 575914
+      "verification": "Final live official revision MD5 verified after freshness check detected second save. All worksheet values unchanged in both revisions. Evidence outputs/2026-12-30-2133/billing-live-diff.json. No accounting changes.",
+      "size_bytes": 579837
     }
   },
   "source_baseline": {
     "manual_legacy_sha256": "80af8347623eb486930bb5c480154497d47eabb7fb8c44881ef973a460a39c06",
-    "recorded_at": "2026-12-30T21:08:30+00:00"
+    "recorded_at": "2026-12-31T00:38:58+00:00"
   },
   "last_database_refresh": {
     "mode": "incremental",
