@@ -1,0 +1,220 @@
+- link "Skip to main content":
+  - /url: "#stMain"
+- banner:
+  - button "Main menu":
+- main:
+  - heading "Base de Clientes" [level=1]:
+    - text: Base de Clientes
+    - link "Link to heading":
+      - /url: "#base-de-clientes"
+  - heading "Inicio Ejecutivo" [level=3]:
+    - text: Inicio Ejecutivo
+    - link "Link to heading":
+      - /url: "#inicio-ejecutivo"
+  - combobox "Mes": Diciembre 2026
+  - button "Open":
+  - generic: Facturacion total
+  - generic: $ 3.389.271.997
+  - generic: Facturacion con rentabilidad
+  - generic: $ 4.139.308.068
+  - generic: Ganancia Octopus
+  - generic: $ 244.550.806
+  - generic: Rentabilidad global
+  - generic: 5.91%
+  - paragraph: Facturacion total es el historico del mes. Rentabilidad usa 89 operaciones validadas.
+  - separator
+  - heading "Rankings" [level=3]:
+    - text: Rankings
+    - link "Link to heading":
+      - /url: "#rankings"
+  - paragraph: Ver
+  - radiogroup "Ver":
+    - radio "Top 5"
+    - paragraph: Top 5
+    - radio "Top 10"
+    - paragraph: Top 10
+    - radio "Top 20" [checked] [active]
+    - paragraph: Top 20
+  - generic: Por rentabilidad
+  - generic: "1"
+  - generic: MINETECH SRL
+  - generic: 9.44% · $ 16.808.100 · $ 1.587.038
+  - generic: "2"
+  - generic: DGSAPIENS S.A.S
+  - generic: 8.92% · $ 6.204.520 · $ 553.208
+  - generic: "3"
+  - generic: Medipremium
+  - generic: 8.44% · $ 31.658.324 · $ 2.670.708
+  - generic: "4"
+  - generic: Medical Cross
+  - generic: 8.43% · $ 22.972.912 · $ 1.935.574
+  - generic: "5"
+  - generic: Cemair
+  - generic: 8.19% · $ 6.580.650 · $ 539.024
+  - generic: "6"
+  - generic: Medicaid
+  - generic: 8.18% · $ 3.113.600 · $ 254.682
+  - generic: "7"
+  - generic: Imágenes del Parque
+  - generic: 7.96% · $ 12.303.460 · $ 979.797
+  - generic: "8"
+  - generic: DIXI EVENTOS S.R.L.
+  - generic: 7.94% · $ 18.773.539 · $ 1.490.698
+  - generic: "9"
+  - generic: FV HOLDING SRL
+  - generic: 7.93% · $ 65.555.986 · $ 5.199.883
+  - generic: "10"
+  - generic: Escalum
+  - generic: 7.58% · $ 232.105.996 · $ 17.591.478
+  - generic: "11"
+  - generic: ASHI S.A
+  - generic: 7.49% · $ 38.001.205 · $ 2.845.610
+  - generic: "12"
+  - generic: SAENZ VALIENTE & ASOCIADOS
+  - generic: 7.23% · $ 72.988.750 · $ 5.278.113
+  - generic: "13"
+  - generic: Draconis
+  - generic: 7.19% · $ 47.880.863 · $ 3.442.864
+  - generic: "14"
+  - generic: LABORATORIOS JAYOR S.R.L.
+  - generic: 7.09% · $ 275.637.553 · $ 19.534.360
+  - generic: "15"
+  - generic: LANIADO LAZARO DANIEL
+  - generic: 6.99% · $ 4.811.779 · $ 336.247
+  - generic: "16"
+  - generic: MAGTIK S A
+  - generic: 6.98% · $ 28.127.720 · $ 1.964.460
+  - generic: "17"
+  - generic: Fundacion Soldados
+  - generic: 6.95% · $ 31.330.692 · $ 2.178.110
+  - generic: "18"
+  - generic: HT CONTENIDOS S. A.
+  - generic: 6.95% · $ 8.600.812 · $ 597.928
+  - generic: "19"
+  - generic: Vega y Camji
+  - generic: 6.93% · $ 26.941.480 · $ 1.868.176
+  - generic: "20"
+  - generic: Aeronáuticos
+  - generic: 6.92% · $ 20.113.548 · $ 1.392.630
+  - generic: Por facturacion
+  - generic: "1"
+  - generic: Ovniplast
+  - generic: $ 272.754.511
+  - generic: "2"
+  - generic: Wolfpack
+  - generic: $ 253.605.857
+  - generic: "3"
+  - generic: LABORATORIOS JAYOR S.R.L.
+  - generic: $ 203.543.487
+  - generic: "4"
+  - generic: PLUS NOA SA
+  - generic: $ 190.000.285
+  - generic: "5"
+  - generic: Alimentos Viandas
+  - generic: $ 179.945.864
+  - generic: "6"
+  - generic: DAUMAS MOTOFLEX S.R.L.
+  - generic: $ 165.289.256
+  - generic: "7"
+  - generic: TEYLEM SA
+  - generic: $ 164.914.522
+  - generic: "8"
+  - generic: Centro Médico Amenabar
+  - generic: $ 160.020.936
+  - generic: "9"
+  - generic: PLUS VIDA SRL
+  - generic: $ 141.507.325
+  - generic: "10"
+  - generic: LUIS ARCEO S. R. L.
+  - generic: $ 137.141.752
+  - generic: "11"
+  - generic: SOLMARA S.A
+  - generic: $ 117.560.675
+  - generic: "12"
+  - generic: Drogueria Meta
+  - generic: $ 100.062.122
+  - generic: "13"
+  - generic: Protección Inteligente
+  - generic: $ 100.014.071
+  - generic: "14"
+  - generic: PILAR S.A.
+  - generic: $ 100.007.582
+  - generic: "15"
+  - generic: LOGISTICAL S. A.
+  - generic: $ 98.681.487
+  - generic: "16"
+  - generic: Vega y Camji
+  - generic: $ 87.042.481
+  - generic: "17"
+  - generic: SAENZ VALIENTE & ASOCIADOS
+  - generic: $ 72.988.751
+  - generic: "18"
+  - generic: MUTUAL ASOCIACION DE CONDUCTORES
+  - generic: $ 66.113.694
+  - generic: "19"
+  - generic: FV HOLDING SRL
+  - generic: $ 65.555.987
+  - generic: "20"
+  - generic: ACTIVASALUD S.R.L
+  - generic: $ 64.790.743
+  - separator
+  - paragraph: Buscar cliente
+  - textbox "Buscar cliente":
+    - /placeholder: Nombre del cliente
+  - button "Actualizar datos":
+    - paragraph: Actualizar datos
+  - heading "Clientes" [level=3]:
+    - text: Clientes
+    - link "Link to heading":
+      - /url: "#clientes"
+  - paragraph: 118 encontrados
+  - combobox "Seleccionar": ACMED
+  - button "Open":
+  - heading "ACMED" [level=3]:
+    - text: ACMED
+    - link "Link to heading":
+      - /url: "#acmed"
+  - paragraph: Estado
+  - paragraph: Inactivo
+  - paragraph: Rentabilidad actual
+  - paragraph: 7.92%
+  - paragraph: Facturacion neta
+  - paragraph: $ 20.843.586
+  - paragraph: Ganancia acumulada
+  - paragraph: $ 1.651.129
+  - paragraph: Ultima operacion
+  - paragraph: 2026-08-25
+  - paragraph: Ultimo mes
+  - paragraph: 2026-08
+  - paragraph: Canales
+  - paragraph: Espora
+  - paragraph: Meses sin operar
+  - paragraph: "4"
+  - paragraph: Cuadros validos
+  - paragraph: "2"
+  - paragraph: Meses en los que opero
+  - paragraph: 2026-07, 2026-08
+  - heading "Canales" [level=3]:
+    - text: Canales
+    - link "Link to heading":
+      - /url: "#canales"
+  - button "Show/hide columns":
+  - button "Download as CSV":
+  - button "Search":
+  - button "Fullscreen":
+  - heading "Datos mensuales" [level=3]:
+    - text: Datos mensuales
+    - link "Link to heading":
+      - /url: "#datos-mensuales"
+  - button "Show/hide columns":
+  - button "Download as CSV":
+  - button "Search":
+  - button "Fullscreen":
+  - heading "Trazabilidad" [level=3]:
+    - text: Trazabilidad
+    - link "Link to heading":
+      - /url: "#trazabilidad"
+  - button "Show/hide columns":
+  - button "Download as CSV":
+  - button "Search":
+  - button "Fullscreen":

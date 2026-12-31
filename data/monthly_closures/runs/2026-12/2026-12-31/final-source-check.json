@@ -1,0 +1,36 @@
+{
+  "checked_at": "2026-12-31 23:11:43 UTC",
+  "folders": [
+    {
+      "folder": "pendJan",
+      "count": 9,
+      "unchanged": true
+    },
+    {
+      "folder": "payJan",
+      "count": 6,
+      "unchanged": true
+    },
+    {
+      "folder": "pendNov",
+      "count": 83,
+      "unchanged": true
+    },
+    {
+      "folder": "pendDec",
+      "count": 96,
+      "unchanged": true
+    },
+    {
+      "folder": "payDec",
+      "count": 141,
+      "unchanged": true
+    },
+    {
+      "folder": "payNov",
+      "count": 163,
+      "unchanged": true
+    }
+  ],
+  "billing_unchanged": true
+}

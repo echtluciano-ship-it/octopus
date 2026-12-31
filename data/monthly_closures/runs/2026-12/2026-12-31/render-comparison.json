@@ -1,0 +1,214 @@
+{
+  "four_indicators": true,
+  "operations": 89,
+  "clients": 118,
+  "top20": [
+    {
+      "kind": "billing",
+      "client": "Ovniplast",
+      "match": true
+    },
+    {
+      "kind": "billing",
+      "client": "Wolfpack",
+      "match": true
+    },
+    {
+      "kind": "billing",
+      "client": "LABORATORIOS JAYOR S.R.L.",
+      "match": true
+    },
+    {
+      "kind": "billing",
+      "client": "PLUS NOA SA",
+      "match": true
+    },
+    {
+      "kind": "billing",
+      "client": "Alimentos Viandas",
+      "match": true
+    },
+    {
+      "kind": "billing",
+      "client": "DAUMAS MOTOFLEX S.R.L.",
+      "match": true
+    },
+    {
+      "kind": "billing",
+      "client": "TEYLEM SA",
+      "match": true
+    },
+    {
+      "kind": "billing",
+      "client": "Centro Médico Amenabar",
+      "match": true
+    },
+    {
+      "kind": "billing",
+      "client": "PLUS VIDA SRL",
+      "match": true
+    },
+    {
+      "kind": "billing",
+      "client": "LUIS ARCEO S. R. L.",
+      "match": true
+    },
+    {
+      "kind": "billing",
+      "client": "SOLMARA S.A",
+      "match": true
+    },
+    {
+      "kind": "billing",
+      "client": "Drogueria Meta",
+      "match": true
+    },
+    {
+      "kind": "billing",
+      "client": "Protección Inteligente",
+      "match": true
+    },
+    {
+      "kind": "billing",
+      "client": "PILAR S.A.",
+      "match": true
+    },
+    {
+      "kind": "billing",
+      "client": "LOGISTICAL S. A.",
+      "match": true
+    },
+    {
+      "kind": "billing",
+      "client": "Vega y Camji",
+      "match": true
+    },
+    {
+      "kind": "billing",
+      "client": "SAENZ VALIENTE & ASOCIADOS",
+      "match": true
+    },
+    {
+      "kind": "billing",
+      "client": "MUTUAL ASOCIACION DE CONDUCTORES",
+      "match": true
+    },
+    {
+      "kind": "billing",
+      "client": "FV HOLDING SRL",
+      "match": true
+    },
+    {
+      "kind": "billing",
+      "client": "ACTIVASALUD S.R.L",
+      "match": true
+    },
+    {
+      "kind": "rentability",
+      "client": "MINETECH SRL",
+      "match": true
+    },
+    {
+      "kind": "rentability",
+      "client": "DGSAPIENS S.A.S",
+      "match": true
+    },
+    {
+      "kind": "rentability",
+      "client": "Medipremium",
+      "match": true
+    },
+    {
+      "kind": "rentability",
+      "client": "Medical Cross",
+      "match": true
+    },
+    {
+      "kind": "rentability",
+      "client": "Cemair",
+      "match": true
+    },
+    {
+      "kind": "rentability",
+      "client": "Medicaid",
+      "match": true
+    },
+    {
+      "kind": "rentability",
+      "client": "Imágenes del Parque",
+      "match": true
+    },
+    {
+      "kind": "rentability",
+      "client": "DIXI EVENTOS S.R.L.",
+      "match": true
+    },
+    {
+      "kind": "rentability",
+      "client": "FV HOLDING SRL",
+      "match": true
+    },
+    {
+      "kind": "rentability",
+      "client": "Escalum",
+      "match": true
+    },
+    {
+      "kind": "rentability",
+      "client": "ASHI S.A",
+      "match": true
+    },
+    {
+      "kind": "rentability",
+      "client": "SAENZ VALIENTE & ASOCIADOS",
+      "match": true
+    },
+    {
+      "kind": "rentability",
+      "client": "Draconis",
+      "match": true
+    },
+    {
+      "kind": "rentability",
+      "client": "LABORATORIOS JAYOR S.R.L.",
+      "match": true
+    },
+    {
+      "kind": "rentability",
+      "client": "LANIADO LAZARO DANIEL",
+      "match": true
+    },
+    {
+      "kind": "rentability",
+      "client": "MAGTIK S A",
+      "match": true
+    },
+    {
+      "kind": "rentability",
+      "client": "Fundacion Soldados",
+      "match": true
+    },
+    {
+      "kind": "rentability",
+      "client": "HT CONTENIDOS S. A.",
+      "match": true
+    },
+    {
+      "kind": "rentability",
+      "client": "Vega y Camji",
+      "match": true
+    },
+    {
+      "kind": "rentability",
+      "client": "Aeronáuticos",
+      "match": true
+    }
+  ],
+  "minetech_card_verified": true,
+  "data_unchanged_by_documentary_refresh": {
+    "billing_operations": true,
+    "rentability_operations": true,
+    "monthly_metrics": true,
+    "clients": true
+  }
+}

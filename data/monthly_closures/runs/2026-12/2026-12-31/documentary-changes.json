@@ -1,0 +1,94 @@
+[
+  {
+    "before": {
+      "drive_id": "1IuF_iTQYRxRnrZPU-TtxdX-iU2ZqUCx3",
+      "file_name": "23328254794_011_00001_00000005.pdf",
+      "mime_type": "application/pdf",
+      "size_bytes": 0,
+      "sha256": "",
+      "visual_sha256": "",
+      "detected_at": "2026-11-03T04:12:29.160682Z",
+      "folder_id": "1hrkaiIoIidXz9_PhtfaUX8iSrVsiDN3h",
+      "folder_period": "",
+      "operation_ref": "",
+      "status": "REVISION",
+      "duplicate_of": "",
+      "duplicate_reason": "",
+      "source_url": "https://drive.google.com/file/d/1IuF_iTQYRxRnrZPU-TtxdX-iU2ZqUCx3/view",
+      "note": "PDF suelto en la raiz de Pendientes. No es publico y no pudo abrirse con los accesos disponibles; no alimenta calculos hasta poder verificarlo."
+    },
+    "after": {
+      "drive_id": "1IuF_iTQYRxRnrZPU-TtxdX-iU2ZqUCx3",
+      "file_name": "23328254794_011_00001_00000005.pdf",
+      "mime_type": "application/pdf",
+      "size_bytes": 85600,
+      "sha256": "b66a146a8d02922fd44b6e0c46f428de20665cfe4578185bdf86e03fdb3a0951",
+      "visual_sha256": "",
+      "detected_at": "2026-11-03T04:12:29.160682Z",
+      "folder_id": "1hrkaiIoIidXz9_PhtfaUX8iSrVsiDN3h",
+      "folder_period": "",
+      "operation_ref": "",
+      "status": "NO_PROCESAR",
+      "duplicate_of": "",
+      "duplicate_reason": "",
+      "source_url": "https://drive.google.com/file/d/1IuF_iTQYRxRnrZPU-TtxdX-iU2ZqUCx3/view",
+      "note": "Cierre31Dic2026: acceso resuelto con conector oficial, tres paginas original/duplicado/triplicado verificadas. Factura C00001-00000005 BANEGAS ERICA a DROGUERIA VIP SRL, honorarios1970000, emision/periodo/vencimiento27Oct2026. 06Nov es vencimiento CAE, no fecha economica. Documento contextual ajeno a cuadros de rentabilidad; no incorpora facturacion oficial ni ganancia, no multiplica importe por las tres copias. NO_PROCESAR para calculos, trazabilidad conservada; fuera del cierre diciembre. Antecedente REVISION por falta de acceso superado."
+    }
+  },
+  {
+    "before": null,
+    "after": {
+      "drive_id": "1nT-8efAPBrP1n7puiv71H52AJwKvJOOq",
+      "file_name": "PHOTO-2026-12-01-11-09-01.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 201088,
+      "sha256": "b169a284e7a39fd5e3d6dd4ca1ecbf38bd9da396f8e797210f12f9a3dc80156a",
+      "visual_sha256": "82e4b8269b0199715e9d204698986460dc842d8b65edb1fca22997f9e464ea6a",
+      "detected_at": "2026-12-31T23:06:20+00:00",
+      "folder_id": "1wN4I1kRPqUWaqJUT7q02Kmc4X4CPM6Ye",
+      "folder_period": "2026-11",
+      "operation_ref": "",
+      "status": "OK_PAGOS_SUPPORT",
+      "duplicate_of": "",
+      "duplicate_reason": "",
+      "source_url": "https://drive.google.com/file/d/1nT-8efAPBrP1n7puiv71H52AJwKvJOOq/view",
+      "note": "Cierre31Dic2026: OP00031787 IMPLAN MED SRL a EL FARO DIECIOCHO DE TANDIL, pago a cuenta20000000. Cheque Credicoop41254978 emision/vencimiento28Nov2026. Imputa FC A0001-00000054 del29Oct2026, fecha aplicacion28Nov2026. Inspeccion visual completa; nombre de archivo01Dic no determina mes. Respaldo noviembre, sin FCneta/ganancia ni nueva operacion; no inferir acreditacion. Antecedente comercial15Dic revisado, ahora incorporado al registro documental."
+    }
+  },
+  {
+    "before": {
+      "drive_id": "1NbruGbmRcACFTO8uhVQM3NcyEvadxsOK",
+      "file_name": "PHOTO-2026-12-14-14-41-33.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 11578,
+      "sha256": "3e3fd1ef7863f53229889700bffd2ed133afe5d59964eea07ce173c99c1f0f78",
+      "visual_sha256": "9a54b3fb424a9a415a2692d4d93143eadaad78fe1b2ba77fb8acc564ab2e6050",
+      "detected_at": "2026-12-14T19:08:25.040Z",
+      "folder_id": "1VWboZBnCz9_TAslOuI4OzZS5WpfVhx9q",
+      "folder_period": "2026-12",
+      "operation_ref": "Drive pagos 2026-12/PHOTO-2026-12-14-14-41-33.jpg#drive_id_1NbruGbmRcACFTO8uhVQM3NcyEvadxsOK",
+      "status": "REVISION",
+      "duplicate_of": "",
+      "duplicate_reason": "",
+      "source_url": "https://drive.google.com/file/d/1NbruGbmRcACFTO8uhVQM3NcyEvadxsOK/view?usp=drivesdk",
+      "note": "Aclaracion transmitida por Luciano respecto de la captura: \"Esto paga Ashi semana q viene\". ASHI identificado como pagador por informacion humana; pago anunciado para la semana siguiente al mensaje, sin dia exacto confirmado. No convertir la expresion relativa en una fecha economica. Falta cuadro de rentabilidad e interpretacion documental suficiente del importe45221434.69/FC132; no tratarlo como ganancia ni duplicar facturacion. Mantener REVISION a la espera del cuadro y respaldo; no reiterar la pregunta inicial sobre quien paga. No unificar el proveedor EL FARO DIECIOCHO con el cliente ASHI. Evidencia data/human_decisions/grupo-l-y-ashi-2026-12-15.json. Antecedente previo (superado solo en lo aclarado): Captura recortada: EL FARO DIECIOCHO DE TANDIL S.R.L. FC132,45221434.69,real. Sin fecha,canal,cuadro ni identidad de pago suficientes. Sin cruce inequivoco en Facturacion Historica. Consulta a Luciano pendiente; no incorporar operacion ni modificar importes por inferencia. Inspeccion visual completa. Identidad documental comprobada. Faltantes no convertidos en cero. Respaldos 29/12/2026: ASHI SA a El Faro Dieciocho de Tandil, OP 563000018 emitida 17/12, FC 00004-00000131 del 31/08/2026 total 45981458.80, retencion RG489 755544.06, pago neto 45225914.74 = ECHEQ268 por 45221434.70 vence23/12 + transferencia4480.04 del17/12. Historica ASHI/Faro18 FC131 neto38001205.62 coincide certificado. Captura anterior 1NbruGbmRcACFTO8uhVQM3NcyEvadxsOK dice FC132 y45221434.69, diferencia documental de factura y0.01; no vincular inequivocamente ni levantar REVISION. Sin cuadro ni ganancia, no crear operacion de rentabilidad ni factura. Fecha mas lejana del respaldo23/12; no modificar agosto de facturacion."
+    },
+    "after": {
+      "drive_id": "1NbruGbmRcACFTO8uhVQM3NcyEvadxsOK",
+      "file_name": "PHOTO-2026-12-14-14-41-33.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 11578,
+      "sha256": "3e3fd1ef7863f53229889700bffd2ed133afe5d59964eea07ce173c99c1f0f78",
+      "visual_sha256": "9a54b3fb424a9a415a2692d4d93143eadaad78fe1b2ba77fb8acc564ab2e6050",
+      "detected_at": "2026-12-14T19:08:25.040Z",
+      "folder_id": "1VWboZBnCz9_TAslOuI4OzZS5WpfVhx9q",
+      "folder_period": "2026-12",
+      "operation_ref": "Drive pagos 2026-12/PHOTO-2026-12-14-14-41-33.jpg#drive_id_1NbruGbmRcACFTO8uhVQM3NcyEvadxsOK",
+      "status": "REVISION",
+      "duplicate_of": "",
+      "duplicate_reason": "",
+      "source_url": "https://drive.google.com/file/d/1NbruGbmRcACFTO8uhVQM3NcyEvadxsOK/view?usp=drivesdk",
+      "note": "Cierre31Dic2026: cuadro ASHI Faro18 ya incorporado y validado, Drive19SzOg4fyTVQD3l4ir4uFA1BcFb6NQDDP, fecha23Dic,FCneta38001205,ganancia2845610; no solicitar nuevamente cuadro ni identidad ASHI. Esta captura sigue REVISION exclusivamente por FC132 frente a FC131 de OP563000018 y diferencia0.01 del cheque. No duplica operacion ni modifica agosto de Facturacion Historica. Antecedente documental: Aclaracion transmitida por Luciano respecto de la captura: \"Esto paga Ashi semana q viene\". ASHI identificado como pagador por informacion humana; pago anunciado para la semana siguiente al mensaje, sin dia exacto confirmado. No convertir la expresion relativa en una fecha economica. Falta cuadro de rentabilidad e interpretacion documental suficiente del importe45221434.69/FC132; no tratarlo como ganancia ni duplicar facturacion. Mantener REVISION a la espera del cuadro y respaldo; no reiterar la pregunta inicial sobre quien paga. No unificar el proveedor EL FARO DIECIOCHO con el cliente ASHI. Evidencia data/human_decisions/grupo-l-y-ashi-2026-12-15.json. Antecedente previo (superado solo en lo aclarado): Captura recortada: EL FARO DIECIOCHO DE TANDIL S.R.L. FC132,45221434.69,real. Sin fecha,canal,cuadro ni identidad de pago suficientes. Sin cruce inequivoco en Facturacion Historica. Consulta a Luciano pendiente; no incorporar operacion ni modificar importes por inferencia. Inspeccion visual completa. Identidad documental comprobada. Faltantes no convertidos en cero. Respaldos 29/12/2026: ASHI SA a El Faro Dieciocho de Tandil, OP 563000018 emitida 17/12, FC 00004-00000131 del 31/08/2026 total 45981458.80, retencion RG489 755544.06, pago neto 45225914.74 = ECHEQ268 por 45221434.70 vence23/12 + transferencia4480.04 del17/12. Historica ASHI/Faro18 FC131 neto38001205.62 coincide certificado. Captura anterior 1NbruGbmRcACFTO8uhVQM3NcyEvadxsOK dice FC132 y45221434.69, diferencia documental de factura y0.01; no vincular inequivocamente ni levantar REVISION. Sin cuadro ni ganancia, no crear operacion de rentabilidad ni factura. Fecha mas lejana del respaldo23/12; no modificar agosto de facturacion."
+    }
+  }
+]

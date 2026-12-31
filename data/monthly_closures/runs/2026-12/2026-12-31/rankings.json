@@ -1,0 +1,660 @@
+{
+  "billing": [
+    {
+      "client_name": "Ovniplast",
+      "client_key": "OVNIPLAST",
+      "facturacion": 272754511.14,
+      "registros": 17
+    },
+    {
+      "client_name": "Wolfpack",
+      "client_key": "WOLFPACK",
+      "facturacion": 253605857.32,
+      "registros": 10
+    },
+    {
+      "client_name": "LABORATORIOS JAYOR S.R.L.",
+      "client_key": "LABORATORIOS JAYOR",
+      "facturacion": 203543487.24,
+      "registros": 7
+    },
+    {
+      "client_name": "PLUS NOA SA",
+      "client_key": "PLUS NOA",
+      "facturacion": 190000285.37,
+      "registros": 14
+    },
+    {
+      "client_name": "Alimentos Viandas",
+      "client_key": "ALIMENTOS VIANDAS",
+      "facturacion": 179945864.26999998,
+      "registros": 11
+    },
+    {
+      "client_name": "DAUMAS MOTOFLEX S.R.L.",
+      "client_key": "DAUMAS MOTOFLEX",
+      "facturacion": 165289256.19,
+      "registros": 5
+    },
+    {
+      "client_name": "TEYLEM SA",
+      "client_key": "TEYLEM",
+      "facturacion": 164914522.36,
+      "registros": 7
+    },
+    {
+      "client_name": "Centro Médico Amenabar",
+      "client_key": "CENTRO MEDICO AMENABAR",
+      "facturacion": 160020935.57,
+      "registros": 15
+    },
+    {
+      "client_name": "PLUS VIDA SRL",
+      "client_key": "PLUS VIDA",
+      "facturacion": 141507325.32999998,
+      "registros": 4
+    },
+    {
+      "client_name": "LUIS ARCEO S. R. L.",
+      "client_key": "LUIS ARCEO",
+      "facturacion": 137141752.25,
+      "registros": 6
+    },
+    {
+      "client_name": "SOLMARA S.A",
+      "client_key": "SOLMARA",
+      "facturacion": 117560675.44,
+      "registros": 5
+    },
+    {
+      "client_name": "Drogueria Meta",
+      "client_key": "DROGUERIA META",
+      "facturacion": 100062122.14,
+      "registros": 6
+    },
+    {
+      "client_name": "Protección Inteligente",
+      "client_key": "PROTECCION INTELIGENTE",
+      "facturacion": 100014071.24,
+      "registros": 2
+    },
+    {
+      "client_name": "PILAR S.A.",
+      "client_key": "PILAR",
+      "facturacion": 100007581.97,
+      "registros": 9
+    },
+    {
+      "client_name": "LOGISTICAL S. A.",
+      "client_key": "LOGISTICAL",
+      "facturacion": 98681487.3,
+      "registros": 8
+    },
+    {
+      "client_name": "Vega y Camji",
+      "client_key": "VEGA Y CAMJI",
+      "facturacion": 87042481.22,
+      "registros": 3
+    },
+    {
+      "client_name": "SAENZ VALIENTE & ASOCIADOS",
+      "client_key": "SAENZ VALIENTE ASOCIADOS",
+      "facturacion": 72988750.97,
+      "registros": 3
+    },
+    {
+      "client_name": "MUTUAL ASOCIACION DE CONDUCTORES",
+      "client_key": "MUTUAL ASOCIACION DE CONDUCTORES",
+      "facturacion": 66113694.44,
+      "registros": 1
+    },
+    {
+      "client_name": "FV HOLDING SRL",
+      "client_key": "FV HOLDING",
+      "facturacion": 65555987.0,
+      "registros": 2
+    },
+    {
+      "client_name": "ACTIVASALUD S.R.L",
+      "client_key": "ACTIVASALUD",
+      "facturacion": 64790742.510000005,
+      "registros": 6
+    },
+    {
+      "client_name": "AEQUALIS S A",
+      "client_key": "AEQUALIS",
+      "facturacion": 56630616.35,
+      "registros": 12
+    },
+    {
+      "client_name": "MOJZESZOWICZ ROMINA PAOLA",
+      "client_key": "MOJZESZOWICZ ROMINA PAOLA",
+      "facturacion": 53619943.36,
+      "registros": 11
+    },
+    {
+      "client_name": "FORAIN S. A.",
+      "client_key": "FORAIN",
+      "facturacion": 47000925.74,
+      "registros": 3
+    },
+    {
+      "client_name": "DROGUERIA VARADERO S. A.",
+      "client_key": "DROGUERIA VARADERO",
+      "facturacion": 45538250.0,
+      "registros": 4
+    },
+    {
+      "client_name": "GRUPO LUMBRERA S.A.S",
+      "client_key": "GRUPO LUMBRERA",
+      "facturacion": 41482900.0,
+      "registros": 1
+    },
+    {
+      "client_name": "BECHEM SUDAMERIKA S A",
+      "client_key": "BECHEM SUDAMERIKA",
+      "facturacion": 40106790.26,
+      "registros": 1
+    },
+    {
+      "client_name": "EQUIS QUINCE S.A",
+      "client_key": "EQUIS QUINCE",
+      "facturacion": 38401284.9,
+      "registros": 3
+    },
+    {
+      "client_name": "FUNDACION SOLDADOS FUNDASOL",
+      "client_key": "FUNDACION SOLDADOS FUNDASOL",
+      "facturacion": 31330692.98,
+      "registros": 2
+    },
+    {
+      "client_name": "NUNO S.R.L.",
+      "client_key": "NUNO",
+      "facturacion": 29278639.4,
+      "registros": 4
+    },
+    {
+      "client_name": "MINETECH SRL",
+      "client_key": "MINETECH",
+      "facturacion": 28504541.18,
+      "registros": 4
+    },
+    {
+      "client_name": "SZTUTWOJNER GASTON FRANCISCO",
+      "client_key": "SZTUTWOJNER GASTON FRANCISCO",
+      "facturacion": 22012290.56,
+      "registros": 1
+    },
+    {
+      "client_name": "ASOCIACION DEL PERSONAL AERO",
+      "client_key": "ASOCIACION DEL PERSONAL AERO",
+      "facturacion": 20113548.35,
+      "registros": 2
+    },
+    {
+      "client_name": "Medical Cross",
+      "client_key": "MEDICAL CROSS",
+      "facturacion": 17031250.880000003,
+      "registros": 2
+    },
+    {
+      "client_name": "UP SOLUCIONES S.R.L.",
+      "client_key": "UP SOLUCIONES",
+      "facturacion": 15627600.0,
+      "registros": 1
+    },
+    {
+      "client_name": "MANTRA BEAUTY S.A.",
+      "client_key": "MANTRA BEAUTY",
+      "facturacion": 15009360.56,
+      "registros": 1
+    },
+    {
+      "client_name": "SANCOR COOPERATIVA DE SEGUROS",
+      "client_key": "SANCOR COOPERATIVA DE SEGUROS",
+      "facturacion": 15000000.0,
+      "registros": 1
+    },
+    {
+      "client_name": "ECHT FLORENCIA",
+      "client_key": "ECHT FLORENCIA",
+      "facturacion": 13501152.32,
+      "registros": 1
+    },
+    {
+      "client_name": "STERI LAB SOCIEDAD DE RESP LTDA",
+      "client_key": "STERI LAB SOCIEDAD DE RESP LTDA",
+      "facturacion": 13500000.0,
+      "registros": 1
+    },
+    {
+      "client_name": "Imágenes del Parque",
+      "client_key": "IMAGENES DEL PARQUE",
+      "facturacion": 12303460.45,
+      "registros": 1
+    },
+    {
+      "client_name": "DIESEL FRENOS SRL",
+      "client_key": "DIESEL FRENOS",
+      "facturacion": 11252924.29,
+      "registros": 1
+    },
+    {
+      "client_name": "COMAGASI S A",
+      "client_key": "COMAGASI",
+      "facturacion": 10009470.26,
+      "registros": 1
+    },
+    {
+      "client_name": "CERVIO CARLOS HERNAN TOMAS",
+      "client_key": "CERVIO CARLOS HERNAN TOMAS",
+      "facturacion": 9989460.26,
+      "registros": 1
+    },
+    {
+      "client_name": "INNOVACION DE SERVICIOS LABORALES",
+      "client_key": "INNOVACION DE SERVICIOS LABORALES",
+      "facturacion": 9900784.5,
+      "registros": 1
+    },
+    {
+      "client_name": "HT CONTENIDOS S. A.",
+      "client_key": "HT CONTENIDOS",
+      "facturacion": 8600812.13,
+      "registros": 1
+    },
+    {
+      "client_name": "DGSAPIENS S.A.S",
+      "client_key": "DGSAPIENS",
+      "facturacion": 6204520.15,
+      "registros": 1
+    },
+    {
+      "client_name": "ACMED",
+      "client_key": "ACMED",
+      "facturacion": 5621500.279999999,
+      "registros": 2
+    },
+    {
+      "client_name": "Mas Metros",
+      "client_key": "MAS METROS",
+      "facturacion": 5019830.15,
+      "registros": 1
+    },
+    {
+      "client_name": "SYSPOINT SA",
+      "client_key": "SYSPOINT",
+      "facturacion": 5008470.12,
+      "registros": 1
+    },
+    {
+      "client_name": "SLC RECURSOS HUMANOS S. R. L.",
+      "client_key": "SLC RECURSOS HUMANOS",
+      "facturacion": 5005890.85,
+      "registros": 1
+    },
+    {
+      "client_name": "Cemair",
+      "client_key": "CEMAIR",
+      "facturacion": 4436802.48,
+      "registros": 2
+    },
+    {
+      "client_name": "Celumania",
+      "client_key": "CELUMANIA",
+      "facturacion": 4324438.0,
+      "registros": 1
+    },
+    {
+      "client_name": "Medipremium",
+      "client_key": "MEDIPREMIUM",
+      "facturacion": 3255150.05,
+      "registros": 1
+    },
+    {
+      "client_name": "Grupo Mónaco",
+      "client_key": "GRUPO MONACO",
+      "facturacion": 3107305.13,
+      "registros": 1
+    }
+  ],
+  "rentability": [
+    {
+      "client_name": "MINETECH SRL",
+      "client_key": "MINETECH",
+      "facturacion_validada": 16808100.0,
+      "ganancia_octopus": 1587038.0,
+      "rentabilidad": 0.094421023197149,
+      "operaciones": 2
+    },
+    {
+      "client_name": "DGSAPIENS S.A.S",
+      "client_key": "DGSAPIENS",
+      "facturacion_validada": 6204520.0,
+      "ganancia_octopus": 553208.0,
+      "rentabilidad": 0.08916209473093809,
+      "operaciones": 1
+    },
+    {
+      "client_name": "Medipremium",
+      "client_key": "MEDIPREMIUM",
+      "facturacion_validada": 31658324.0,
+      "ganancia_octopus": 2670708.0,
+      "rentabilidad": 0.08436037233051251,
+      "operaciones": 2
+    },
+    {
+      "client_name": "Medical Cross",
+      "client_key": "MEDICAL CROSS",
+      "facturacion_validada": 22972912.0,
+      "ganancia_octopus": 1935574.0,
+      "rentabilidad": 0.08425462126873598,
+      "operaciones": 2
+    },
+    {
+      "client_name": "Cemair",
+      "client_key": "CEMAIR",
+      "facturacion_validada": 6580650.0,
+      "ganancia_octopus": 539024.0,
+      "rentabilidad": 0.08191044957564982,
+      "operaciones": 1
+    },
+    {
+      "client_name": "Medicaid",
+      "client_key": "MEDICAID",
+      "facturacion_validada": 3113600.0,
+      "ganancia_octopus": 254682.0,
+      "rentabilidad": 0.08179663412127441,
+      "operaciones": 2
+    },
+    {
+      "client_name": "Imágenes del Parque",
+      "client_key": "IMAGENES DEL PARQUE",
+      "facturacion_validada": 12303460.0,
+      "ganancia_octopus": 979797.0,
+      "rentabilidad": 0.07963589104203207,
+      "operaciones": 1
+    },
+    {
+      "client_name": "DIXI EVENTOS S.R.L.",
+      "client_key": "DIXI EVENTOS",
+      "facturacion_validada": 18773539.0,
+      "ganancia_octopus": 1490698.0,
+      "rentabilidad": 0.0794042082315966,
+      "operaciones": 1
+    },
+    {
+      "client_name": "FV HOLDING SRL",
+      "client_key": "FV HOLDING",
+      "facturacion_validada": 65555986.0,
+      "ganancia_octopus": 5199883.0,
+      "rentabilidad": 0.07931972833113973,
+      "operaciones": 1
+    },
+    {
+      "client_name": "Escalum",
+      "client_key": "ESCALUM",
+      "facturacion_validada": 232105996.0,
+      "ganancia_octopus": 17591478.0,
+      "rentabilidad": 0.07579070900003806,
+      "operaciones": 5
+    },
+    {
+      "client_name": "ASHI S.A",
+      "client_key": "ASHI",
+      "facturacion_validada": 38001205.0,
+      "ganancia_octopus": 2845610.0,
+      "rentabilidad": 0.07488209913343537,
+      "operaciones": 1
+    },
+    {
+      "client_name": "SAENZ VALIENTE & ASOCIADOS",
+      "client_key": "SAENZ VALIENTE ASOCIADOS",
+      "facturacion_validada": 72988750.0,
+      "ganancia_octopus": 5278113.0,
+      "rentabilidad": 0.07231406209861109,
+      "operaciones": 3
+    },
+    {
+      "client_name": "Draconis",
+      "client_key": "DRACONIS",
+      "facturacion_validada": 47880863.0,
+      "ganancia_octopus": 3442864.0,
+      "rentabilidad": 0.07190480255128233,
+      "operaciones": 2
+    },
+    {
+      "client_name": "LABORATORIOS JAYOR S.R.L.",
+      "client_key": "LABORATORIOS JAYOR",
+      "facturacion_validada": 275637553.0,
+      "ganancia_octopus": 19534360.0,
+      "rentabilidad": 0.07086973377680508,
+      "operaciones": 6
+    },
+    {
+      "client_name": "LANIADO LAZARO DANIEL",
+      "client_key": "LANIADO LAZARO DANIEL",
+      "facturacion_validada": 4811779.0,
+      "ganancia_octopus": 336247.0,
+      "rentabilidad": 0.06987997578442401,
+      "operaciones": 1
+    },
+    {
+      "client_name": "MAGTIK S A",
+      "client_key": "MAGTIK",
+      "facturacion_validada": 28127720.0,
+      "ganancia_octopus": 1964460.0,
+      "rentabilidad": 0.06984071229377994,
+      "operaciones": 1
+    },
+    {
+      "client_name": "Fundacion Soldados",
+      "client_key": "FUNDACION SOLDADOS",
+      "facturacion_validada": 31330692.0,
+      "ganancia_octopus": 2178110.0,
+      "rentabilidad": 0.0695200093250414,
+      "operaciones": 1
+    },
+    {
+      "client_name": "HT CONTENIDOS S. A.",
+      "client_key": "HT CONTENIDOS",
+      "facturacion_validada": 8600812.0,
+      "ganancia_octopus": 597928.0,
+      "rentabilidad": 0.0695199476514543,
+      "operaciones": 1
+    },
+    {
+      "client_name": "Vega y Camji",
+      "client_key": "VEGA Y CAMJI",
+      "facturacion_validada": 26941480.0,
+      "ganancia_octopus": 1868176.0,
+      "rentabilidad": 0.06934199605960771,
+      "operaciones": 1
+    },
+    {
+      "client_name": "Aeronáuticos",
+      "client_key": "AERONAUTICOS",
+      "facturacion_validada": 20113548.0,
+      "ganancia_octopus": 1392630.0,
+      "rentabilidad": 0.06923840587448818,
+      "operaciones": 2
+    },
+    {
+      "client_name": "SYSPOINT SA",
+      "client_key": "SYSPOINT",
+      "facturacion_validada": 5008470.0,
+      "ganancia_octopus": 346113.0,
+      "rentabilidad": 0.06910553522333168,
+      "operaciones": 1
+    },
+    {
+      "client_name": "Mas Metros",
+      "client_key": "MAS METROS",
+      "facturacion_validada": 5019830.0,
+      "ganancia_octopus": 345372.0,
+      "rentabilidad": 0.06880153311964748,
+      "operaciones": 1
+    },
+    {
+      "client_name": "SLC",
+      "client_key": "SLC",
+      "facturacion_validada": 5005890.0,
+      "ganancia_octopus": 325383.0,
+      "rentabilidad": 0.06500002996470158,
+      "operaciones": 1
+    },
+    {
+      "client_name": "Protección Inteligente",
+      "client_key": "PROTECCION INTELIGENTE",
+      "facturacion_validada": 771282433.0,
+      "ganancia_octopus": 50115886.0,
+      "rentabilidad": 0.06497734663172343,
+      "operaciones": 8
+    },
+    {
+      "client_name": "SOLMARA S.A",
+      "client_key": "SOLMARA",
+      "facturacion_validada": 75816757.0,
+      "ganancia_octopus": 4542637.0,
+      "rentabilidad": 0.05991600247422875,
+      "operaciones": 1
+    },
+    {
+      "client_name": "LX",
+      "client_key": "LX",
+      "facturacion_validada": 88324964.0,
+      "ganancia_octopus": 5241257.0,
+      "rentabilidad": 0.05934060726025317,
+      "operaciones": 1
+    },
+    {
+      "client_name": "Ovniplast",
+      "client_key": "OVNIPLAST",
+      "facturacion_validada": 339690804.0,
+      "ganancia_octopus": 20091611.0,
+      "rentabilidad": 0.05914676159440572,
+      "operaciones": 6
+    },
+    {
+      "client_name": "Alimentos Viandas",
+      "client_key": "ALIMENTOS VIANDAS",
+      "facturacion_validada": 179945861.0,
+      "ganancia_octopus": 10613531.0,
+      "rentabilidad": 0.058981801198528264,
+      "operaciones": 2
+    },
+    {
+      "client_name": "PILAR S.A.",
+      "client_key": "PILAR",
+      "facturacion_validada": 100007579.0,
+      "ganancia_octopus": 5744489.0,
+      "rentabilidad": 0.05744053658173247,
+      "operaciones": 1
+    },
+    {
+      "client_name": "Centro Médico Amenabar",
+      "client_key": "CENTRO MEDICO AMENABAR",
+      "facturacion_validada": 260072417.0,
+      "ganancia_octopus": 14860646.0,
+      "rentabilidad": 0.05714041562508338,
+      "operaciones": 4
+    },
+    {
+      "client_name": "Managing",
+      "client_key": "MANAGING",
+      "facturacion_validada": 33499573.0,
+      "ganancia_octopus": 1914166.0,
+      "rentabilidad": 0.057140011904032326,
+      "operaciones": 2
+    },
+    {
+      "client_name": "Drogueria Meta",
+      "client_key": "DROGUERIA META",
+      "facturacion_validada": 230014880.0,
+      "ganancia_octopus": 13104259.0,
+      "rentabilidad": 0.05697135333157577,
+      "operaciones": 5
+    },
+    {
+      "client_name": "EXPANSION S.A.S.",
+      "client_key": "EXPANSION",
+      "facturacion_validada": 395529895.0,
+      "ganancia_octopus": 21558712.0,
+      "rentabilidad": 0.0545058977147606,
+      "operaciones": 3
+    },
+    {
+      "client_name": "MANTRA BEAUTY S.A.",
+      "client_key": "MANTRA BEAUTY",
+      "facturacion_validada": 15009360.0,
+      "ganancia_octopus": 784239.0,
+      "rentabilidad": 0.05224999600249444,
+      "operaciones": 1
+    },
+    {
+      "client_name": "Comite Ejecutivo",
+      "client_key": "COMITE EJECUTIVO",
+      "facturacion_validada": 47183169.0,
+      "ganancia_octopus": 2461643.0,
+      "rentabilidad": 0.052172057370712004,
+      "operaciones": 1
+    },
+    {
+      "client_name": "DROGUERIA VARADERO S. A.",
+      "client_key": "DROGUERIA VARADERO",
+      "facturacion_validada": 45538250.0,
+      "ganancia_octopus": 2346932.0,
+      "rentabilidad": 0.05153759751417764,
+      "operaciones": 1
+    },
+    {
+      "client_name": "FIDEICOMISO STAY HOME FIDEICOM",
+      "client_key": "FIDEICOMISO STAY HOME FIDEICOM",
+      "facturacion_validada": 23009107.0,
+      "ganancia_octopus": 1150455.0,
+      "rentabilidad": 0.049999984788631734,
+      "operaciones": 1
+    },
+    {
+      "client_name": "LUIS ARCEO S. R. L.",
+      "client_key": "LUIS ARCEO",
+      "facturacion_validada": 137141750.0,
+      "ganancia_octopus": 6807770.0,
+      "rentabilidad": 0.049640390326067735,
+      "operaciones": 2
+    },
+    {
+      "client_name": "MUTUAL ASOCIACION DE CONDUCTORES",
+      "client_key": "MUTUAL ASOCIACION DE CONDUCTORES",
+      "facturacion_validada": 59504132.0,
+      "ganancia_octopus": 2903498.0,
+      "rentabilidad": 0.048794897134202375,
+      "operaciones": 1
+    },
+    {
+      "client_name": "DAUMAS MOTOFLEX S.R.L.",
+      "client_key": "DAUMAS MOTOFLEX",
+      "facturacion_validada": 144712961.0,
+      "ganancia_octopus": 4561876.0,
+      "rentabilidad": 0.031523617293685254,
+      "operaciones": 4
+    },
+    {
+      "client_name": "ISAKITO S.A.",
+      "client_key": "ISAKITO",
+      "facturacion_validada": 61216604.0,
+      "ganancia_octopus": 734600.0,
+      "rentabilidad": 0.012000012284248894,
+      "operaciones": 2
+    },
+    {
+      "client_name": "Alimentaria Sustentable",
+      "client_key": "ALIMENTARIA SUSTENTABLE",
+      "facturacion_validada": 146261893.0,
+      "ganancia_octopus": 1755143.0,
+      "rentabilidad": 0.012000001941722441,
+      "operaciones": 3
+    }
+  ]
+}

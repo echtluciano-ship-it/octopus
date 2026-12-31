@@ -1,0 +1,102 @@
+[
+  {
+    "original_client_name": "Alimentos Viandas",
+    "channel": "Espora",
+    "operation_date": "2026-12-02",
+    "billed_amount": 108943796.0,
+    "octopus_profit": 6425690.0,
+    "source_drive_id": "16dqDbB1NKQbH_qX5DuRnKzRL8cibkdfj",
+    "reference": "ECHEQ 02/12/26",
+    "note": "OP13635: anticipo119817775.34+echeqs4051565.05+transferencia3065558.35=126934898.74, diferencia2.74; base108943797.73 diferencia1.73 frente al cuadro. Fecha02/12/2026 confirmada. La anomalía de total valores0 en respaldo sigue REVISION documental sin sustituir cuadro primario. DEVOLVER 126374803; DEVOLVER CLIENTE 119949114, conservados por separado."
+  },
+  {
+    "original_client_name": "Alimentos Viandas",
+    "channel": "HYF",
+    "operation_date": "2026-12-02",
+    "billed_amount": 71002065.0,
+    "octopus_profit": 4187841.0,
+    "source_drive_id": "1YbHfo-m-MGn8bhrc8L7Kb662sKsXUDdq",
+    "reference": "ECHEQ 02/12/26",
+    "note": "Cuadro primario: FACTURADO71002065; ECHEQ82728986; retenciones3190612; costo3550103; percepciones7099; DEVOLVER82362395; DEVOLVER CLIENTE78174555; ganancia4187841. OP13637 previamente revisada total85919600.71 menos retenciones3190612.62 =82728988.09; diferencia2.09; base71002066.54 diferencia1.54. Conservados importes visibles, sin reemplazar por respaldo. Revision documental previa del total valores0 en OP13637 permanece."
+  },
+  {
+    "original_client_name": "STERY LAB",
+    "channel": "HYF",
+    "operation_date": "2026-12-18",
+    "billed_amount": 13500000.0,
+    "octopus_profit": 945000.0,
+    "source_drive_id": "1xg2QGVeBtn4KpmqTm4cAPZ6Puumc6RKP",
+    "reference": "ECHEQ 2026-12-18",
+    "note": "FC neta13500000; costo12%1620000; percepciones405000; NETO A DEVOLVER14449480; DEVUELVE PROVEEDOR15394480; ganancia945000. Devuelve proveedor significa recibe OCTOPUS;15394480-14449480=945000. Campos1.20%,retenciones,intermediario vacios permanecen ausentes. Alias STERY LAB vs STERI LAB SOCIEDAD DE RESP LTDA pendiente confirmacion humana; HistoricaFC0005-00066133 net13500000,periodo01Dic. No publicar hasta respuesta. Inspeccion visual completa17Dic2026. Fecha economica del encabezado; futura al corte17Dic conservada sin anticipar ingreso. Mismo cliente/canal/fecha no implica duplicado; SHA y pixeles sin duplicado exacto. ECHEQ,FC neta,ganancia yneto a devolver separados."
+  },
+  {
+    "original_client_name": "LX",
+    "channel": "Espora",
+    "operation_date": "2026-12-30",
+    "billed_amount": 90462945.0,
+    "octopus_profit": 5368125.0,
+    "source_drive_id": "1uHmQ6_NpjN834tJ7LOYukN-Nd8QA4P4r",
+    "reference": "ECHEQ 2026-12-30",
+    "note": "ECHEQ30-12 LX A ESPORA. Columnas del mismo esquema: costo8593980;costo1.20%1297292;percepciones2713888;retenciones4066351;devuelve proveedor104937015 menosneto99568890=ganancia5368125. FCneta90462945 explicita. REVISION por regla previa especifica LX-Espora en referencias/casos-validados.md;pregunta aLuciano pendiente. No hay error aritmetico detectado;no confundir concuadroJulio ni duplicar porcliente. AliasLX canonico confirmado. Inspeccionvisual18Dic;FCneta,ECHEQyganancia separados;faltantes preservados. Fecha futura conservada sin anticipar indicadores."
+  },
+  {
+    "original_client_name": "Vega y Camji",
+    "channel": "HYF",
+    "operation_date": "2026-12-30",
+    "billed_amount": 33041480.0,
+    "octopus_profit": 2289167.0,
+    "source_drive_id": "1KAo5t2dKVY8_bAi7qgpSs4IN8g1H9MAD",
+    "reference": "ECHEQ 30/12/26",
+    "note": "Retenciones656350;costo1652074;percepciones ausentes;devolver cliente36038949. Devolver-cliente2289168 difiere1 de ganancia expresa2289167;se conserva importe primario como regla previa de redondeo. Inspeccion visual21Dic2026;ECHEQ30/12/26;FCneta y ganancia explicitas separadas;intermediario ausente no cero. Fecha futura preservada. Revision22Dic: nuevos respaldos HYF OP1395 (18lVswX6FJOpDQI_xc5d4ZFktmAmh-uv5) y banco (1iMc6jdTSaPoyNDzzVj_DebbUVqT3z5Ph) muestran saldo19323841.35 de factura65865; certificado270 factura39980190.96/retencion656349.61 reconcilia total39323841.35, pero faltan respaldo/fecha del tramo20000000. Banco fecha21Dic vs OP22Dic: regla fecha mas lejana22Dic para este saldo; cuadro completo dice30Dic, se conserva sin anticipar hasta aclaracion. Vencimiento factura10Ene no es fecha de pago. No se presume cobro faltante ni modifica Facturacion Historica. Consulta humana pendiente."
+  },
+  {
+    "original_client_name": "Drogueria Meta",
+    "channel": "HYF",
+    "operation_date": "2026-12-28",
+    "billed_amount": 50043650.0,
+    "octopus_profit": 2852648.0,
+    "source_drive_id": "1qWGPKGf6TN7lNVhM2kY4mKuCHtHTDSne",
+    "reference": "ECHEQ 2026-12-28",
+    "note": "Ret2251964,costo2502183,percepcion5003,devolver cliente+IIBB54097496,intermediario1100490. OP192801 cheques1885/1886/1887 del28Dic total58305858.23;ret1251091.28+1000873.03=2251964.31;Historica FC274/275/276 net50043651.38. Diferencias2.23/0.31/1.38 documentadas,preservados importes primarios. Ganancia reconcilia devolver menos cliente menos intermediario. Inspeccion visual completa,identidad unica,fecha economica futura al corte23Dic. Importes faltantes no convertidos en cero. CONTRADICCION 29/12/2026: cuadros 1qWGPKGf6TN7lNVhM2kY4mKuCHtHTDSne y 1PPryfv3nVabZUzK2KVKvp6PnZWKAIdo6, misma fecha 28/12, neto 50043650 y ECHEQ 58305856, pero devolucion cliente 54097496/54098126 y ganancia 2852648/2852018 (diferencia 630). Identidades documentales distintas; no declarar duplicado ni reemplazo sin confirmacion. Ambas versiones en REVISION, sin doble conteo ni publicacion mientras se consulta a Luciano."
+  },
+  {
+    "original_client_name": "INNOVACIONES DE S. LABORALES",
+    "channel": "HYF",
+    "operation_date": "2026-12-29",
+    "billed_amount": 9900784.0,
+    "octopus_profit": 693055.0,
+    "source_drive_id": "1fcyzAvywnhoMTwSVLN8OWnFu23Q0HM2t",
+    "reference": "ECHEQ 2026-12-29",
+    "note": "REVISION alias nuevo pendiente:INNOVACIONES DE S.LABORALES visible versus INNOVACION DE SERVICIOS LABORALES enHistorica. FC65791 diciembre net9900784.50,total12405682.99 candidato,base coincide0.50;no unificar automaticamente. Costo12%1188094,percepcion425733,ret445535,devuelve proveedor11291375;ganancia693055=11291375-10598320. Neto10598320=ECHEQ11766612+ret445535-costo1188094-percepcion425733. No inferir estado de pago ni cruce de total factura cuyo saldo no esta explicado. Costo1.20% e intermediario ausentes,no cero. Consulta identidad enviada a Luciano. Cuadro primario inspeccionado visualmente;identidad unica;importes y fecha visibles preservados."
+  },
+  {
+    "original_client_name": "Drogueria Meta",
+    "channel": "HYF",
+    "operation_date": "2026-12-28",
+    "billed_amount": 50043650.0,
+    "octopus_profit": 2852018.0,
+    "source_drive_id": "1PPryfv3nVabZUzK2KVKvp6PnZWKAIdo6",
+    "reference": "ECHEQ 2026-12-28",
+    "note": "CONTRADICCION 29/12/2026: cuadros 1qWGPKGf6TN7lNVhM2kY4mKuCHtHTDSne y 1PPryfv3nVabZUzK2KVKvp6PnZWKAIdo6, misma fecha 28/12, neto 50043650 y ECHEQ 58305856, pero devolucion cliente 54097496/54098126 y ganancia 2852648/2852018 (diferencia 630). Identidades documentales distintas; no declarar duplicado ni reemplazo sin confirmacion. Ambas versiones en REVISION, sin doble conteo ni publicacion mientras se consulta a Luciano. Nuevo cuadro: ret2251964,costo2502183,percepcion5003,DEVOLVER58050634,DEVOLVER CLIENTE54098126,intermediario1100490. OP192801 y FC274/275/276 ya cruzadas; no prueban reemplazo. Inspeccion visual completa. Identidad documental preservada. Faltantes no convertidos en cero."
+  },
+  {
+    "original_client_name": "BECHEM SUDAMERIKA S A",
+    "channel": "Espora",
+    "operation_date": "2026-12-29",
+    "billed_amount": 40106790.0,
+    "octopus_profit": 2044806.0,
+    "source_drive_id": "1GG1r7MjeAW_xRYnBZCQNLDDIRNisjScj",
+    "reference": "ECHEQ29/12/26 - CANAL EN REVISION",
+    "note": "REVISION: encabezado BECHEM SUDAMERIKA-ESPORA contradice canalFaro18 de Historica FC95 net40106790.26 y respaldos certificado932 ID1PPN0ghkmgg9aMNN-ripyJJ7aBoaqkxZO y cheque13 ID1H8Dr6Eh94uLA3Gnhrwpoz41LHzQP2MV8,ambos ElFaro18. Consulta canal a Luciano pendiente;no cambiar automaticamente. Cuadro ECHEQ29/12/26 por20000000,net40106790,ret800792,costo2005340,DEVOLVER18795453,DEVOLVER CLIENTE16750647,ganancia2044806;percepcion e intermediario ausentes. Cheque parcial coincide exactamente20m;diferencia27728423.80 respecto factura menos retencion aun sin respaldo de cancelacion. No inferir cobro completo ni otra fecha. Importes primarios conservados. Inspeccion visual completa. Identidad documental preservada. Faltantes no convertidos en cero."
+  },
+  {
+    "original_client_name": "ASHI S.A.",
+    "channel": "Faro 18",
+    "operation_date": "2026-12-23",
+    "billed_amount": 38001205.0,
+    "octopus_profit": 2845610.0,
+    "source_drive_id": "19SzOg4fyTVQD3l4ir4uFA1BcFb6NQDDP",
+    "reference": "ECHEQ23/12/2026;OP563000018",
+    "note": "ASHI Faro18,fecha23/12/2026,net38001205,ECHEQ45225914,ret755544,costo1900060,DEVOLVER44081398,DEVOLVER CLIENTE40095751,intermediario1140036,ganancia2845610;percepcion ausente. OP563000018 ID16wbJCPtKdtoUKD6KhZvOm40hgrVYgkVC:neto38001205.62,pago45225914.74=cheque26845221434.70vence23Dic+transfer4480.04del17Dic. Fecha mas lejana23Dic confirmada;importe ECHEQ del cuadro representa conjunto pagado,sin sumar dos veces. Diferencias primarias0.62/0.74/0.06 retencion conservadas. Devoluciones menos intermediario2845611 difiere1 de ganancia explicita2845610. Historica FC131 agosto no se modifica por fecha de pago. Captura anterior1NbruGbmRcACFTO8uhVQM3NcyEvadxsOK diceFC132 y45221434.69:REVISION documental previa persiste;no usarla para reemplazar OP ni cuadro. Inspeccion visual completa. Identidad documental preservada. Faltantes no convertidos en cero."
+  }
+]

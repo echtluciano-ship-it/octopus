@@ -1,0 +1,411 @@
+- banner:
+  - link "Render":
+    - /url: /
+    - img "Render"
+  - button "M My Workspace":
+    - generic: M
+    - generic "My Workspace"
+  - navigation "Breadcrumbs":
+    - list:
+      - link "Projects":
+        - /url: /
+        - generic: Projects
+      - link "My project":
+        - /url: /project/prj-d9pub3lbedkc73anmhd0
+        - generic: My project
+      - button "Switch Project":
+      - link "Production":
+        - /url: /project/prj-d9pub3lbedkc73anmhd0/environment/evm-d9pub3lbedkc73anmhdg
+        - generic: Production
+      - button "Switch Environment":
+      - link "octopus clientes":
+        - /url: /web/srv-d9pub3lbedkc73anmhog
+        - generic: octopus clientes
+      - button "Switch Service":
+      - link "Deploys":
+        - /url: /web/srv-d9pub3lbedkc73anmhog/deploys
+        - generic: Deploys
+      - button "Switch page":
+      - generic: dep-dcrc8nh4ipqc738gi3ng
+      - button "Switch Deploy":
+  - button "Search Ctrl + K":
+    - text: Search
+    - generic: Ctrl
+    - generic: +
+    - generic: K
+    - generic: K
+  - button "New":
+    - generic: New
+  - button "Upgrade":
+    - generic: Upgrade
+  - button "Help":
+    - img "Help"
+  - button "Account menu":
+    - generic: e
+- navigation:
+  - separator "Resize sidebar"
+  - link "Environment":
+    - /url: /project/prj-d9pub3lbedkc73anmhd0/environment/evm-d9pub3lbedkc73anmhdg
+    - generic: Environment
+  - generic: octopus clientes
+  - list:
+    - link "Deploys":
+      - /url: /web/srv-d9pub3lbedkc73anmhog/deploys
+      - generic: Deploys
+    - link "Settings":
+      - /url: /web/srv-d9pub3lbedkc73anmhog/settings
+      - generic: Settings
+  - generic: Monitor
+  - list "Monitor":
+    - link "Events":
+      - /url: /web/srv-d9pub3lbedkc73anmhog/events
+      - generic: Events
+    - link "Logs":
+      - /url: /web/srv-d9pub3lbedkc73anmhog/logs
+      - generic: Logs
+    - link "Metrics":
+      - /url: /web/srv-d9pub3lbedkc73anmhog/metrics
+      - generic: Metrics
+  - generic: Manage
+  - list "Manage":
+    - link "Compute":
+      - /url: /web/srv-d9pub3lbedkc73anmhog/compute
+      - generic: Compute
+    - link "Environment":
+      - /url: /web/srv-d9pub3lbedkc73anmhog/env
+      - generic: Environment
+    - link "Shell":
+      - /url: /web/srv-d9pub3lbedkc73anmhog/shell
+      - generic: Shell
+    - link "Previews":
+      - /url: /web/srv-d9pub3lbedkc73anmhog/previews
+      - generic: Previews
+    - link "Disk":
+      - /url: /web/srv-d9pub3lbedkc73anmhog/disks
+      - generic: Disk
+    - link "One-Off Jobs":
+      - /url: /web/srv-d9pub3lbedkc73anmhog/jobs
+      - generic: One-Off Jobs
+  - region "Promotions":
+    - generic: 1 / 2
+    - group "Choose a promo":
+      - 'button "Show promo 1: Workflows are now GA"'
+      - 'button "Show promo 2: Introducing Sandboxes"'
+    - button "Previous promo" [disabled]:
+    - button "Next promo":
+    - button "Dismiss promo":
+    - article "Workflows are now GA":
+      - heading "Workflows are now GA" [level=3]
+      - paragraph: Durable orchestration for agents and background jobs.
+      - button "Try Workflows":
+        - text: Try Workflows
+  - list "Footer navigation":
+    - link "Agent Plugins":
+      - /url: https://render.com/agents
+      - generic: Agent Plugins
+    - link "Changelog":
+      - /url: https://render.com/changelog
+      - generic: Changelog
+  - link "Status":
+    - /url: https://status.render.com
+    - generic: Status
+  - button "Collapse":
+    - generic: Collapse
+- main:
+  - alert:
+    - generic: Your free instance will spin down with inactivity, which can delay requests by 50 seconds or more.
+    - link "Upgrade now":
+      - /url: /web/srv-d9pub3lbedkc73anmhog/plan
+  - 'heading "Actualiza OCTOPUS: Daumas Royal y Minetech enero 2027" [level=1]'
+  - term: Status
+  - definition: Deploy succeeded|Live
+  - term: Duration
+  - definition:
+    - time: 20,8s
+  - term: Deployed
+  - definition:
+    - paragraph:
+      - generic: Dec 31, 2026
+      - generic: at
+      - generic: 6:08:46 PM
+      - generic: GMT-3
+  - term: Trigger
+  - definition: Manually deployed by you via Dashboard
+  - term: Source
+  - definition:
+    - link "d6289b1":
+      - /url: https://github.com/echtluciano-ship-it/octopus/commit/d6289b106f03c85f15c11fe9e8000810df09869e
+  - list
+  - button "All logs":
+    - generic: All logs
+  - generic: Search
+  - searchbox "Search"
+  - button "Dec 31, 6:07 PM - 6:10 PM GMT-3":
+    - generic: Dec 31, 6:07 PM - 6:10 PM
+    - generic: GMT-3
+  - button "Maximize":
+    - img "Maximize"
+  - button "Options":
+    - img "Options"
+  - button "Return to Bottom":
+  - listbox:
+    - generic: Dec 31
+    - 'option "info 06:09:34 PM [87xmm] 2026-12-31 21:09:34.458 Please replace `use_container_width` with `width`."':
+      - img "info"
+      - time: 06:09:34 PM
+      - generic: "[87xmm]"
+      - generic: "2026-12-31 21:09:34.458 Please replace `use_container_width` with `width`."
+    - option "info 06:09:34 PM [87xmm]":
+      - img "info"
+      - time: 06:09:34 PM
+      - generic: "[87xmm]"
+    - 'option "info 06:09:34 PM [87xmm] `use_container_width` will be removed after 2025-12-31."':
+      - img "info"
+      - time: 06:09:34 PM
+      - generic: "[87xmm]"
+      - generic: "`use_container_width` will be removed after 2025-12-31."
+    - option "info 06:09:34 PM [87xmm]":
+      - img "info"
+      - time: 06:09:34 PM
+      - generic: "[87xmm]"
+    - 'option "info 06:09:34 PM [87xmm] For `use_container_width=True`, use `width=''stretch''`. For `use_container_width=False`, use `width=''content''`."':
+      - img "info"
+      - time: 06:09:34 PM
+      - generic: "[87xmm]"
+      - generic: "For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`."
+    - 'option "info 06:09:42 PM [87xmm] 2026-12-31 21:09:42.062 Please replace `use_container_width` with `width`."':
+      - img "info"
+      - time: 06:09:42 PM
+      - generic: "[87xmm]"
+      - generic: "2026-12-31 21:09:42.062 Please replace `use_container_width` with `width`."
+    - option "info 06:09:42 PM [87xmm]":
+      - img "info"
+      - time: 06:09:42 PM
+      - generic: "[87xmm]"
+    - 'option "info 06:09:42 PM [87xmm] `use_container_width` will be removed after 2025-12-31."':
+      - img "info"
+      - time: 06:09:42 PM
+      - generic: "[87xmm]"
+      - generic: "`use_container_width` will be removed after 2025-12-31."
+    - option "info 06:09:42 PM [87xmm]":
+      - img "info"
+      - time: 06:09:42 PM
+      - generic: "[87xmm]"
+    - 'option "info 06:09:42 PM [87xmm] For `use_container_width=True`, use `width=''stretch''`. For `use_container_width=False`, use `width=''content''`."':
+      - img "info"
+      - time: 06:09:42 PM
+      - generic: "[87xmm]"
+      - generic: "For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`."
+    - 'option "info 06:09:42 PM [87xmm] 2026-12-31 21:09:42.064 Please replace `use_container_width` with `width`."':
+      - img "info"
+      - time: 06:09:42 PM
+      - generic: "[87xmm]"
+      - generic: "2026-12-31 21:09:42.064 Please replace `use_container_width` with `width`."
+    - option "info 06:09:42 PM [87xmm]":
+      - img "info"
+      - time: 06:09:42 PM
+      - generic: "[87xmm]"
+    - 'option "info 06:09:42 PM [87xmm] `use_container_width` will be removed after 2025-12-31."':
+      - img "info"
+      - time: 06:09:42 PM
+      - generic: "[87xmm]"
+      - generic: "`use_container_width` will be removed after 2025-12-31."
+    - option "info 06:09:42 PM [87xmm]":
+      - img "info"
+      - time: 06:09:42 PM
+      - generic: "[87xmm]"
+    - 'option "info 06:09:42 PM [87xmm] For `use_container_width=True`, use `width=''stretch''`. For `use_container_width=False`, use `width=''content''`."':
+      - img "info"
+      - time: 06:09:42 PM
+      - generic: "[87xmm]"
+      - generic: "For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`."
+    - 'option "info 06:09:42 PM [87xmm] 2026-12-31 21:09:42.156 Please replace `use_container_width` with `width`."':
+      - img "info"
+      - time: 06:09:42 PM
+      - generic: "[87xmm]"
+      - generic: "2026-12-31 21:09:42.156 Please replace `use_container_width` with `width`."
+    - option "info 06:09:42 PM [87xmm]":
+      - img "info"
+      - time: 06:09:42 PM
+      - generic: "[87xmm]"
+    - 'option "info 06:09:42 PM [87xmm] `use_container_width` will be removed after 2025-12-31."':
+      - img "info"
+      - time: 06:09:42 PM
+      - generic: "[87xmm]"
+      - generic: "`use_container_width` will be removed after 2025-12-31."
+    - option "info 06:09:42 PM [87xmm]":
+      - img "info"
+      - time: 06:09:42 PM
+      - generic: "[87xmm]"
+    - 'option "info 06:09:42 PM [87xmm] For `use_container_width=True`, use `width=''stretch''`. For `use_container_width=False`, use `width=''content''`."':
+      - img "info"
+      - time: 06:09:42 PM
+      - generic: "[87xmm]"
+      - generic: "For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`."
+    - 'option "info 06:09:45 PM [87xmm] 2026-12-31 21:09:45.454 Please replace `use_container_width` with `width`."':
+      - img "info"
+      - time: 06:09:45 PM
+      - generic: "[87xmm]"
+      - generic: "2026-12-31 21:09:45.454 Please replace `use_container_width` with `width`."
+    - option "info 06:09:45 PM [87xmm]":
+      - img "info"
+      - time: 06:09:45 PM
+      - generic: "[87xmm]"
+    - 'option "info 06:09:45 PM [87xmm] `use_container_width` will be removed after 2025-12-31."':
+      - img "info"
+      - time: 06:09:45 PM
+      - generic: "[87xmm]"
+      - generic: "`use_container_width` will be removed after 2025-12-31."
+    - option "info 06:09:45 PM [87xmm]":
+      - img "info"
+      - time: 06:09:45 PM
+      - generic: "[87xmm]"
+    - 'option "info 06:09:45 PM [87xmm] For `use_container_width=True`, use `width=''stretch''`. For `use_container_width=False`, use `width=''content''`."':
+      - img "info"
+      - time: 06:09:45 PM
+      - generic: "[87xmm]"
+      - generic: "For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`."
+    - 'option "info 06:09:45 PM [87xmm] 2026-12-31 21:09:45.457 Please replace `use_container_width` with `width`."':
+      - img "info"
+      - time: 06:09:45 PM
+      - generic: "[87xmm]"
+      - generic: "2026-12-31 21:09:45.457 Please replace `use_container_width` with `width`."
+    - option "info 06:09:45 PM [87xmm]":
+      - img "info"
+      - time: 06:09:45 PM
+      - generic: "[87xmm]"
+    - 'option "info 06:09:45 PM [87xmm] `use_container_width` will be removed after 2025-12-31."':
+      - img "info"
+      - time: 06:09:45 PM
+      - generic: "[87xmm]"
+      - generic: "`use_container_width` will be removed after 2025-12-31."
+    - option "info 06:09:45 PM [87xmm]":
+      - img "info"
+      - time: 06:09:45 PM
+      - generic: "[87xmm]"
+    - 'option "info 06:09:45 PM [87xmm] For `use_container_width=True`, use `width=''stretch''`. For `use_container_width=False`, use `width=''content''`."':
+      - img "info"
+      - time: 06:09:45 PM
+      - generic: "[87xmm]"
+      - generic: "For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`."
+    - 'option "info 06:09:45 PM [87xmm] 2026-12-31 21:09:45.460 Please replace `use_container_width` with `width`."':
+      - img "info"
+      - time: 06:09:45 PM
+      - generic: "[87xmm]"
+      - generic: "2026-12-31 21:09:45.460 Please replace `use_container_width` with `width`."
+    - option "info 06:09:45 PM [87xmm]":
+      - img "info"
+      - time: 06:09:45 PM
+      - generic: "[87xmm]"
+    - 'option "info 06:09:45 PM [87xmm] `use_container_width` will be removed after 2025-12-31."':
+      - img "info"
+      - time: 06:09:45 PM
+      - generic: "[87xmm]"
+      - generic: "`use_container_width` will be removed after 2025-12-31."
+    - option "info 06:09:45 PM [87xmm]":
+      - img "info"
+      - time: 06:09:45 PM
+      - generic: "[87xmm]"
+    - 'option "info 06:09:45 PM [87xmm] For `use_container_width=True`, use `width=''stretch''`. For `use_container_width=False`, use `width=''content''`."':
+      - img "info"
+      - time: 06:09:45 PM
+      - generic: "[87xmm]"
+      - generic: "For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`."
+    - 'option "info 06:10:09 PM [87xmm] 2026-12-31 21:10:09.568 Please replace `use_container_width` with `width`."':
+      - img "info"
+      - time: 06:10:09 PM
+      - generic: "[87xmm]"
+      - generic: "2026-12-31 21:10:09.568 Please replace `use_container_width` with `width`."
+    - option "info 06:10:09 PM [87xmm]":
+      - img "info"
+      - time: 06:10:09 PM
+      - generic: "[87xmm]"
+    - 'option "info 06:10:09 PM [87xmm] `use_container_width` will be removed after 2025-12-31."':
+      - img "info"
+      - time: 06:10:09 PM
+      - generic: "[87xmm]"
+      - generic: "`use_container_width` will be removed after 2025-12-31."
+    - option "info 06:10:09 PM [87xmm]":
+      - img "info"
+      - time: 06:10:09 PM
+      - generic: "[87xmm]"
+    - 'option "info 06:10:09 PM [87xmm] For `use_container_width=True`, use `width=''stretch''`. For `use_container_width=False`, use `width=''content''`."':
+      - img "info"
+      - time: 06:10:09 PM
+      - generic: "[87xmm]"
+      - generic: "For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`."
+    - 'option "info 06:10:09 PM [87xmm] 2026-12-31 21:10:09.573 Please replace `use_container_width` with `width`."':
+      - img "info"
+      - time: 06:10:09 PM
+      - generic: "[87xmm]"
+      - generic: "2026-12-31 21:10:09.573 Please replace `use_container_width` with `width`."
+    - option "info 06:10:09 PM [87xmm]":
+      - img "info"
+      - time: 06:10:09 PM
+      - generic: "[87xmm]"
+    - 'option "info 06:10:09 PM [87xmm] `use_container_width` will be removed after 2025-12-31."':
+      - img "info"
+      - time: 06:10:09 PM
+      - generic: "[87xmm]"
+      - generic: "`use_container_width` will be removed after 2025-12-31."
+    - option "info 06:10:09 PM [87xmm]":
+      - img "info"
+      - time: 06:10:09 PM
+      - generic: "[87xmm]"
+    - 'option "info 06:10:09 PM [87xmm] For `use_container_width=True`, use `width=''stretch''`. For `use_container_width=False`, use `width=''content''`."':
+      - img "info"
+      - time: 06:10:09 PM
+      - generic: "[87xmm]"
+      - generic: "For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`."
+    - 'option "info 06:10:09 PM [87xmm] 2026-12-31 21:10:09.662 Please replace `use_container_width` with `width`."':
+      - img "info"
+      - time: 06:10:09 PM
+      - generic: "[87xmm]"
+      - generic: "2026-12-31 21:10:09.662 Please replace `use_container_width` with `width`."
+    - option "info 06:10:09 PM [87xmm]":
+      - img "info"
+      - time: 06:10:09 PM
+      - generic: "[87xmm]"
+    - 'option "info 06:10:09 PM [87xmm] `use_container_width` will be removed after 2025-12-31."':
+      - img "info"
+      - time: 06:10:09 PM
+      - generic: "[87xmm]"
+      - generic: "`use_container_width` will be removed after 2025-12-31."
+    - option "info 06:10:09 PM [87xmm]":
+      - img "info"
+      - time: 06:10:09 PM
+      - generic: "[87xmm]"
+    - 'option "info 06:10:09 PM [87xmm] For `use_container_width=True`, use `width=''stretch''`. For `use_container_width=False`, use `width=''content''`."':
+      - img "info"
+      - time: 06:10:09 PM
+      - generic: "[87xmm]"
+      - generic: "For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`."
+  - paragraph:
+    - text: Need better ways to work with logs? Try the
+    - link "Render CLI":
+      - /url: https://render.com/docs/cli
+      - text: Render CLI
+    - text: ","
+    - link "Render MCP Server":
+      - /url: https://render.com/docs/mcp-server
+    - text: ", or set up a"
+    - link "log stream integration":
+      - /url: https://render.com/docs/log-streams
+      - text: log stream integration
+  - dialog:
+    - generic: /
+    - button:
+    - tablist:
+      - tab [selected]: Overview
+      - tab [disabled]: Build Logs
+      - tab [disabled]: Linked Services
+      - tab [disabled]: Commits
+    - tabpanel:
+      - generic: Build not found
+      - generic: This build may have been deleted, or the link may be incorrect.
+- generic: "0 services selected:"
+- button:
+  - generic: Move
+- separator
+- button:
+- iframe [id="intercom-frame"]

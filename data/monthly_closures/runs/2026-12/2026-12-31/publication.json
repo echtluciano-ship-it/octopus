@@ -1,0 +1,14 @@
+{
+  "github": "OK",
+  "render": "OK",
+  "data_commit": "15ad34ff85765024aac12a8a10779f1f0c690759",
+  "deploy_id": "dep-dcre1ajrjlhs73fauftg",
+  "deploy_url": "https://dashboard.render.com/web/srv-d9pub3lbedkc73anmhog/deploys/dep-dcre1ajrjlhs73fauftg",
+  "observed_status": "Deploy succeeded|Live",
+  "trigger": "Auto-Deploy",
+  "duration_seconds": 28.6,
+  "verified_at": "2026-12-31T20:12:10.088911-03:00",
+  "live_billing_build_check": "SHA2561c6f900903a1ac1e43014d4c6009a60e780affae8402da5fcc238f7f6c495fa0;24 meses;118clientes;diciembre89operaciones",
+  "application_post_deploy": "Diciembre cuatro indicadores,89operaciones,118clientes y ambos Top20 coinciden con snapshot local. Evidencia render-overview.txt.",
+  "evidence_publication": "El commit final de evidencia no cambia codigo,base ni fuentes respecto al data_commit."
+}

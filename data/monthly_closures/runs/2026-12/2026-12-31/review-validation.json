@@ -1,0 +1,242 @@
+[
+  {
+    "client": "Bechem Sudamerika",
+    "question": "¿El canal correcto del cuadro es Faro 18, como FC95, certificado932 y cheque13, o Espora, como su encabezado?",
+    "missing": "Canal confirmado; respaldo del saldo de $27.728.423,80 si se pretende acreditar cancelacion completa.",
+    "drive_id": "1GG1r7MjeAW_xRYnBZCQNLDDIRNisjScj",
+    "file_name": "PHOTO-2026-12-29-15-32-16.jpg",
+    "url": "https://drive.google.com/file/d/1GG1r7MjeAW_xRYnBZCQNLDDIRNisjScj/view?usp=drivesdk",
+    "scope": "pendDec",
+    "evidence": "REVISION: encabezado BECHEM SUDAMERIKA-ESPORA contradice canalFaro18 de Historica FC95 net40106790.26 y respaldos certificado932 ID1PPN0ghkmgg9aMNN-ripyJJ7aBoaqkxZO y cheque13 ID1H8Dr6Eh94uLA3Gnhrwpoz41LHzQP2MV8,ambos ElFaro18. Consulta canal a Luciano pendiente;no cambiar automaticamente. Cuadro ECHEQ29/12/26 por20000000,net40106790,ret800792,costo2005340,DEVOLVER18795453,DEVOLVER CLIENTE16750647,ganancia2044806;percepcion e intermediario ausentes. Cheque parcial coincide exactamente20m;diferencia27728423.80 respecto factura menos retencion aun sin respaldo de cancelacion. No inferir cobro completo ni otra fecha. Importes primarios conservados. Inspeccion visual completa. Identidad documental preservada. Faltantes no convertidos en cero."
+  },
+  {
+    "client": "Drogueria Meta HYF",
+    "question": "¿Este cuadro reemplaza al JPG anterior y la ganancia correcta es $2.852.018, con devolucion al cliente de $54.098.126?",
+    "missing": "Version definitiva: ambos cuadros tienen ECHEQ $58.305.856 y neto $50.043.650, pero difieren $630; no son duplicados exactos.",
+    "drive_id": "1PPryfv3nVabZUzK2KVKvp6PnZWKAIdo6",
+    "file_name": "PHOTO-2026-12-28-15-09-16.jpg",
+    "url": "https://drive.google.com/file/d/1PPryfv3nVabZUzK2KVKvp6PnZWKAIdo6/view?usp=drivesdk",
+    "scope": "pendDec",
+    "evidence": "CONTRADICCION 29/12/2026: cuadros 1qWGPKGf6TN7lNVhM2kY4mKuCHtHTDSne y 1PPryfv3nVabZUzK2KVKvp6PnZWKAIdo6, misma fecha 28/12, neto 50043650 y ECHEQ 58305856, pero devolucion cliente 54097496/54098126 y ganancia 2852648/2852018 (diferencia 630). Identidades documentales distintas; no declarar duplicado ni reemplazo sin confirmacion. Ambas versiones en REVISION, sin doble conteo ni publicacion mientras se consulta a Luciano. Nuevo cuadro: ret2251964,costo2502183,percepcion5003,DEVOLVER58050634,DEVOLVER CLIENTE54098126,intermediario1100490. OP192801 y FC274/275/276 ya cruzadas; no prueban reemplazo. Inspeccion visual completa. Identidad documental preservada. Faltantes no convertidos en cero."
+  },
+  {
+    "client": "Innovaciones de S. Laborales",
+    "question": "¿INNOVACIONES DE S. LABORALES es el mismo cliente que INNOVACION DE SERVICIOS LABORALES de FC65791?",
+    "missing": "Alias canonico confirmado; neto visible $9.900.784 y ganancia $693.055.",
+    "drive_id": "1fcyzAvywnhoMTwSVLN8OWnFu23Q0HM2t",
+    "file_name": "PHOTO-2026-12-24-00-00-51.jpg",
+    "url": "https://drive.google.com/file/d/1fcyzAvywnhoMTwSVLN8OWnFu23Q0HM2t/view?usp=drivesdk",
+    "scope": "pendDec",
+    "evidence": "REVISION alias nuevo pendiente:INNOVACIONES DE S.LABORALES visible versus INNOVACION DE SERVICIOS LABORALES enHistorica. FC65791 diciembre net9900784.50,total12405682.99 candidato,base coincide0.50;no unificar automaticamente. Costo12%1188094,percepcion425733,ret445535,devuelve proveedor11291375;ganancia693055=11291375-10598320. Neto10598320=ECHEQ11766612+ret445535-costo1188094-percepcion425733. No inferir estado de pago ni cruce de total factura cuyo saldo no esta explicado. Costo1.20% e intermediario ausentes,no cero. Consulta identidad enviada a Luciano. Cuadro primario inspeccionado visualmente;identidad unica;importes y fecha visibles preservados."
+  },
+  {
+    "client": "Drogueria Meta HYF",
+    "question": "¿Este JPG queda reemplazado por PHOTO-2026-12-28-15-09-16.jpg o sigue siendo la version correcta, con ganancia $2.852.648?",
+    "missing": "Misma decision de version que el archivo emparejado; una sola respuesta resuelve ambos.",
+    "drive_id": "1qWGPKGf6TN7lNVhM2kY4mKuCHtHTDSne",
+    "file_name": "3f386b36-61b6-4299-9b29-c47f94dc3ace.JPG",
+    "url": "https://drive.google.com/file/d/1qWGPKGf6TN7lNVhM2kY4mKuCHtHTDSne/view?usp=drivesdk",
+    "scope": "pendDec",
+    "evidence": "Ret2251964,costo2502183,percepcion5003,devolver cliente+IIBB54097496,intermediario1100490. OP192801 cheques1885/1886/1887 del28Dic total58305858.23;ret1251091.28+1000873.03=2251964.31;Historica FC274/275/276 net50043651.38. Diferencias2.23/0.31/1.38 documentadas,preservados importes primarios. Ganancia reconcilia devolver menos cliente menos intermediario. Inspeccion visual completa,identidad unica,fecha economica futura al corte23Dic. Importes faltantes no convertidos en cero. CONTRADICCION 29/12/2026: cuadros 1qWGPKGf6TN7lNVhM2kY4mKuCHtHTDSne y 1PPryfv3nVabZUzK2KVKvp6PnZWKAIdo6, misma fecha 28/12, neto 50043650 y ECHEQ 58305856, pero devolucion cliente 54097496/54098126 y ganancia 2852648/2852018 (diferencia 630). Identidades documentales distintas; no declarar duplicado ni reemplazo sin confirmacion. Ambas versiones en REVISION, sin doble conteo ni publicacion mientras se consulta a Luciano."
+  },
+  {
+    "client": "Vega y Camji HYF",
+    "question": "¿Que fecha y comprobante corresponden al tramo de $20.000.000 de FC65865, frente al saldo documentado de $19.323.841,35?",
+    "missing": "Fecha economica de la operacion completa: cuadro30Dic, banco21Dic/OP22Dic para el saldo; no usar vencimiento de factura10Ene.",
+    "drive_id": "1KAo5t2dKVY8_bAi7qgpSs4IN8g1H9MAD",
+    "file_name": "PHOTO-2026-12-21-17-42-53.jpg",
+    "url": "https://drive.google.com/file/d/1KAo5t2dKVY8_bAi7qgpSs4IN8g1H9MAD/view?usp=drivesdk",
+    "scope": "pendDec",
+    "evidence": "Retenciones656350;costo1652074;percepciones ausentes;devolver cliente36038949. Devolver-cliente2289168 difiere1 de ganancia expresa2289167;se conserva importe primario como regla previa de redondeo. Inspeccion visual21Dic2026;ECHEQ30/12/26;FCneta y ganancia explicitas separadas;intermediario ausente no cero. Fecha futura preservada. Revision22Dic: nuevos respaldos HYF OP1395 (18lVswX6FJOpDQI_xc5d4ZFktmAmh-uv5) y banco (1iMc6jdTSaPoyNDzzVj_DebbUVqT3z5Ph) muestran saldo19323841.35 de factura65865; certificado270 factura39980190.96/retencion656349.61 reconcilia total39323841.35, pero faltan respaldo/fecha del tramo20000000. Banco fecha21Dic vs OP22Dic: regla fecha mas lejana22Dic para este saldo; cuadro completo dice30Dic, se conserva sin anticipar hasta aclaracion. Vencimiento factura10Ene no es fecha de pago. No se presume cobro faltante ni modifica Facturacion Historica. Consulta humana pendiente."
+  },
+  {
+    "client": "LX Espora",
+    "question": "¿Queda validado este cuadro LX-Espora del30/12 por neto $90.462.945 y ganancia $5.368.125?",
+    "missing": "Validacion expresa requerida por antecedente especifico LX-Espora; aritmetica y alias ya comprobados.",
+    "drive_id": "1uHmQ6_NpjN834tJ7LOYukN-Nd8QA4P4r",
+    "file_name": "PHOTO-2026-12-18-17-28-38.jpg",
+    "url": "https://drive.google.com/file/d/1uHmQ6_NpjN834tJ7LOYukN-Nd8QA4P4r/view?usp=drivesdk",
+    "scope": "pendDec",
+    "evidence": "ECHEQ30-12 LX A ESPORA. Columnas del mismo esquema: costo8593980;costo1.20%1297292;percepciones2713888;retenciones4066351;devuelve proveedor104937015 menosneto99568890=ganancia5368125. FCneta90462945 explicita. REVISION por regla previa especifica LX-Espora en referencias/casos-validados.md;pregunta aLuciano pendiente. No hay error aritmetico detectado;no confundir concuadroJulio ni duplicar porcliente. AliasLX canonico confirmado. Inspeccionvisual18Dic;FCneta,ECHEQyganancia separados;faltantes preservados. Fecha futura conservada sin anticipar indicadores."
+  },
+  {
+    "client": "Stery Lab HYF",
+    "question": "¿STERY LAB es STERI LAB SOCIEDAD DE RESP LTDA de FC0005-00066133?",
+    "missing": "Alias confirmado; fecha18Dic, neto $13.500.000, ganancia $945.000.",
+    "drive_id": "1xg2QGVeBtn4KpmqTm4cAPZ6Puumc6RKP",
+    "file_name": "PHOTO-2026-12-17-15-26-53.jpg",
+    "url": "https://drive.google.com/file/d/1xg2QGVeBtn4KpmqTm4cAPZ6Puumc6RKP/view?usp=drivesdk",
+    "scope": "pendDec",
+    "evidence": "FC neta13500000; costo12%1620000; percepciones405000; NETO A DEVOLVER14449480; DEVUELVE PROVEEDOR15394480; ganancia945000. Devuelve proveedor significa recibe OCTOPUS;15394480-14449480=945000. Campos1.20%,retenciones,intermediario vacios permanecen ausentes. Alias STERY LAB vs STERI LAB SOCIEDAD DE RESP LTDA pendiente confirmacion humana; HistoricaFC0005-00066133 net13500000,periodo01Dic. No publicar hasta respuesta. Inspeccion visual completa17Dic2026. Fecha economica del encabezado; futura al corte17Dic conservada sin anticipar ingreso. Mismo cliente/canal/fecha no implica duplicado; SHA y pixeles sin duplicado exacto. ECHEQ,FC neta,ganancia yneto a devolver separados."
+  },
+  {
+    "client": "Wolfpack Espora",
+    "question": "¿Los vencimientos08 y15/01/26 del cuadro corresponden realmente a enero2027?",
+    "missing": "Ano confirmado: carpeta Enero2027, encabezado2026; conservar neto $331.558.932 y ganancia $15.956.682 sin reinterpretar ano.",
+    "drive_id": "1ExI69QWrUkxGMvL_G82CEDkugU9gI2V5",
+    "file_name": "PHOTO-2026-12-29-15-26-37.jpg",
+    "url": "https://drive.google.com/file/d/1ExI69QWrUkxGMvL_G82CEDkugU9gI2V5/view?usp=drivesdk",
+    "scope": "pendJan",
+    "evidence": "REVISION: cuadro Wolfpack Espora con ECHEQ08 y15/01/26,carpeta Enero2027 y nota OCTUBRE-DICIEMBRE. Ano contradictorio,no sustituir2026por2027 sin validacion humana. Consulta a Luciano pendiente. Facturado331558932,ECHEQ86377491,retenciones685135,costo16577947,percepciones26524704,DEVOLVER43959975,segundo DEVOLVER28003294,intermediario ausente,ganancia15956682. Resta devoluciones15956681 difiere1 de ganancia explicita;se conserva fuente. No asumir que ECHEQ cancela todo el facturado ni inferir pagos adicionales. Fecha visible mas lejana15/01/2026 se registra solo en REVISION. Inspeccion visual completa. Identidad documental preservada. Faltantes no convertidos en cero."
+  },
+  {
+    "client": "Grupo L",
+    "question": "¿La fecha27/11/2029 de paginas12 y14 debe ser27/11/2026?",
+    "missing": "Cuadros de Teylem HYF/Espora, Logistical HYF/Espora, Forain Espora y Equis Quince Espora aun pendientes de confeccion, segun decision humana; no reiterar pedido de ubicacion. Paginas7y9 recortadas. Teylem incluye vencimiento27Dic.",
+    "drive_id": "1CX2vriK7HKUJsBLl5NzZIAyQ2IMgMYtb",
+    "file_name": "HYF Y ESPORA.pdf",
+    "url": "https://drive.google.com/file/d/1CX2vriK7HKUJsBLl5NzZIAyQ2IMgMYtb/view?usp=drivesdk",
+    "scope": "payNov",
+    "evidence": "Respuesta transmitida por Luciano en chat: \"Todavia no hicimos los cuadros\". Cuadros de Grupo L aun no confeccionados: aguardar los cuadros de Teylem HYF/Espora, Logistical HYF/Espora, Forain Espora y Equis Quince Espora; no reiterar consulta sobre ubicacion ni atribuir faltantes de envio a Luciano. No habilita ganancias ni modifica fechas/importes; permanece REVISION por cuadros pendientes y contradicciones documentales. Evidencia data/human_decisions/grupo-l-y-ashi-2026-12-15.json. Antecedente previo (superado solo en lo aclarado): 15 paginas revisadas visualmente. Pagos Grupo L: Teylem HYF/Espora, Logistical HYF/Espora, Forain Espora y Equis Quince Espora. No hay cuadro de rentabilidad asociado en base; no se incorporan operaciones ni se infiere ganancia. Teylem incluye valores con vencimientos 28/11/2026 y 27/12/2026; no se distribuye rentabilidad sin cuadro. Contradiccion: paginas 12 y 14 indican fecha 27/11/2029, mientras contabilizacion, certificados y valores indican noviembre 2026. Paginas 7 y 9 cortadas en borde inferior en fuente. REVISION documental de respaldo; no altera indicadores ni fechas de operaciones existentes."
+  },
+  {
+    "client": "Vega y Camji Espora",
+    "question": "¿Se acepta como error documental la diferencia de $0,20 del certificado274 frente a OP1466 e Historica, manteniendo las cifras primarias?",
+    "missing": "Certificado $32.877.317,16 frente a $32.877.317,36; decision16Dic solo resolvio tres IDs especificos y no este archivo.",
+    "drive_id": "1J3Fh4Gdr_s56P0trt5wanHaoddtzty0d",
+    "file_name": "ESPORA_202612_0274.pdf",
+    "url": "https://drive.google.com/file/d/1J3Fh4Gdr_s56P0trt5wanHaoddtzty0d/view?usp=drivesdk",
+    "scope": "payDec",
+    "evidence": "Vega y Camji Espora certificado274 fecha29/12/2026 FC77976,retencion541190.41. CONTRADICCION: monto comprobante32877317.16 en certificado vs32877317.36 en OP1466 e Historica,diferencia0.20. No corregir fuente. Retencion coincide con OP y cheque16883968;mantener certificado REVISION,operacion primaria existente no alterada por discrepancia contextual. Inspeccion visual completa;faltantes no convertidos en cero."
+  },
+  {
+    "client": "Pagador pendiente; candidato Wolfpack",
+    "question": "¿El ECHEQ12011865 por $43.444.464,09 con vencimiento15/01/2027 pertenece a Wolfpack y que OP lo vincula?",
+    "missing": "Identidad por documento, no solo importe coincidente con certificado49; no atribuirlo a Amenabar.",
+    "drive_id": "1-hOtmJZcvp_j5HDE1cwda2BjIVCn8phO",
+    "file_name": "PHOTO-2026-12-28-14-57-49.jpg",
+    "url": "https://drive.google.com/file/d/1-hOtmJZcvp_j5HDE1cwda2BjIVCn8phO/view?usp=drivesdk",
+    "scope": "payDec",
+    "evidence": "Captura inspeccionada: DISTRIBUIDORA ESPORA SRL CUIT30708609982, ECHEQ12011865 importe43444464.09, estado Activo, emision21/12/2026, pago15/01/2027. Sin pagador/cliente subyacente ni facturas identificables: no atribuir a Amenabar por proximidad de carga. Sin coincidencia de numero o importe en registros; falta OP/cuadro o identificacion confirmada. Fecha de pago enero conservada; carpeta origen Pagos Diciembre no define mes economico. No hay operacion completa identificada para reubicar ni inferir ganancia, FCneta o acreditacion. Actualizacion30/12: certificadoWolfpack49 archivo1Wo_k18gVx4NtaoPgBWTetkA9yCqVCx1B da neto43444464.09 y fecha21Dic coincidentes;sin numero de cheque/OP,no asignacion definitiva por importes solos. REVISION preservada."
+  },
+  {
+    "client": "Comite Ejecutivo HYF",
+    "question": "¿Se completo la firma/emision de los cinco ECHEQ por $57.431.624,73 con pago30Dic?",
+    "missing": "Captura indica pendiente de firma. Cliente y cuadro ya resueltos; no pedir identidad nuevamente.",
+    "drive_id": "1pjFjZ4ZwD60J3j5nW1toPY82MEejeA-Q",
+    "file_name": "PHOTO-2026-12-23-11-46-53.jpg",
+    "url": "https://drive.google.com/file/d/1pjFjZ4ZwD60J3j5nW1toPY82MEejeA-Q/view?usp=drivesdk",
+    "scope": "payDec",
+    "evidence": "Cruce nuevo23Dic: cinco importes de la captura coinciden exactamente con FC78/86/90/98/105 de Comite Ejecutivo HYF en Historica noviembre;cuadro nuevo1NshQR1KCC9lJX5LdrN3-W1kNNNPaYm0P del30Dic completa rentabilidad. Identidad resuelta;mantener REVISION solo porque captura indica pendiente de firma,no pago completado. Diferencia2.73 entre suma y ECHEQ del cuadro documentada. Antecedente: REVISION: captura de emision ECHEQ pendiente de firma;5 cheques HYF con pago30Dic2026 por15282420.50,12258850.09,7499192.95,8338318.25,14052842.94 total57431624.73. No identifica pagador ni facturas;no consta emision completada. Sin cruce inequivoco con cuadro existente. No inferir cliente,FCneta,ganancia ni pago completado."
+  },
+  {
+    "client": "Alimentos Viandas Espora",
+    "question": "¿Que facturas/cuadro corresponde a OP13903 por $97.017.331,62 y por que muestra valores y total a cancelar0?",
+    "missing": "16valores, ultimo vencimiento30Dic; faltan imputaciones y explicacion del total cero.",
+    "drive_id": "1sFip2CkypJH-gwBJNNmXS4sbj7akuhvD",
+    "file_name": "ORDEN_DE_PAGO_13903.pdf",
+    "url": "https://drive.google.com/file/d/1sFip2CkypJH-gwBJNNmXS4sbj7akuhvD/view?usp=drivesdk",
+    "scope": "payDec",
+    "evidence": "REVISION documental: Alimentos y Viandas SA a Distribuidora Espora OP13903 emitida22Dic2026;16 valores por97017331.62,fechas23/26/28/29/30Dic,ultima30Dic. Total a pagar97017331.62 pero Total de Valores y Retenciones impreso0.00;Comprobantes imputados vacio,total a cancelar0.00. Sin cuadro primario o factura identificada para cruce inequivoco. PDF2paginas con contenido repetido,inspeccionadas ambas;no duplicar pagos por pagina. No inferir FCneta ni ganancia."
+  },
+  {
+    "client": "HYF / OP13895",
+    "question": "¿El cheque80038096 por $353.686,12 vence18Dic como OP13895 o28Dic como HYF.xlsx?",
+    "missing": "Fecha individual contradictoria; el ultimo vencimiento global30Dic ya coincide y no se modifica.",
+    "drive_id": "1Z0Am8BWfX9HkxO9BEFpUp17938dr9zJV",
+    "file_name": "HYF.xlsx",
+    "url": "https://docs.google.com/spreadsheets/d/1Z0Am8BWfX9HkxO9BEFpUp17938dr9zJV/edit?usp=drivesdk&ouid=104113734634245258280&rtpof=true&sd=true",
+    "scope": "payDec",
+    "evidence": "HYF.xlsx listado16cheques total81993096.03 coincidente OP13895,ultimo vencimiento30Dic. REVISION documental: cheque80038096 importe353686.12 figura28Dic aqui y18Dic enOP13895. No afecta fecha economica global30Dic ni facturacion;sin FCneta ni ganancia,no inferir rentabilidad. Inspeccion18Dic2026;importes ausentes no se convierten a cero;identidad documental conservada."
+  },
+  {
+    "client": "FV Holding HYF",
+    "question": "¿Cual es la base imponible correcta del certificado1086, que imprime base y total original0?",
+    "missing": "OP4007: total $39.683.180,91, retencion $651.877,69 y cheque331 $39.031.303,22 del17Dic; no sustituir importes del cuadro.",
+    "drive_id": "1dmkURaW5twPGNS65wAXHqP8xIGRF81TU",
+    "file_name": "FVHOLDINGSRL_op0001-00004007_HYFDISTRIBUCIONESSA (2).pdf",
+    "url": "https://drive.google.com/file/d/1dmkURaW5twPGNS65wAXHqP8xIGRF81TU/view?usp=drivesdk",
+    "scope": "payDec",
+    "evidence": "FV HOLDING HYF OP1-4007, FC5-66242 total39683180.91 menos retencion651877.69 = ECHEQ331 39031303.22, pago17Dic2026. Certificado1086 imprime base imponible y total original0; REVISION documental, no inferir rentabilidad."
+  },
+  {
+    "client": "Mas Metros HYF",
+    "question": "¿El cheque545 reemplaza al3089 o son operaciones diferentes?",
+    "missing": "Ambos soportes del16Dic por $5.773.476,67, cuentas y cheques distintos; cuadro contado una sola vez.",
+    "drive_id": "13UxlSrz079_29q4aMZJ8lHdb7UM3sxTJ",
+    "file_name": "PHOTO-2026-12-16-15-42-23.jpg",
+    "url": "https://drive.google.com/file/d/13UxlSrz079_29q4aMZJ8lHdb7UM3sxTJ/view?usp=drivesdk",
+    "scope": "payDec",
+    "evidence": "Cheque545,cuenta429-000812/7,16Dic2026,5773476.67 a HYF. Otro soporte1kf60txfJqDfHr5wzCOT0dNQsCaznOBkO muestra cheque3089/cuenta distinta e igual importe. Documentos distintos, no duplicar cuadro Mas Metros ni afirmar dos pagos. Falta saber si uno reemplazo al otro o pertenecen a operaciones distintas."
+  },
+  {
+    "client": "Mas Metros HYF",
+    "question": "¿El cheque3089 fue reemplazado por545 o corresponde a otra operacion?",
+    "missing": "Misma decision que soporte emparejado; una sola respuesta resuelve ambos.",
+    "drive_id": "1kf60txfJqDfHr5wzCOT0dNQsCaznOBkO",
+    "file_name": "PHOTO-2026-12-16-13-21-03.jpg",
+    "url": "https://drive.google.com/file/d/1kf60txfJqDfHr5wzCOT0dNQsCaznOBkO/view?usp=drivesdk",
+    "scope": "payDec",
+    "evidence": "Cheque3089,cuenta762-002998/6,16Dic2026,5773476.67 a HYF. Otro soporte13UxlSrz079_29q4aMZJ8lHdb7UM3sxTJ muestra cheque545/cuenta distinta e igual importe. No duplicados exactos; no sumar dos veces. Falta saber reemplazo o distinta operacion; cuadro Mas Metros se incorpora una sola vez."
+  },
+  {
+    "client": "Cemair Espora",
+    "question": "¿Que explica los $684.999,18 de diferencia entre base del certificado $5.895.650,82 y FCneta del cuadro $6.580.650?",
+    "missing": "Alcance de base tributaria frente a neto; pago $8.046.573,48 y retencion $113.433,02 coinciden.",
+    "drive_id": "1R91h550GB4Ei3X8I_4VoXb8qQ3NSgf52",
+    "file_name": "certret espora cemair 122026.pdf",
+    "url": "https://drive.google.com/file/d/1R91h550GB4Ei3X8I_4VoXb8qQ3NSgf52/view?usp=drivesdk",
+    "scope": "payDec",
+    "evidence": "CertificadoCemair00005216Dic,ref00076-00076766,base5895650.82,ret113433.02. Base difiere684999.18 de FC6580650 del cuadro; alcance no aclarado. Pago8046573.48 y retencion concuerdan con cuadro, mantener importes primarios y no reemplazar FC ni eliminar operacion por inferencia."
+  },
+  {
+    "client": "ASHI Faro18",
+    "question": "¿FC132 de esta captura es un error y corresponde a FC131 de OP563000018, con diferencia de $0,01 en el cheque?",
+    "missing": "Solo referencia documental: ASHI, fecha23Dic y cuadro19SzOg4fyTVQD3l4ir4uFA1BcFb6NQDDP ya resueltos y publicados. No pedir nuevamente cuadro ni pagador.",
+    "drive_id": "1NbruGbmRcACFTO8uhVQM3NcyEvadxsOK",
+    "file_name": "PHOTO-2026-12-14-14-41-33.jpg",
+    "url": "https://drive.google.com/file/d/1NbruGbmRcACFTO8uhVQM3NcyEvadxsOK/view?usp=drivesdk",
+    "scope": "payDec",
+    "evidence": "Cierre31Dic2026: cuadro ASHI Faro18 ya incorporado y validado, Drive19SzOg4fyTVQD3l4ir4uFA1BcFb6NQDDP, fecha23Dic,FCneta38001205,ganancia2845610; no solicitar nuevamente cuadro ni identidad ASHI. Esta captura sigue REVISION exclusivamente por FC132 frente a FC131 de OP563000018 y diferencia0.01 del cheque. No duplica operacion ni modifica agosto de Facturacion Historica. Antecedente documental: Aclaracion transmitida por Luciano respecto de la captura: \"Esto paga Ashi semana q viene\". ASHI identificado como pagador por informacion humana; pago anunciado para la semana siguiente al mensaje, sin dia exacto confirmado. No convertir la expresion relativa en una fecha economica. Falta cuadro de rentabilidad e interpretacion documental suficiente del importe45221434.69/FC132; no tratarlo como ganancia ni duplicar facturacion. Mantener REVISION a la espera del cuadro y respaldo; no reiterar la pregunta inicial sobre quien paga. No unificar el proveedor EL FARO DIECIOCHO con el cliente ASHI. Evidencia data/human_decisions/grupo-l-y-ashi-2026-12-15.json. Antecedente previo (superado solo en lo aclarado): Captura recortada: EL FARO DIECIOCHO DE TANDIL S.R.L. FC132,45221434.69,real. Sin fecha,canal,cuadro ni identidad de pago suficientes. Sin cruce inequivoco en Facturacion Historica. Consulta a Luciano pendiente; no incorporar operacion ni modificar importes por inferencia. Inspeccion visual completa. Identidad documental comprobada. Faltantes no convertidos en cero. Respaldos 29/12/2026: ASHI SA a El Faro Dieciocho de Tandil, OP 563000018 emitida 17/12, FC 00004-00000131 del 31/08/2026 total 45981458.80, retencion RG489 755544.06, pago neto 45225914.74 = ECHEQ268 por 45221434.70 vence23/12 + transferencia4480.04 del17/12. Historica ASHI/Faro18 FC131 neto38001205.62 coincide certificado. Captura anterior 1NbruGbmRcACFTO8uhVQM3NcyEvadxsOK dice FC132 y45221434.69, diferencia documental de factura y0.01; no vincular inequivocamente ni levantar REVISION. Sin cuadro ni ganancia, no crear operacion de rentabilidad ni factura. Fecha mas lejana del respaldo23/12; no modificar agosto de facturacion."
+  },
+  {
+    "client": "Proteccion Inteligente HYF",
+    "question": "¿Puede validarse la pagina2/2 faltante de OP207 y la anotacion $221.776.730,44 frente al banco $221.776.730,91?",
+    "missing": "Pagina faltante y diferencia manuscrita $0,47. Fecha global16Dic y cuadro primario ya resueltos.",
+    "drive_id": "1y6sirVtqowwAYdIWb-MO7Xzd4C1GVfOL",
+    "file_name": "OP 1-207 HYF DISTRIBUCIONES FC 64090 91 93 94 97 98 64101 64102.pdf",
+    "url": "https://drive.google.com/file/d/1y6sirVtqowwAYdIWb-MO7Xzd4C1GVfOL/view?usp=drivesdk",
+    "scope": "payDec",
+    "evidence": "Decision de Luciano 14/12/2026: toda operacion con varias fechas de pago se imputa completa a la mas lejana, incluso entre meses; sin prorrateo. Evidencia data/human_decisions/fecha-mas-lejana-2026-12-14.json. FECHA RESUELTA 2026-12-16. Cuadro primario asociado validado; respaldo sigue REVISION solo por diferencias documentales/importes o pagina faltante. Antecedente anterior: REVISION documental: Proteccion Inteligente OP207 HYF emitida02/12/26. 20paginas inspeccionadas: OP pagina1/2; pagina2/2 no incluida; nueve comprobantes bancarios, certificado y nueve facturas. Cheques70891330-338, cada uno24641858.99: dos09/12,dos10/12,dos14/12,dos15/12,uno16/12; suma221776730.91. Retencion3616291.44; total225393022.35 reconcilia. Base181038572.19. Ocho facturas enumeradas en OP suman190660732.04; factura64096 adjunta34732290.31 completa total225393022.35. Nota manuscrita TRP221776730.44 difiere0.47 del banco. No corregir fuente; falta segunda pagina OP y aclaracion de anotacion. No hay cuadro inequivoco y no se infiere ganancia. Respaldo contextual; no incorpora rentabilidad ni convierte faltantes en cero. Actualizacion11Dic: recibido cuadro1JRs3L5d2EYyIOfc8pSSTGcLFxQV5QBRh con FCneta181038569/ganancia11763027; coincide operacion con diferencias menores documentadas pero fecha09Dic contradice cheques09/10/14/15/16Dic. Ambos siguen REVISION; consulta a Luciano pendiente."
+  },
+  {
+    "client": "Alimentos Viandas HYF",
+    "question": "¿El total valores0 de OP13637 es un error de formato, dado que sus partidas suman $85.919.600,71?",
+    "missing": "Explicacion documental del cero; cuadro1YbHfo-m-MGn8bhrc8L7Kb662sKsXUDdq ya validado02Dic, no solicitarlo nuevamente.",
+    "drive_id": "1-klK2CQEhXG7_zGoHOHIIHIX9DzybolH",
+    "file_name": "ORDEN_DE_PAGO_13637.pdf",
+    "url": "https://drive.google.com/file/d/1-klK2CQEhXG7_zGoHOHIIHIX9DzybolH/view?usp=drivesdk",
+    "scope": "payDec",
+    "evidence": "Alimentos y Viandas HYF OP13637 02/12/2026. Total 85919600.71; anticipo13540 80286128.82, transferencia2442858.90, ganancias1415561.33, IIBB1775051.66. Base71002066.54. Seis paginas: dos copias de OP y certificados. Contradiccion interna: total valores impreso0.00 aunque partidas suman85919600.71. Fecha facturas02/12 en OP versus periodo26/12 en Historica, mismo mes. Sin cuadro/ganancia nueva; conservar contexto sin modificar rentabilidad."
+  },
+  {
+    "client": "Alimentos Viandas Espora",
+    "question": "¿El total valores0 de OP13635 es un error de formato, dado que sus partidas suman $131.832.889,63?",
+    "missing": "Explicacion documental del cero; cuadro16dqDbB1NKQbH_qX5DuRnKzRL8cibkdfj ya validado02Dic, no solicitarlo nuevamente.",
+    "drive_id": "1gycG8Xwm3ITB_BbAGNpXNGzZnnbKulV0",
+    "file_name": "ORDEN_DE_PAGO_13635.pdf",
+    "url": "https://drive.google.com/file/d/1gycG8Xwm3ITB_BbAGNpXNGzZnnbKulV0/view?usp=drivesdk",
+    "scope": "payDec",
+    "evidence": "Alimentos y Viandas Espora OP13635 02/12/2026. Total131832889.63; anticipo13539 119817775.34, echeqs695786.30 y3355778.75 vencen02/12, transferencia3065558.35, ganancias2174395.95, IIBB2723594.94. Base108943797.73. Seis paginas: dos copias de OP y certificados. Contradiccion interna total valores impreso0.00 aunque partidas suman131832889.63. Fecha facturas02/12 en OP versus periodo26/12 Historica, mismo mes. Sin cuadro/ganancia nueva."
+  },
+  {
+    "client": "Centro Medico Amenabar Espora",
+    "question": "¿Cual es la percepcion correcta de FC214, que en Historica figura $8.828.742,55 igual al neto?",
+    "missing": "Factura214 del respaldo total $10.947.640,76; no corregir fuente oficial sin validacion. OP22680, cheque $73.216.403,90 vence02Dic.",
+    "drive_id": "1yZOwZOSOYqZOxQ2mj6itHj1xZmaVIm_F",
+    "file_name": "Ordenes de Pago DISTRIBUIDORA ESPORA SRL CMA 2-12-26.pdf",
+    "url": "https://drive.google.com/file/d/1yZOwZOSOYqZOxQ2mj6itHj1xZmaVIm_F/view?usp=drivesdk",
+    "scope": "payDec",
+    "evidence": "Centro Medico Amenabar Espora OP22680 02/12/2026; dos paginas completas. Echeq12295 73216403.90 vencimiento02/12, retencion1195715.47, total74412119.37, base60009773.69. Documentos30/11 en OP. Factura214 total10947640.76 en respaldo; Historica mantiene percepcion8828742.55 igual al neto, anomalia previa no corregida sin fuente. Sin cuadro/ganancia nueva."
+  },
+  {
+    "client": "Sin identificar",
+    "question": "¿A que cliente, canal y fecha economica corresponde esta imagen recortada?",
+    "missing": "ECHEQ $47.014.815, FCneta $39.277.206, ganancia $2.331.652; esos tres datos faltantes impiden determinar el mes.",
+    "drive_id": "1w0dBKUham_C97fwfRwR8-VyPgXw4bzHe",
+    "file_name": "PHOTO-2026-09-24-19-19-03.jpg",
+    "url": "https://drive.google.com/file/d/1w0dBKUham_C97fwfRwR8-VyPgXw4bzHe/view?usp=drivesdk",
+    "scope": "supplemental",
+    "evidence": "Imagen recortada: se leen ECHEQ 47.014.815, Facturacion Neta 39.277.206 y Ganancia 2.331.652, pero no cliente, canal ni fecha. No contabilizar hasta confirmar esos datos."
+  }
+]

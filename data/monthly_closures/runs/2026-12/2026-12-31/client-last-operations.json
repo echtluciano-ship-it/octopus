@@ -1,0 +1,1578 @@
+[
+  {
+    "client_key": "ACMED",
+    "channel": "Espora",
+    "last_operation": "2026-08-25",
+    "operations": 2,
+    "net": 20843586.0,
+    "profit": 1651129.0
+  },
+  {
+    "client_key": "ACTIVASALUD",
+    "channel": "Espora",
+    "last_operation": "2026-11-26",
+    "operations": 1,
+    "net": 50498022.0,
+    "profit": 3018240.0
+  },
+  {
+    "client_key": "AERONAUTICOS",
+    "channel": "Espora",
+    "last_operation": "2026-12-04",
+    "operations": 7,
+    "net": 80803017.0,
+    "profit": 5588095.0
+  },
+  {
+    "client_key": "AERONAUTICOS",
+    "channel": "Faro 18",
+    "last_operation": "2026-12-04",
+    "operations": 3,
+    "net": 42998012.0,
+    "profit": 2978296.0
+  },
+  {
+    "client_key": "ALIMENTARIA SUSTENTABLE",
+    "channel": "Espora",
+    "last_operation": "2026-12-23",
+    "operations": 7,
+    "net": 467574941.0,
+    "profit": 15541692.0
+  },
+  {
+    "client_key": "ALIMENTARIA SUSTENTABLE",
+    "channel": "HYF",
+    "last_operation": "2026-12-16",
+    "operations": 5,
+    "net": 604166390.0,
+    "profit": 23324359.0
+  },
+  {
+    "client_key": "ALIMENTOS VIANDAS",
+    "channel": "Espora",
+    "last_operation": "2026-12-02",
+    "operations": 6,
+    "net": 569397209.0,
+    "profit": 33583503.0
+  },
+  {
+    "client_key": "ALIMENTOS VIANDAS",
+    "channel": "HYF",
+    "last_operation": "2026-12-02",
+    "operations": 6,
+    "net": 346612400.0,
+    "profit": 20443500.0
+  },
+  {
+    "client_key": "ANDALUX",
+    "channel": "Faro 18",
+    "last_operation": "2026-10-21",
+    "operations": 1,
+    "net": 8323059.0,
+    "profit": 493407.0
+  },
+  {
+    "client_key": "APR ENERGY",
+    "channel": "Espora",
+    "last_operation": "2026-11-19",
+    "operations": 7,
+    "net": 206450626.0,
+    "profit": 14205955.0
+  },
+  {
+    "client_key": "APR ENERGY",
+    "channel": "HYF",
+    "last_operation": "2026-07-21",
+    "operations": 1,
+    "net": 14112096.0,
+    "profit": 845710.0
+  },
+  {
+    "client_key": "ASHI",
+    "channel": "Espora",
+    "last_operation": "2026-11-18",
+    "operations": 2,
+    "net": 4404507.0,
+    "profit": 321377.0
+  },
+  {
+    "client_key": "ASHI",
+    "channel": "Faro 18",
+    "last_operation": "2026-12-23",
+    "operations": 4,
+    "net": 87004090.0,
+    "profit": 6507386.0
+  },
+  {
+    "client_key": "ASHI",
+    "channel": "HYF",
+    "last_operation": "2026-11-18",
+    "operations": 1,
+    "net": 5785120.0,
+    "profit": 432541.0
+  },
+  {
+    "client_key": "AUFBAUEN",
+    "channel": "Espora",
+    "last_operation": "2026-09-18",
+    "operations": 1,
+    "net": 18390010.0,
+    "profit": 882720.0
+  },
+  {
+    "client_key": "BAHIA",
+    "channel": "Espora",
+    "last_operation": "2026-09-10",
+    "operations": 2,
+    "net": 45005370.0,
+    "profit": 2316103.0
+  },
+  {
+    "client_key": "BAHIA",
+    "channel": "HYF",
+    "last_operation": "2026-08-27",
+    "operations": 1,
+    "net": 25014020.0,
+    "profit": 1401786.0
+  },
+  {
+    "client_key": "BASICS",
+    "channel": "Espora",
+    "last_operation": "2026-11-25",
+    "operations": 1,
+    "net": 84501076.0,
+    "profit": 5925215.0
+  },
+  {
+    "client_key": "BASICS",
+    "channel": "HYF",
+    "last_operation": "2026-11-25",
+    "operations": 1,
+    "net": 59747098.0,
+    "profit": 4183350.0
+  },
+  {
+    "client_key": "BIO LAP",
+    "channel": "HYF",
+    "last_operation": "2026-08-27",
+    "operations": 1,
+    "net": 37946058.0,
+    "profit": 2993691.0
+  },
+  {
+    "client_key": "CARJUL",
+    "channel": "Espora",
+    "last_operation": "2026-08-11",
+    "operations": 1,
+    "net": 9782350.0,
+    "profit": 684765.0
+  },
+  {
+    "client_key": "CELUMANIA",
+    "channel": "El Barby",
+    "last_operation": "2026-07-27",
+    "operations": 1,
+    "net": 45036362.0,
+    "profit": 1801454.0
+  },
+  {
+    "client_key": "CEMAIR",
+    "channel": "Espora",
+    "last_operation": "2026-12-16",
+    "operations": 5,
+    "net": 46700301.0,
+    "profit": 3923614.0
+  },
+  {
+    "client_key": "CEMAIR",
+    "channel": "Faro 18",
+    "last_operation": "2026-07-21",
+    "operations": 1,
+    "net": 3805700.0,
+    "profit": 300388.0
+  },
+  {
+    "client_key": "CEMAIR",
+    "channel": "HYF",
+    "last_operation": "2026-11-19",
+    "operations": 5,
+    "net": 55703482.0,
+    "profit": 4647846.0
+  },
+  {
+    "client_key": "CENTRO MEDICO AMENABAR",
+    "channel": "Espora",
+    "last_operation": "2026-12-28",
+    "operations": 14,
+    "net": 876308448.0,
+    "profit": 50070400.0
+  },
+  {
+    "client_key": "CENTRO MEDICO AMENABAR",
+    "channel": "Faro 18",
+    "last_operation": "2026-11-03",
+    "operations": 1,
+    "net": 32783106.0,
+    "profit": 1861479.0
+  },
+  {
+    "client_key": "CENTRO MEDICO AMENABAR",
+    "channel": "HYF",
+    "last_operation": "2026-12-28",
+    "operations": 6,
+    "net": 365842952.0,
+    "profit": 20904483.0
+  },
+  {
+    "client_key": "CHAHAB MYRTHA",
+    "channel": "Espora",
+    "last_operation": "2026-11-16",
+    "operations": 1,
+    "net": 5011790.0,
+    "profit": 323361.0
+  },
+  {
+    "client_key": "CHIAGRAAL",
+    "channel": "Faro 18",
+    "last_operation": "2026-10-08",
+    "operations": 1,
+    "net": 20008185.0,
+    "profit": 920377.0
+  },
+  {
+    "client_key": "CHURRINCHES",
+    "channel": "Espora",
+    "last_operation": "2026-09-30",
+    "operations": 1,
+    "net": 8041040.0,
+    "profit": 373345.0
+  },
+  {
+    "client_key": "CHURRINCHES",
+    "channel": "HYF",
+    "last_operation": "2026-09-25",
+    "operations": 1,
+    "net": 18184010.0,
+    "profit": 844284.0
+  },
+  {
+    "client_key": "CLAN EST",
+    "channel": "Espora",
+    "last_operation": "2026-11-16",
+    "operations": 1,
+    "net": 7502360.0,
+    "profit": 484052.0
+  },
+  {
+    "client_key": "COCINA Y PATAGONIA",
+    "channel": "Espora",
+    "last_operation": "2026-11-17",
+    "operations": 6,
+    "net": 259062159.0,
+    "profit": 12909593.0
+  },
+  {
+    "client_key": "COCINA Y PATAGONIA",
+    "channel": "HYF",
+    "last_operation": "2026-09-23",
+    "operations": 2,
+    "net": 59795919.0,
+    "profit": 2982621.0
+  },
+  {
+    "client_key": "COMITE EJECUTIVO",
+    "channel": "Espora",
+    "last_operation": "2026-08-12",
+    "operations": 1,
+    "net": 106603710.0,
+    "profit": 5566557.0
+  },
+  {
+    "client_key": "COMITE EJECUTIVO",
+    "channel": "Faro 18",
+    "last_operation": "2026-11-27",
+    "operations": 1,
+    "net": 10013480.0,
+    "profit": 521702.0
+  },
+  {
+    "client_key": "COMITE EJECUTIVO",
+    "channel": "HYF",
+    "last_operation": "2026-12-30",
+    "operations": 2,
+    "net": 81837912.0,
+    "profit": 4267156.0
+  },
+  {
+    "client_key": "DAUMAS MOTOFLEX",
+    "channel": "Ale Negro",
+    "last_operation": "2026-11-13",
+    "operations": 3,
+    "net": 74371799.0,
+    "profit": 3727515.0
+  },
+  {
+    "client_key": "DAUMAS MOTOFLEX",
+    "channel": "Comercializadora LP",
+    "last_operation": "2026-10-20",
+    "operations": 2,
+    "net": 80458967.0,
+    "profit": 3017824.0
+  },
+  {
+    "client_key": "DAUMAS MOTOFLEX",
+    "channel": "Espora",
+    "last_operation": "2026-11-27",
+    "operations": 3,
+    "net": 154407013.0,
+    "profit": 10771433.0
+  },
+  {
+    "client_key": "DAUMAS MOTOFLEX",
+    "channel": "HYF",
+    "last_operation": "2026-11-20",
+    "operations": 1,
+    "net": 39383347.0,
+    "profit": 2747382.0
+  },
+  {
+    "client_key": "DAUMAS MOTOFLEX",
+    "channel": "PPP",
+    "last_operation": "2026-12-10",
+    "operations": 3,
+    "net": 144715578.0,
+    "profit": 5222244.0
+  },
+  {
+    "client_key": "DAUMAS MOTOFLEX",
+    "channel": "Royal",
+    "last_operation": "2026-12-29",
+    "operations": 2,
+    "net": 66026813.0,
+    "profit": 1852712.0
+  },
+  {
+    "client_key": "DGSAPIENS",
+    "channel": "Espora",
+    "last_operation": "2026-11-19",
+    "operations": 2,
+    "net": 22313933.0,
+    "profit": 1989461.0
+  },
+  {
+    "client_key": "DGSAPIENS",
+    "channel": "Faro 18",
+    "last_operation": "2026-11-19",
+    "operations": 1,
+    "net": 17992490.0,
+    "profit": 1605043.0
+  },
+  {
+    "client_key": "DGSAPIENS",
+    "channel": "HYF",
+    "last_operation": "2026-12-17",
+    "operations": 1,
+    "net": 6204520.0,
+    "profit": 553208.0
+  },
+  {
+    "client_key": "DIXI EVENTOS",
+    "channel": "HYF",
+    "last_operation": "2026-12-09",
+    "operations": 1,
+    "net": 18773539.0,
+    "profit": 1490698.0
+  },
+  {
+    "client_key": "DOTTORI EZEQUIEL",
+    "channel": "Espora",
+    "last_operation": "2026-11-19",
+    "operations": 1,
+    "net": 2500821.0,
+    "profit": 115038.0
+  },
+  {
+    "client_key": "DRACONIS",
+    "channel": "Espora",
+    "last_operation": "2027-01-08",
+    "operations": 7,
+    "net": 203599250.0,
+    "profit": 14039685.0
+  },
+  {
+    "client_key": "DRACONIS",
+    "channel": "HYF",
+    "last_operation": "2027-01-07",
+    "operations": 6,
+    "net": 254102096.0,
+    "profit": 18683368.0
+  },
+  {
+    "client_key": "DROGUERIA META",
+    "channel": "Espora",
+    "last_operation": "2026-12-28",
+    "operations": 9,
+    "net": 380497300.0,
+    "profit": 21673923.0
+  },
+  {
+    "client_key": "DROGUERIA META",
+    "channel": "HYF",
+    "last_operation": "2026-12-09",
+    "operations": 6,
+    "net": 315144600.0,
+    "profit": 17949328.0
+  },
+  {
+    "client_key": "DROGUERIA VARADERO",
+    "channel": "Ale Negro",
+    "last_operation": "2026-12-14",
+    "operations": 2,
+    "net": 91150145.0,
+    "profit": 4697653.0
+  },
+  {
+    "client_key": "DROGUERIA VARADERO",
+    "channel": "Comercializadora LP",
+    "last_operation": "2026-09-23",
+    "operations": 1,
+    "net": 21116480.0,
+    "profit": 959651.0
+  },
+  {
+    "client_key": "DROGUERIA VARADERO",
+    "channel": "Primeros Productos Pehuenia",
+    "last_operation": "2026-09-23",
+    "operations": 1,
+    "net": 20486580.0,
+    "profit": 917196.0
+  },
+  {
+    "client_key": "DYKTEL",
+    "channel": "Espora",
+    "last_operation": "2026-08-07",
+    "operations": 1,
+    "net": 12009360.0,
+    "profit": 720562.0
+  },
+  {
+    "client_key": "DYKTEL",
+    "channel": "Faro 18",
+    "last_operation": "2026-10-08",
+    "operations": 1,
+    "net": 15011350.0,
+    "profit": 900681.0
+  },
+  {
+    "client_key": "EL PERRO DE LA LUNA",
+    "channel": "Faro 18",
+    "last_operation": "2026-11-14",
+    "operations": 1,
+    "net": 13501468.0,
+    "profit": 1136576.0
+  },
+  {
+    "client_key": "EL PERRO DE LA LUNA",
+    "channel": "Sarten",
+    "last_operation": "2026-07-31",
+    "operations": 1,
+    "net": 5000448.0,
+    "profit": 370106.0
+  },
+  {
+    "client_key": "ESCALUM",
+    "channel": "Espora",
+    "last_operation": "2026-12-29",
+    "operations": 9,
+    "net": 781668620.0,
+    "profit": 57569154.0
+  },
+  {
+    "client_key": "ESCALUM",
+    "channel": "HYF",
+    "last_operation": "2026-12-29",
+    "operations": 8,
+    "net": 460482440.0,
+    "profit": 32050153.0
+  },
+  {
+    "client_key": "EXPANSION",
+    "channel": "Espora",
+    "last_operation": "2027-01-07",
+    "operations": 3,
+    "net": 314392828.0,
+    "profit": 15570054.0
+  },
+  {
+    "client_key": "EXPANSION",
+    "channel": "Faro 18",
+    "last_operation": "2026-12-09",
+    "operations": 1,
+    "net": 200107406.0,
+    "profit": 11857941.0
+  },
+  {
+    "client_key": "EXPANSION",
+    "channel": "HYF",
+    "last_operation": "2026-12-24",
+    "operations": 2,
+    "net": 185500175.0,
+    "profit": 9169905.0
+  },
+  {
+    "client_key": "FASHION COOK",
+    "channel": "Espora",
+    "last_operation": "2026-10-05",
+    "operations": 3,
+    "net": 106546960.0,
+    "profit": 5405422.0
+  },
+  {
+    "client_key": "FASHION COOK",
+    "channel": "HYF",
+    "last_operation": "2026-07-17",
+    "operations": 1,
+    "net": 40014810.0,
+    "profit": 1842282.0
+  },
+  {
+    "client_key": "FIDEICOMISO STAY HOME FIDEICOM",
+    "channel": "ESPORA-FARO 18",
+    "last_operation": "2026-11-10",
+    "operations": 1,
+    "net": 42020230.0,
+    "profit": 2351089.0
+  },
+  {
+    "client_key": "FIDEICOMISO STAY HOME FIDEICOM",
+    "channel": "Espora",
+    "last_operation": "2026-12-10",
+    "operations": 1,
+    "net": 23009107.0,
+    "profit": 1150455.0
+  },
+  {
+    "client_key": "FOCUS",
+    "channel": "Espora",
+    "last_operation": "2026-08-18",
+    "operations": 1,
+    "net": 3313700.0,
+    "profit": 197231.0
+  },
+  {
+    "client_key": "FORMAS ARGENTINAS SR",
+    "channel": "Espora",
+    "last_operation": "2026-11-04",
+    "operations": 2,
+    "net": 566012.0,
+    "profit": 47925.0
+  },
+  {
+    "client_key": "FTL",
+    "channel": "Espora",
+    "last_operation": "2026-07-27",
+    "operations": 2,
+    "net": 10003134.0,
+    "profit": 625196.0
+  },
+  {
+    "client_key": "FTL",
+    "channel": "HYF",
+    "last_operation": "2026-07-27",
+    "operations": 1,
+    "net": 4010380.0,
+    "profit": 250649.0
+  },
+  {
+    "client_key": "FUNDACION SOLDADOS",
+    "channel": "Espora",
+    "last_operation": "2026-12-14",
+    "operations": 3,
+    "net": 60497239.0,
+    "profit": 4205768.0
+  },
+  {
+    "client_key": "FV HOLDING",
+    "channel": "Espora",
+    "last_operation": "2026-10-13",
+    "operations": 2,
+    "net": 21122700.0,
+    "profit": 1674635.0
+  },
+  {
+    "client_key": "FV HOLDING",
+    "channel": "HYF",
+    "last_operation": "2026-12-17",
+    "operations": 2,
+    "net": 72265976.0,
+    "profit": 5730242.0
+  },
+  {
+    "client_key": "GEM CONSTRUCCIONES",
+    "channel": "Espora",
+    "last_operation": "2026-10-08",
+    "operations": 1,
+    "net": 20011360.0,
+    "profit": 1398266.0
+  },
+  {
+    "client_key": "GERBAUDO PATRICIO",
+    "channel": "Faro 18",
+    "last_operation": "2026-07-07",
+    "operations": 1,
+    "net": 15878137.0,
+    "profit": 730394.0
+  },
+  {
+    "client_key": "GESTION CITERA",
+    "channel": "Espora",
+    "last_operation": "2026-07-21",
+    "operations": 1,
+    "net": 2893460.0,
+    "profit": 255931.0
+  },
+  {
+    "client_key": "GESTION CITERA",
+    "channel": "HYF",
+    "last_operation": "2026-07-21",
+    "operations": 1,
+    "net": 1908570.0,
+    "profit": 167291.0
+  },
+  {
+    "client_key": "GRUPO LUMBRERA",
+    "channel": "Espora",
+    "last_operation": "2026-11-12",
+    "operations": 1,
+    "net": 70422868.0,
+    "profit": 845074.0
+  },
+  {
+    "client_key": "GRUPO LUMBRERA",
+    "channel": "HYF",
+    "last_operation": "2026-11-14",
+    "operations": 1,
+    "net": 38941551.0,
+    "profit": 467299.0
+  },
+  {
+    "client_key": "GRUPO MONACO",
+    "channel": "El Barby",
+    "last_operation": "2026-07-27",
+    "operations": 1,
+    "net": 20078925.0,
+    "profit": 803157.0
+  },
+  {
+    "client_key": "GRUPO MONACO",
+    "channel": "Espora",
+    "last_operation": "2026-11-21",
+    "operations": 2,
+    "net": 17210787.0,
+    "profit": 1024386.0
+  },
+  {
+    "client_key": "GRUPO SASHIMI",
+    "channel": "Espora",
+    "last_operation": "2026-09-30",
+    "operations": 1,
+    "net": 14656880.0,
+    "profit": 681398.0
+  },
+  {
+    "client_key": "GRUPO SASHIMI",
+    "channel": "HYF",
+    "last_operation": "2026-09-25",
+    "operations": 1,
+    "net": 25562050.0,
+    "profit": 1188380.0
+  },
+  {
+    "client_key": "GUSTAVO QUIROGA E P M",
+    "channel": "Espora",
+    "last_operation": "2026-10-13",
+    "operations": 1,
+    "net": 19188692.0,
+    "profit": 3070190.0
+  },
+  {
+    "client_key": "GYULAND",
+    "channel": "HYF",
+    "last_operation": "2026-10-08",
+    "operations": 1,
+    "net": 137240296.0,
+    "profit": 6862015.0
+  },
+  {
+    "client_key": "HASAR",
+    "channel": "Espora",
+    "last_operation": "2026-08-28",
+    "operations": 1,
+    "net": 23216512.0,
+    "profit": 1603423.0
+  },
+  {
+    "client_key": "HASAR",
+    "channel": "HYF",
+    "last_operation": "2026-11-19",
+    "operations": 2,
+    "net": 49905737.0,
+    "profit": 3447598.0
+  },
+  {
+    "client_key": "HOME COLLECTION",
+    "channel": "HYF",
+    "last_operation": "2026-07-08",
+    "operations": 1,
+    "net": 19323744.0,
+    "profit": 1524863.0
+  },
+  {
+    "client_key": "HT CONTENIDOS",
+    "channel": "Faro 18",
+    "last_operation": "2026-12-17",
+    "operations": 4,
+    "net": 43924772.0,
+    "profit": 3053649.0
+  },
+  {
+    "client_key": "HT CONTENIDOS",
+    "channel": "PPP",
+    "last_operation": "2026-11-12",
+    "operations": 1,
+    "net": 14485000.0,
+    "profit": 1006997.0
+  },
+  {
+    "client_key": "HT CONTENIDOS NATURAL MARKET",
+    "channel": "Natural Market",
+    "last_operation": "2026-08-21",
+    "operations": 1,
+    "net": 15822000.0,
+    "profit": 1099945.0
+  },
+  {
+    "client_key": "IMAGENES DEL PARQUE",
+    "channel": "Espora",
+    "last_operation": "2026-08-11",
+    "operations": 2,
+    "net": 25213920.0,
+    "profit": 2008152.0
+  },
+  {
+    "client_key": "IMAGENES DEL PARQUE",
+    "channel": "HYF",
+    "last_operation": "2026-12-14",
+    "operations": 2,
+    "net": 20904586.0,
+    "profit": 1663405.0
+  },
+  {
+    "client_key": "IMPLAN MED",
+    "channel": "Faro 18",
+    "last_operation": "2026-11-28",
+    "operations": 1,
+    "net": 40021575.0,
+    "profit": 2241079.0
+  },
+  {
+    "client_key": "INDX",
+    "channel": "Espora",
+    "last_operation": "2026-10-15",
+    "operations": 1,
+    "net": 9644211.0,
+    "profit": 462922.0
+  },
+  {
+    "client_key": "ISAKITO",
+    "channel": "Espora",
+    "last_operation": "2026-12-29",
+    "operations": 2,
+    "net": 58949649.0,
+    "profit": 2387098.0
+  },
+  {
+    "client_key": "ISAKITO",
+    "channel": "HYF",
+    "last_operation": "2026-12-30",
+    "operations": 2,
+    "net": 51093415.0,
+    "profit": 2209180.0
+  },
+  {
+    "client_key": "ISAKITO",
+    "channel": "HYF-ESPORA",
+    "last_operation": "2026-10-30",
+    "operations": 1,
+    "net": 70115245.0,
+    "profit": 4309719.0
+  },
+  {
+    "client_key": "IT PATAGONIA",
+    "channel": "Espora",
+    "last_operation": "2026-11-25",
+    "operations": 5,
+    "net": 221374900.0,
+    "profit": 16789616.0
+  },
+  {
+    "client_key": "IT PATAGONIA",
+    "channel": "HYF",
+    "last_operation": "2026-11-27",
+    "operations": 5,
+    "net": 209775651.0,
+    "profit": 16494263.0
+  },
+  {
+    "client_key": "ITPA",
+    "channel": "Espora",
+    "last_operation": "2026-11-14",
+    "operations": 4,
+    "net": 106934007.0,
+    "profit": 5986365.0
+  },
+  {
+    "client_key": "ITPA",
+    "channel": "HYF",
+    "last_operation": "2026-11-13",
+    "operations": 1,
+    "net": 9657450.0,
+    "profit": 550475.0
+  },
+  {
+    "client_key": "KIOTO",
+    "channel": "Espora",
+    "last_operation": "2026-08-14",
+    "operations": 1,
+    "net": 6198790.0,
+    "profit": 288182.0
+  },
+  {
+    "client_key": "KIOTO GROUP",
+    "channel": "Espora",
+    "last_operation": "2026-11-03",
+    "operations": 1,
+    "net": 9575114.0,
+    "profit": 445147.0
+  },
+  {
+    "client_key": "KRELL DAN AMMIEL",
+    "channel": "Espora",
+    "last_operation": "2026-10-28",
+    "operations": 1,
+    "net": 18008370.0,
+    "profit": 990460.0
+  },
+  {
+    "client_key": "LA MANTOVANA DE SERVICIOS",
+    "channel": "Espora",
+    "last_operation": "2026-11-30",
+    "operations": 4,
+    "net": 446711981.0,
+    "profit": 30107979.0
+  },
+  {
+    "client_key": "LA MANTOVANA DE SERVICIOS",
+    "channel": "HYF",
+    "last_operation": "2026-09-02",
+    "operations": 3,
+    "net": 334531132.0,
+    "profit": 23970870.0
+  },
+  {
+    "client_key": "LABORATORIOS JAYOR",
+    "channel": "Ale Negro",
+    "last_operation": "2026-10-30",
+    "operations": 2,
+    "net": 138791790.0,
+    "profit": 6939590.0
+  },
+  {
+    "client_key": "LABORATORIOS JAYOR",
+    "channel": "Espora",
+    "last_operation": "2026-12-23",
+    "operations": 10,
+    "net": 612866637.0,
+    "profit": 44596389.0
+  },
+  {
+    "client_key": "LABORATORIOS JAYOR",
+    "channel": "Faro 18",
+    "last_operation": "2026-11-14",
+    "operations": 1,
+    "net": 102954015.0,
+    "profit": 7206781.0
+  },
+  {
+    "client_key": "LABORATORIOS JAYOR",
+    "channel": "HYF",
+    "last_operation": "2026-12-23",
+    "operations": 5,
+    "net": 225056484.0,
+    "profit": 15753953.0
+  },
+  {
+    "client_key": "LANIADO LAZARO DANIEL",
+    "channel": "HYF",
+    "last_operation": "2026-12-03",
+    "operations": 1,
+    "net": 4811779.0,
+    "profit": 336247.0
+  },
+  {
+    "client_key": "LENTINI GASTON",
+    "channel": "Faro 18",
+    "last_operation": "2026-08-11",
+    "operations": 1,
+    "net": 5149600.0,
+    "profit": 236882.0
+  },
+  {
+    "client_key": "LIBERTADOR 15000",
+    "channel": "Espora",
+    "last_operation": "2026-11-03",
+    "operations": 1,
+    "net": 16406788.0,
+    "profit": 762752.0
+  },
+  {
+    "client_key": "LUIS ARCEO",
+    "channel": "Espora",
+    "last_operation": "2026-12-22",
+    "operations": 2,
+    "net": 137141750.0,
+    "profit": 6807770.0
+  },
+  {
+    "client_key": "LUIS ARCEO",
+    "channel": "HYF",
+    "last_operation": "2026-10-23",
+    "operations": 2,
+    "net": 140013580.0,
+    "profit": 6950328.0
+  },
+  {
+    "client_key": "LX",
+    "channel": "Espora",
+    "last_operation": "2026-10-23",
+    "operations": 2,
+    "net": 137748449.0,
+    "profit": 5670015.0
+  },
+  {
+    "client_key": "LX",
+    "channel": "HYF",
+    "last_operation": "2027-01-13",
+    "operations": 3,
+    "net": 240263695.0,
+    "profit": 14257355.0
+  },
+  {
+    "client_key": "MACRI JAVIER",
+    "channel": "Faro 18",
+    "last_operation": "2026-07-21",
+    "operations": 1,
+    "net": 30000270.0,
+    "profit": 1380012.0
+  },
+  {
+    "client_key": "MAGTIK",
+    "channel": "Espora",
+    "last_operation": "2026-12-17",
+    "operations": 6,
+    "net": 150520253.0,
+    "profit": 10318497.0
+  },
+  {
+    "client_key": "MANAGING",
+    "channel": "Espora",
+    "last_operation": "2026-12-04",
+    "operations": 2,
+    "net": 31652804.0,
+    "profit": 1808641.0
+  },
+  {
+    "client_key": "MANAGING",
+    "channel": "HYF",
+    "last_operation": "2026-12-04",
+    "operations": 2,
+    "net": 48399389.0,
+    "profit": 2765542.0
+  },
+  {
+    "client_key": "MANTRA BEAUTY",
+    "channel": "HYF",
+    "last_operation": "2026-12-29",
+    "operations": 1,
+    "net": 15009360.0,
+    "profit": 784239.0
+  },
+  {
+    "client_key": "MARINELLI PAOLA GISELLA",
+    "channel": "Faro 18",
+    "last_operation": "2026-07-06",
+    "operations": 1,
+    "net": 20001450.0,
+    "profit": 920067.0
+  },
+  {
+    "client_key": "MAS METROS",
+    "channel": "Espora",
+    "last_operation": "2026-10-19",
+    "operations": 5,
+    "net": 25050240.0,
+    "profit": 1723461.0
+  },
+  {
+    "client_key": "MAS METROS",
+    "channel": "HYF",
+    "last_operation": "2026-12-16",
+    "operations": 3,
+    "net": 15045490.0,
+    "profit": 1035154.0
+  },
+  {
+    "client_key": "MASIVO",
+    "channel": "Faro 18",
+    "last_operation": "2026-11-17",
+    "operations": 1,
+    "net": 11572742.0,
+    "profit": 532346.0
+  },
+  {
+    "client_key": "MEDICAID",
+    "channel": "Espora",
+    "last_operation": "2026-12-16",
+    "operations": 3,
+    "net": 7908065.0,
+    "profit": 649552.0
+  },
+  {
+    "client_key": "MEDICAID",
+    "channel": "Faro 18",
+    "last_operation": "2026-07-21",
+    "operations": 1,
+    "net": 2650650.0,
+    "profit": 208816.0
+  },
+  {
+    "client_key": "MEDICAID",
+    "channel": "HYF",
+    "last_operation": "2026-12-17",
+    "operations": 4,
+    "net": 11503518.0,
+    "profit": 974316.0
+  },
+  {
+    "client_key": "MEDICAL CROSS",
+    "channel": "Espora",
+    "last_operation": "2026-12-16",
+    "operations": 5,
+    "net": 39858108.0,
+    "profit": 3348562.0
+  },
+  {
+    "client_key": "MEDICAL CROSS",
+    "channel": "Faro 18",
+    "last_operation": "2026-07-23",
+    "operations": 1,
+    "net": 6320360.0,
+    "profit": 499750.0
+  },
+  {
+    "client_key": "MEDICAL CROSS",
+    "channel": "HYF",
+    "last_operation": "2026-12-17",
+    "operations": 6,
+    "net": 52384861.0,
+    "profit": 4359477.0
+  },
+  {
+    "client_key": "MEDIPREMIUM",
+    "channel": "Espora",
+    "last_operation": "2026-12-16",
+    "operations": 5,
+    "net": 98688354.0,
+    "profit": 8301277.0
+  },
+  {
+    "client_key": "MEDIPREMIUM",
+    "channel": "Faro 18",
+    "last_operation": "2026-07-23",
+    "operations": 1,
+    "net": 8790400.0,
+    "profit": 695575.0
+  },
+  {
+    "client_key": "MEDIPREMIUM",
+    "channel": "HYF",
+    "last_operation": "2026-12-17",
+    "operations": 6,
+    "net": 128871021.0,
+    "profit": 10763019.0
+  },
+  {
+    "client_key": "MEDPHARMA",
+    "channel": "Espora",
+    "last_operation": "2026-10-16",
+    "operations": 3,
+    "net": 110909226.0,
+    "profit": 8740590.0
+  },
+  {
+    "client_key": "MEDPHARMA",
+    "channel": "HYF",
+    "last_operation": "2026-10-16",
+    "operations": 2,
+    "net": 68087194.0,
+    "profit": 5083234.0
+  },
+  {
+    "client_key": "MELEJ",
+    "channel": "Bekir",
+    "last_operation": "2026-08-31",
+    "operations": 1,
+    "net": 35003767.0,
+    "profit": 1225132.0
+  },
+  {
+    "client_key": "MIA PRODUCCIONES",
+    "channel": "HYF",
+    "last_operation": "2026-07-23",
+    "operations": 1,
+    "net": 16013862.0,
+    "profit": 1270695.0
+  },
+  {
+    "client_key": "MINETECH",
+    "channel": "Espora",
+    "last_operation": "2026-12-31",
+    "operations": 4,
+    "net": 32253341.0,
+    "profit": 3039240.0
+  },
+  {
+    "client_key": "MINETECH",
+    "channel": "Faro 18",
+    "last_operation": "2027-01-05",
+    "operations": 1,
+    "net": 9011880.0,
+    "profit": 848313.0
+  },
+  {
+    "client_key": "MINETECH",
+    "channel": "HYF",
+    "last_operation": "2026-12-29",
+    "operations": 3,
+    "net": 17488920.0,
+    "profit": 1651409.0
+  },
+  {
+    "client_key": "MUTUAL ASOCIACION DE CONDUCTORES",
+    "channel": "REAL COLOR SRL",
+    "last_operation": "2026-12-14",
+    "operations": 1,
+    "net": 59504132.0,
+    "profit": 2903498.0
+  },
+  {
+    "client_key": "NASSIMOFF",
+    "channel": "Faro 18",
+    "last_operation": "2026-08-18",
+    "operations": 1,
+    "net": 6655303.0,
+    "profit": 272372.0
+  },
+  {
+    "client_key": "NEA ELEC",
+    "channel": "Faro 18",
+    "last_operation": "2026-10-21",
+    "operations": 1,
+    "net": 8345059.0,
+    "profit": 638997.0
+  },
+  {
+    "client_key": "NEOIMAGENES",
+    "channel": "Espora",
+    "last_operation": "2026-07-06",
+    "operations": 1,
+    "net": 11407890.0,
+    "profit": 908150.0
+  },
+  {
+    "client_key": "NEW GATE",
+    "channel": "Espora",
+    "last_operation": "2026-08-14",
+    "operations": 1,
+    "net": 11035812.0,
+    "profit": 529719.0
+  },
+  {
+    "client_key": "NEW GATE",
+    "channel": "Faro 18",
+    "last_operation": "2026-11-19",
+    "operations": 2,
+    "net": 16151313.0,
+    "profit": 775263.0
+  },
+  {
+    "client_key": "NOVOMEDICAL",
+    "channel": "HYF",
+    "last_operation": "2026-10-06",
+    "operations": 1,
+    "net": 15489730.0,
+    "profit": 743507.0
+  },
+  {
+    "client_key": "NUEVAS CHARCAS",
+    "channel": "Espora",
+    "last_operation": "2026-11-16",
+    "operations": 1,
+    "net": 3004880.0,
+    "profit": 193875.0
+  },
+  {
+    "client_key": "OBRA SOCIAL",
+    "channel": "Farmacia Jujuy",
+    "last_operation": "2026-07-27",
+    "operations": 1,
+    "net": 75377851.0,
+    "profit": 2638225.0
+  },
+  {
+    "client_key": "OVNIPLAST",
+    "channel": "Espora",
+    "last_operation": "2026-12-18",
+    "operations": 15,
+    "net": 1014602764.0,
+    "profit": 60090672.0
+  },
+  {
+    "client_key": "OVNIPLAST",
+    "channel": "HYF",
+    "last_operation": "2026-12-22",
+    "operations": 8,
+    "net": 346398880.0,
+    "profit": 20513957.0
+  },
+  {
+    "client_key": "PILAR",
+    "channel": "Espora",
+    "last_operation": "2026-12-14",
+    "operations": 2,
+    "net": 119102799.0,
+    "profit": 6831519.0
+  },
+  {
+    "client_key": "PIRCA SERVICIOS",
+    "channel": "Espora",
+    "last_operation": "2026-11-17",
+    "operations": 1,
+    "net": 2006890.0,
+    "profit": 149553.0
+  },
+  {
+    "client_key": "PIRCA SERVICIOS",
+    "channel": "HYF",
+    "last_operation": "2026-11-17",
+    "operations": 1,
+    "net": 3002440.0,
+    "profit": 223742.0
+  },
+  {
+    "client_key": "PROMORED ARGENTINA",
+    "channel": "Espora",
+    "last_operation": "2026-09-28",
+    "operations": 2,
+    "net": 42816904.0,
+    "profit": 1969578.0
+  },
+  {
+    "client_key": "PROMORED ARGENTINA",
+    "channel": "Faro 18",
+    "last_operation": "2026-09-28",
+    "operations": 2,
+    "net": 21334014.0,
+    "profit": 981365.0
+  },
+  {
+    "client_key": "PROTECCION INTELIGENTE",
+    "channel": "Espora",
+    "last_operation": "2026-12-21",
+    "operations": 7,
+    "net": 826320398.0,
+    "profit": 53697834.0
+  },
+  {
+    "client_key": "PROTECCION INTELIGENTE",
+    "channel": "Faro 18",
+    "last_operation": "2027-01-07",
+    "operations": 5,
+    "net": 400760062.0,
+    "profit": 26042234.0
+  },
+  {
+    "client_key": "PROTECCION INTELIGENTE",
+    "channel": "HYF",
+    "last_operation": "2026-12-17",
+    "operations": 5,
+    "net": 489707338.0,
+    "profit": 31813504.0
+  },
+  {
+    "client_key": "RED EMPRENDIMIENTOS DIGITALES",
+    "channel": "Espora",
+    "last_operation": "2026-08-31",
+    "operations": 1,
+    "net": 3002350.0,
+    "profit": 203973.0
+  },
+  {
+    "client_key": "RED PRESTACIONAL",
+    "channel": "Espora",
+    "last_operation": "2026-08-25",
+    "operations": 1,
+    "net": 1400902.0,
+    "profit": 107142.0
+  },
+  {
+    "client_key": "RED PRESTACIONAL",
+    "channel": "Faro 18",
+    "last_operation": "2026-07-21",
+    "operations": 1,
+    "net": 1750600.0,
+    "profit": 137460.0
+  },
+  {
+    "client_key": "RED PRESTACIONAL",
+    "channel": "HYF",
+    "last_operation": "2026-08-28",
+    "operations": 2,
+    "net": 7872709.0,
+    "profit": 618130.0
+  },
+  {
+    "client_key": "ROCA NIKKEI",
+    "channel": "Espora",
+    "last_operation": "2026-09-30",
+    "operations": 2,
+    "net": 25947445.0,
+    "profit": 1206297.0
+  },
+  {
+    "client_key": "ROCA NIKKEI",
+    "channel": "HYF",
+    "last_operation": "2026-09-25",
+    "operations": 1,
+    "net": 18183440.0,
+    "profit": 845347.0
+  },
+  {
+    "client_key": "ROSATO DOMINGO",
+    "channel": "Espora",
+    "last_operation": "2026-07-17",
+    "operations": 1,
+    "net": 50794390.0,
+    "profit": 3041568.0
+  },
+  {
+    "client_key": "ROSATO ROQUE FABIAN",
+    "channel": "Espora",
+    "last_operation": "2026-07-17",
+    "operations": 1,
+    "net": 22139550.0,
+    "profit": 1325716.0
+  },
+  {
+    "client_key": "RSC",
+    "channel": "Espora",
+    "last_operation": "2026-09-28",
+    "operations": 1,
+    "net": 19006031.0,
+    "profit": 1086058.0
+  },
+  {
+    "client_key": "SAENZ VALIENTE ASOCIADOS",
+    "channel": "Espora",
+    "last_operation": "2026-12-23",
+    "operations": 5,
+    "net": 187680615.0,
+    "profit": 15130084.0
+  },
+  {
+    "client_key": "SAENZ VALIENTE ASOCIADOS",
+    "channel": "Faro 18",
+    "last_operation": "2026-12-23",
+    "operations": 4,
+    "net": 49948510.0,
+    "profit": 3885020.0
+  },
+  {
+    "client_key": "SAENZ VALIENTE ASOCIADOS",
+    "channel": "HYF",
+    "last_operation": "2026-12-18",
+    "operations": 5,
+    "net": 165610880.0,
+    "profit": 11900373.0
+  },
+  {
+    "client_key": "SIGMA LINE",
+    "channel": "Espora",
+    "last_operation": "2026-11-16",
+    "operations": 2,
+    "net": 26111980.0,
+    "profit": 933343.0
+  },
+  {
+    "client_key": "SIND SERENOS",
+    "channel": "Espora",
+    "last_operation": "2026-09-08",
+    "operations": 3,
+    "net": 18008348.0,
+    "profit": 1496493.0
+  },
+  {
+    "client_key": "SLC",
+    "channel": "Faro 18",
+    "last_operation": "2026-12-24",
+    "operations": 1,
+    "net": 5005890.0,
+    "profit": 325383.0
+  },
+  {
+    "client_key": "SOLMARA",
+    "channel": "HYF",
+    "last_operation": "2026-12-21",
+    "operations": 1,
+    "net": 75816757.0,
+    "profit": 4542637.0
+  },
+  {
+    "client_key": "SPORTLIFE",
+    "channel": "Espora",
+    "last_operation": "2026-08-11",
+    "operations": 1,
+    "net": 10232390.0,
+    "profit": 716267.0
+  },
+  {
+    "client_key": "STAR MEDICAL",
+    "channel": "HYF",
+    "last_operation": "2026-10-14",
+    "operations": 3,
+    "net": 42562183.0,
+    "profit": 3146288.0
+  },
+  {
+    "client_key": "SUSHINOR",
+    "channel": "Espora",
+    "last_operation": "2026-11-03",
+    "operations": 2,
+    "net": 17866386.0,
+    "profit": 830608.0
+  },
+  {
+    "client_key": "SYSPOINT",
+    "channel": "Espora",
+    "last_operation": "2026-12-18",
+    "operations": 1,
+    "net": 5008470.0,
+    "profit": 346113.0
+  },
+  {
+    "client_key": "TECNOLI",
+    "channel": "El Barby",
+    "last_operation": "2026-07-15",
+    "operations": 1,
+    "net": 4020661.0,
+    "profit": 140723.0
+  },
+  {
+    "client_key": "TRANS BOX",
+    "channel": "HYF",
+    "last_operation": "2026-11-19",
+    "operations": 1,
+    "net": 64178100.0,
+    "profit": 3185855.0
+  },
+  {
+    "client_key": "TRANSPORTE TRACCION",
+    "channel": "HYF",
+    "last_operation": "2026-11-11",
+    "operations": 3,
+    "net": 31250251.0,
+    "profit": 2180350.0
+  },
+  {
+    "client_key": "TRICO",
+    "channel": "Espora",
+    "last_operation": "2026-11-11",
+    "operations": 2,
+    "net": 40019389.0,
+    "profit": 2796073.0
+  },
+  {
+    "client_key": "VEGA Y CAMJI",
+    "channel": "Espora",
+    "last_operation": "2027-01-05",
+    "operations": 9,
+    "net": 317224720.0,
+    "profit": 22000365.0
+  },
+  {
+    "client_key": "VEGA Y CAMJI",
+    "channel": "HYF",
+    "last_operation": "2026-11-13",
+    "operations": 5,
+    "net": 160284920.0,
+    "profit": 11107548.0
+  },
+  {
+    "client_key": "WIRKSAM",
+    "channel": "Espora",
+    "last_operation": "2026-07-01",
+    "operations": 1,
+    "net": 20703695.0,
+    "profit": 248444.0
+  },
+  {
+    "client_key": "WOLFPACK",
+    "channel": "Espora",
+    "last_operation": "2026-09-30",
+    "operations": 9,
+    "net": 646178329.0,
+    "profit": 7754139.0
+  },
+  {
+    "client_key": "WOLFPACK",
+    "channel": "HYF",
+    "last_operation": "2026-10-01",
+    "operations": 2,
+    "net": 85736908.0,
+    "profit": 2966879.0
+  },
+  {
+    "client_key": "WOLFPACK",
+    "channel": "HYF-ESPORA",
+    "last_operation": "2026-10-06",
+    "operations": 1,
+    "net": 450014134.0,
+    "profit": 21502445.0
+  },
+  {
+    "client_key": "ZELENAY BRUNO",
+    "channel": "Espora",
+    "last_operation": "2026-10-26",
+    "operations": 2,
+    "net": 38026010.0,
+    "profit": 2091430.0
+  },
+  {
+    "client_key": "ZELENAY BRUNO",
+    "channel": "Faro 18",
+    "last_operation": "2026-10-27",
+    "operations": 1,
+    "net": 23018480.0,
+    "profit": 1296016.0
+  }
+]

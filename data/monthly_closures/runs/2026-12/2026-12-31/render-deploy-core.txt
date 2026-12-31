@@ -1,0 +1,619 @@
+- banner:
+  - link "Render":
+    - /url: /
+    - img "Render"
+  - button "M My Workspace":
+    - generic: M
+    - generic "My Workspace"
+  - navigation "Breadcrumbs":
+    - list:
+      - link "Projects":
+        - /url: /
+        - generic: Projects
+      - link "My project":
+        - /url: /project/prj-d9pub3lbedkc73anmhd0
+        - generic: My project
+      - button "Switch Project":
+      - link "Production":
+        - /url: /project/prj-d9pub3lbedkc73anmhd0/environment/evm-d9pub3lbedkc73anmhdg
+        - generic: Production
+      - button "Switch Environment":
+      - link "octopus clientes":
+        - /url: /web/srv-d9pub3lbedkc73anmhog
+        - generic: octopus clientes
+      - button "Switch Service":
+      - link "Deploys":
+        - /url: /web/srv-d9pub3lbedkc73anmhog/deploys
+        - generic: Deploys
+      - button "Switch page":
+      - generic: dep-dcre1ajrjlhs73fauftg
+      - button "Switch Deploy":
+  - button "Search Ctrl + K":
+    - text: Search
+    - generic: Ctrl
+    - generic: +
+    - generic: K
+    - generic: K
+  - button "New":
+    - generic: New
+  - button "Upgrade":
+    - generic: Upgrade
+  - button "Help":
+    - img "Help"
+  - button "Account menu":
+    - generic: e
+- navigation:
+  - separator "Resize sidebar"
+  - link "Environment":
+    - /url: /project/prj-d9pub3lbedkc73anmhd0/environment/evm-d9pub3lbedkc73anmhdg
+    - generic: Environment
+  - generic: octopus clientes
+  - list:
+    - link "Deploys":
+      - /url: /web/srv-d9pub3lbedkc73anmhog/deploys
+      - generic: Deploys
+    - link "Settings":
+      - /url: /web/srv-d9pub3lbedkc73anmhog/settings
+      - generic: Settings
+  - generic: Monitor
+  - list "Monitor":
+    - link "Events":
+      - /url: /web/srv-d9pub3lbedkc73anmhog/events
+      - generic: Events
+    - link "Logs":
+      - /url: /web/srv-d9pub3lbedkc73anmhog/logs
+      - generic: Logs
+    - link "Metrics":
+      - /url: /web/srv-d9pub3lbedkc73anmhog/metrics
+      - generic: Metrics
+  - generic: Manage
+  - list "Manage":
+    - link "Compute":
+      - /url: /web/srv-d9pub3lbedkc73anmhog/compute
+      - generic: Compute
+    - link "Environment":
+      - /url: /web/srv-d9pub3lbedkc73anmhog/env
+      - generic: Environment
+    - link "Shell":
+      - /url: /web/srv-d9pub3lbedkc73anmhog/shell
+      - generic: Shell
+    - link "Previews":
+      - /url: /web/srv-d9pub3lbedkc73anmhog/previews
+      - generic: Previews
+    - link "Disk":
+      - /url: /web/srv-d9pub3lbedkc73anmhog/disks
+      - generic: Disk
+    - link "One-Off Jobs":
+      - /url: /web/srv-d9pub3lbedkc73anmhog/jobs
+      - generic: One-Off Jobs
+  - region "Promotions":
+    - generic: 1 / 2
+    - group "Choose a promo":
+      - 'button "Show promo 1: Workflows are now GA"'
+      - 'button "Show promo 2: Introducing Sandboxes"'
+    - button "Previous promo" [disabled]:
+    - button "Next promo":
+    - button "Dismiss promo":
+    - article "Workflows are now GA":
+      - heading "Workflows are now GA" [level=3]
+      - paragraph: Durable orchestration for agents and background jobs.
+      - button "Try Workflows":
+        - text: Try Workflows
+  - list "Footer navigation":
+    - link "Agent Plugins":
+      - /url: https://render.com/agents
+      - generic: Agent Plugins
+    - link "Changelog":
+      - /url: https://render.com/changelog
+      - generic: Changelog
+  - link "Status":
+    - /url: https://status.render.com
+    - generic: Status
+  - button "Collapse":
+    - generic: Collapse
+- main:
+  - alert:
+    - generic: Your free instance will spin down with inactivity, which can delay requests by 50 seconds or more.
+    - link "Upgrade now":
+      - /url: /web/srv-d9pub3lbedkc73anmhog/plan
+  - 'heading "Audita cierre diciembre: completa trazabilidad documental sin cambiar importes" [level=1]'
+  - term: Status
+  - definition: Deploy succeeded|Live
+  - term: Duration
+  - definition:
+    - time: 28,6s
+  - term: Deployed
+  - definition:
+    - paragraph:
+      - generic: Dec 31, 2026
+      - generic: at
+      - generic: 8:09:30 PM
+      - generic: GMT-3
+  - term: Trigger
+  - definition: Auto-Deploy
+  - term: Source
+  - definition:
+    - link "15ad34f":
+      - /url: https://github.com/echtluciano-ship-it/octopus/commit/15ad34ff85765024aac12a8a10779f1f0c690759
+  - list
+  - button "All logs":
+    - generic: All logs
+  - generic: Search
+  - searchbox "Search"
+  - button "Live tail":
+    - generic: Live tail
+  - button "Maximize":
+    - img "Maximize"
+  - button "Options":
+    - img "Options"
+  - button "Return to Bottom":
+  - listbox:
+    - generic: Dec 31
+    - option "info 08:09:34 PM ==> Checking out commit 15ad34ff85765024aac12a8a10779f1f0c690759 in branch main":
+      - img "info"
+      - time: 08:09:34 PM
+      - generic: ==> Checking out commit 15ad34ff85765024aac12a8a10779f1f0c690759 in branch main
+    - 'option "info 08:09:35 PM #1 [internal] load build definition from Dockerfile"':
+      - img "info"
+      - time: 08:09:35 PM
+      - generic: "#1 [internal] load build definition from Dockerfile"
+    - 'option "info 08:09:35 PM #1 transferring dockerfile: 313B done"':
+      - img "info"
+      - time: 08:09:35 PM
+      - generic: "#1 transferring dockerfile: 313B done"
+    - 'option "info 08:09:35 PM #1 DONE 0.0s"':
+      - img "info"
+      - time: 08:09:35 PM
+      - generic: "#1 DONE 0.0s"
+    - option "info 08:09:35 PM":
+      - img "info"
+      - time: 08:09:35 PM
+    - 'option "info 08:09:35 PM #2 [internal] load metadata for docker.io/library/python:3.12-slim"':
+      - img "info"
+      - time: 08:09:35 PM
+      - generic: "#2 [internal] load metadata for docker.io/library/python:3.12-slim"
+    - 'option "info 08:09:35 PM #2 ..."':
+      - img "info"
+      - time: 08:09:35 PM
+      - generic: "#2 ..."
+    - option "info 08:09:35 PM":
+      - img "info"
+      - time: 08:09:35 PM
+    - 'option "info 08:09:35 PM #3 [auth] library/python:pull render-prod/docker-mirror-repository/library/python:pull token for us-west1-docker.pkg.dev"':
+      - img "info"
+      - time: 08:09:35 PM
+      - generic: "#3 [auth] library/python:pull render-prod/docker-mirror-repository/library/python:pull token for us-west1-docker.pkg.dev"
+    - 'option "info 08:09:35 PM #3 DONE 0.0s"':
+      - img "info"
+      - time: 08:09:35 PM
+      - generic: "#3 DONE 0.0s"
+    - option "info 08:09:35 PM":
+      - img "info"
+      - time: 08:09:35 PM
+    - 'option "info 08:09:35 PM #2 [internal] load metadata for docker.io/library/python:3.12-slim"':
+      - img "info"
+      - time: 08:09:35 PM
+      - generic: "#2 [internal] load metadata for docker.io/library/python:3.12-slim"
+    - 'option "info 08:09:35 PM #2 DONE 0.5s"':
+      - img "info"
+      - time: 08:09:35 PM
+      - generic: "#2 DONE 0.5s"
+    - option "info 08:09:36 PM":
+      - img "info"
+      - time: 08:09:36 PM
+    - 'option "info 08:09:36 PM #4 [internal] load .dockerignore"':
+      - img "info"
+      - time: 08:09:36 PM
+      - generic: "#4 [internal] load .dockerignore"
+    - 'option "info 08:09:36 PM #4 transferring context: 106B done"':
+      - img "info"
+      - time: 08:09:36 PM
+      - generic: "#4 transferring context: 106B done"
+    - 'option "info 08:09:36 PM #4 DONE 0.0s"':
+      - img "info"
+      - time: 08:09:36 PM
+      - generic: "#4 DONE 0.0s"
+    - option "info 08:09:36 PM":
+      - img "info"
+      - time: 08:09:36 PM
+    - 'option "info 08:09:36 PM #5 [internal] load build context"':
+      - img "info"
+      - time: 08:09:36 PM
+      - generic: "#5 [internal] load build context"
+    - 'option "info 08:09:36 PM #5 DONE 0.0s"':
+      - img "info"
+      - time: 08:09:36 PM
+      - generic: "#5 DONE 0.0s"
+    - option "info 08:09:36 PM":
+      - img "info"
+      - time: 08:09:36 PM
+    - 'option "info 08:09:36 PM #6 [1/6] FROM docker.io/library/python:3.12-slim@sha256:df5f432ededef71dda688441d1e57f631b2427541ac6cce5cf65da41745d3f76"':
+      - img "info"
+      - time: 08:09:36 PM
+      - generic: "#6 [1/6] FROM docker.io/library/python:3.12-slim@sha256:df5f432ededef71dda688441d1e57f631b2427541ac6cce5cf65da41745d3f76"
+    - 'option "info 08:09:36 PM #6 resolve docker.io/library/python:3.12-slim@sha256:df5f432ededef71dda688441d1e57f631b2427541ac6cce5cf65da41745d3f76 done"':
+      - img "info"
+      - time: 08:09:36 PM
+      - generic: "#6 resolve docker.io/library/python:3.12-slim@sha256:df5f432ededef71dda688441d1e57f631b2427541ac6cce5cf65da41745d3f76 done"
+    - 'option "info 08:09:36 PM #6 DONE 0.0s"':
+      - img "info"
+      - time: 08:09:36 PM
+      - generic: "#6 DONE 0.0s"
+    - option "info 08:09:36 PM":
+      - img "info"
+      - time: 08:09:36 PM
+    - 'option "info 08:09:36 PM #7 importing cache manifest"':
+      - img "info"
+      - time: 08:09:36 PM
+      - generic: "#7 importing cache manifest"
+    - 'option "info 08:09:36 PM #7 inferred cache manifest type: application/vnd.oci.image.manifest.v1+json done"':
+      - img "info"
+      - time: 08:09:36 PM
+      - generic: "#7 inferred cache manifest type: application/vnd.oci.image.manifest.v1+json done"
+    - 'option "info 08:09:36 PM #7 DONE 0.1s"':
+      - img "info"
+      - time: 08:09:36 PM
+      - generic: "#7 DONE 0.1s"
+    - option "info 08:09:36 PM":
+      - img "info"
+      - time: 08:09:36 PM
+    - 'option "info 08:09:36 PM #6 [1/6] FROM docker.io/library/python:3.12-slim@sha256:df5f432ededef71dda688441d1e57f631b2427541ac6cce5cf65da41745d3f76"':
+      - img "info"
+      - time: 08:09:36 PM
+      - generic: "#6 [1/6] FROM docker.io/library/python:3.12-slim@sha256:df5f432ededef71dda688441d1e57f631b2427541ac6cce5cf65da41745d3f76"
+    - 'option "info 08:09:36 PM #6 DONE 0.0s"':
+      - img "info"
+      - time: 08:09:36 PM
+      - generic: "#6 DONE 0.0s"
+    - option "info 08:09:36 PM":
+      - img "info"
+      - time: 08:09:36 PM
+    - 'option "info 08:09:36 PM #5 [internal] load build context"':
+      - img "info"
+      - time: 08:09:36 PM
+      - generic: "#5 [internal] load build context"
+    - 'option "info 08:09:36 PM #5 transferring context: 8.13MB 0.0s done"':
+      - img "info"
+      - time: 08:09:36 PM
+      - generic: "#5 transferring context: 8.13MB 0.0s done"
+    - 'option "info 08:09:36 PM #5 DONE 0.0s"':
+      - img "info"
+      - time: 08:09:36 PM
+      - generic: "#5 DONE 0.0s"
+    - option "info 08:09:36 PM":
+      - img "info"
+      - time: 08:09:36 PM
+    - 'option "info 08:09:36 PM #8 [2/6] WORKDIR /app"':
+      - img "info"
+      - time: 08:09:36 PM
+      - generic: "#8 [2/6] WORKDIR /app"
+    - 'option "info 08:09:36 PM #8 CACHED"':
+      - img "info"
+      - time: 08:09:36 PM
+      - generic: "#8 CACHED"
+    - option "info 08:09:36 PM":
+      - img "info"
+      - time: 08:09:36 PM
+    - 'option "info 08:09:36 PM #9 [3/6] COPY requirements.txt ."':
+      - img "info"
+      - time: 08:09:36 PM
+      - generic: "#9 [3/6] COPY requirements.txt ."
+    - 'option "info 08:09:36 PM #9 CACHED"':
+      - img "info"
+      - time: 08:09:36 PM
+      - generic: "#9 CACHED"
+    - option "info 08:09:36 PM":
+      - img "info"
+      - time: 08:09:36 PM
+    - 'option "info 08:09:36 PM #10 [4/6] RUN pip install --no-cache-dir -r requirements.txt"':
+      - img "info"
+      - time: 08:09:36 PM
+      - generic: "#10 [4/6] RUN pip install --no-cache-dir -r requirements.txt"
+    - 'option "info 08:09:36 PM #10 CACHED"':
+      - img "info"
+      - time: 08:09:36 PM
+      - generic: "#10 CACHED"
+    - option "info 08:09:36 PM":
+      - img "info"
+      - time: 08:09:36 PM
+    - 'option "info 08:09:36 PM #11 [5/6] COPY . ."':
+      - img "info"
+      - time: 08:09:36 PM
+      - generic: "#11 [5/6] COPY . ."
+    - 'option "info 08:09:36 PM #11 DONE 0.0s"':
+      - img "info"
+      - time: 08:09:36 PM
+      - generic: "#11 DONE 0.0s"
+    - option "info 08:09:36 PM":
+      - img "info"
+      - time: 08:09:36 PM
+    - 'option "info 08:09:36 PM #12 [6/6] RUN python scripts/verify_sync.py"':
+      - img "info"
+      - time: 08:09:36 PM
+      - generic: "#12 [6/6] RUN python scripts/verify_sync.py"
+    - 'option "warning 08:09:37 PM #12 1.081 2026-12-31 23:09:37.234 WARNING streamlit.runtime.caching.cache_data_api: No runtime found, using MemoryCacheStorageManager"':
+      - img "warning"
+      - time: 08:09:37 PM
+      - generic: "#12 1.081 2026-12-31 23:09:37.234 WARNING streamlit.runtime.caching.cache_data_api: No runtime found, using MemoryCacheStorageManager"
+    - option "info 08:09:46 PM ==> Deploying...":
+      - img "info"
+      - time: 08:09:46 PM
+      - generic: ==> Deploying...
+    - option "info 08:09:46 PM ==> Setting WEB_CONCURRENCY=1 by default, based on available CPUs in the instance":
+      - img "info"
+      - time: 08:09:46 PM
+      - generic: ==> Setting WEB_CONCURRENCY=1 by default, based on available CPUs in the instance
+    - 'option "info 08:09:44 PM #12 8.198 Live billing source verified: 1c6f900903a1ac1e43014d4c6009a60e780affae8402da5fcc238f7f6c495fa0"':
+      - img "info"
+      - time: 08:09:44 PM
+      - generic: "#12 8.198 Live billing source verified: 1c6f900903a1ac1e43014d4c6009a60e780affae8402da5fcc238f7f6c495fa0"
+    - 'option "info 08:09:44 PM #12 8.198 Billing load date reconciled: {''load_date'': ''2026-12-31'', ''rows'': 0, ''net_amount'': 0}"':
+      - img "info"
+      - time: 08:09:44 PM
+      - generic: "#12 8.198 Billing load date reconciled: {'load_date': '2026-12-31', 'rows': 0, 'net_amount': 0}"
+    - 'option "info 08:09:44 PM #12 8.198 Reconciled 24 months; 118 published clients"':
+      - img "info"
+      - time: 08:09:44 PM
+      - generic: "#12 8.198 Reconciled 24 months; 118 published clients"
+    - 'option "info 08:09:44 PM #12 8.198 2026-07 {''billing_total'': 2964935744.31, ''billing_records'': 224, ''validated_net'': 3525447514.0, ''profit'': 186728278.0, ''profitability'': 0.052965836892615276, ''valid_operations'': 78}"':
+      - img "info"
+      - time: 08:09:44 PM
+      - generic: "#12 8.198 2026-07 {'billing_total': 2964935744.31, 'billing_records': 224, 'validated_net': 3525447514.0, 'profit': 186728278.0, 'profitability': 0.052965836892615276, 'valid_operations': 78}"
+    - 'option "info 08:09:44 PM #12 8.198 2026-08 {''billing_total'': 4316074799.38, ''billing_records'': 320, ''validated_net'': 2884560624.0, ''profit'': 176155011.0, ''profitability'': 0.06106822977973231, ''valid_operations'': 80}"':
+      - img "info"
+      - time: 08:09:44 PM
+      - generic: "#12 8.198 2026-08 {'billing_total': 4316074799.38, 'billing_records': 320, 'validated_net': 2884560624.0, 'profit': 176155011.0, 'profitability': 0.06106822977973231, 'valid_operations': 80}"
+    - 'option "info 08:09:44 PM #12 8.198 2026-09 {''billing_total'': 4431843521.81, ''billing_records'': 303, ''validated_net'': 2612921039.0, ''profit'': 149260142.0, ''profitability'': 0.0571238624406055, ''valid_operations'': 77}"':
+      - img "info"
+      - time: 08:09:44 PM
+      - generic: "#12 8.198 2026-09 {'billing_total': 4431843521.81, 'billing_records': 303, 'validated_net': 2612921039.0, 'profit': 149260142.0, 'profitability': 0.0571238624406055, 'valid_operations': 77}"
+    - 'option "info 08:09:44 PM #12 8.198 2026-10 {''billing_total'': 5728471132.87, ''billing_records'': 381, ''validated_net'': 3945210020.0, ''profit'': 242041386.0, ''profitability'': 0.06135069737047864, ''valid_operations'': 87}"':
+      - img "info"
+      - time: 08:09:44 PM
+      - generic: "#12 8.198 2026-10 {'billing_total': 5728471132.87, 'billing_records': 381, 'validated_net': 3945210020.0, 'profit': 242041386.0, 'profitability': 0.06135069737047864, 'valid_operations': 87}"
+    - 'option "info 08:09:44 PM #12 8.198 2026-11 {''billing_total'': 4127587066.66, ''billing_records'': 260, ''validated_net'': 2628160820.0, ''profit'': 164763734.0, ''profitability'': 0.06269164837485097, ''valid_operations'': 83}"':
+      - img "info"
+      - time: 08:09:44 PM
+      - generic: "#12 8.198 2026-11 {'billing_total': 4127587066.66, 'billing_records': 260, 'validated_net': 2628160820.0, 'profit': 164763734.0, 'profitability': 0.06269164837485097, 'valid_operations': 83}"
+    - 'option "info 08:09:44 PM #12 8.198 2026-12 {''billing_total'': 3389271997.21, ''billing_records'': 213, ''validated_net'': 4139308068.0, ''profit'': 244550806.0, ''profitability'': 0.05908011725209915, ''valid_operations'': 89}"':
+      - img "info"
+      - time: 08:09:44 PM
+      - generic: "#12 8.198 2026-12 {'billing_total': 3389271997.21, 'billing_records': 213, 'validated_net': 4139308068.0, 'profit': 244550806.0, 'profitability': 0.05908011725209915, 'valid_operations': 89}"
+    - 'option "info 08:09:44 PM #12 DONE 8.3s"':
+      - img "info"
+      - time: 08:09:44 PM
+      - generic: "#12 DONE 8.3s"
+    - option "info 08:09:44 PM":
+      - img "info"
+      - time: 08:09:44 PM
+    - 'option "info 08:09:44 PM #13 exporting cache to registry"':
+      - img "info"
+      - time: 08:09:44 PM
+      - generic: "#13 exporting cache to registry"
+    - 'option "info 08:09:44 PM #13 sending cache export"':
+      - img "info"
+      - time: 08:09:44 PM
+      - generic: "#13 sending cache export"
+    - 'option "info 08:09:45 PM #13 ..."':
+      - img "info"
+      - time: 08:09:45 PM
+      - generic: "#13 ..."
+    - option "info 08:09:45 PM":
+      - img "info"
+      - time: 08:09:45 PM
+    - 'option "info 08:09:45 PM #14 exporting to image"':
+      - img "info"
+      - time: 08:09:45 PM
+      - generic: "#14 exporting to image"
+    - 'option "info 08:09:45 PM #14 exporting layers 0.0s done"':
+      - img "info"
+      - time: 08:09:45 PM
+      - generic: "#14 exporting layers 0.0s done"
+    - 'option "info 08:09:45 PM #14 pushing layers 0.6s done"':
+      - img "info"
+      - time: 08:09:45 PM
+      - generic: "#14 pushing layers 0.6s done"
+    - 'option "info 08:09:45 PM #14 DONE 0.8s"':
+      - img "info"
+      - time: 08:09:45 PM
+      - generic: "#14 DONE 0.8s"
+    - option "info 08:09:45 PM":
+      - img "info"
+      - time: 08:09:45 PM
+    - 'option "info 08:09:45 PM #13 exporting cache to registry"':
+      - img "info"
+      - time: 08:09:45 PM
+      - generic: "#13 exporting cache to registry"
+    - 'option "info 08:09:45 PM #13 sending cache export 1.3s done"':
+      - img "info"
+      - time: 08:09:45 PM
+      - generic: "#13 sending cache export 1.3s done"
+    - 'option "info 08:09:45 PM #13 DONE 1.3s"':
+      - img "info"
+      - time: 08:09:45 PM
+      - generic: "#13 DONE 1.3s"
+    - option "info 08:09:56 PM [ctr9p]":
+      - img "info"
+      - time: 08:09:56 PM
+      - generic: "[ctr9p]"
+    - option "info 08:09:56 PM [ctr9p] Collecting usage statistics. To deactivate, set browser.gatherUsageStats to false.":
+      - img "info"
+      - time: 08:09:56 PM
+      - generic: "[ctr9p]"
+      - generic: Collecting usage statistics. To deactivate, set browser.gatherUsageStats to false.
+    - option "info 08:09:56 PM [ctr9p]":
+      - img "info"
+      - time: 08:09:56 PM
+      - generic: "[ctr9p]"
+    - option "info 08:09:59 PM ==> Your service is live 🎉":
+      - img "info"
+      - time: 08:09:59 PM
+      - generic: ==> Your service is live 🎉
+    - option "info 08:09:59 PM ==>":
+      - img "info"
+      - time: 08:09:59 PM
+      - generic: ==>
+    - option "info 08:09:59 PM ==> ///////////////////////////////////////////////////////////":
+      - img "info"
+      - time: 08:09:59 PM
+      - generic: ==> ///////////////////////////////////////////////////////////
+    - option "info 08:09:59 PM ==>":
+      - img "info"
+      - time: 08:09:59 PM
+      - generic: ==>
+    - option "info 08:09:59 PM ==> Available at your primary URL https://octopus-clientes.onrender.com":
+      - img "info"
+      - time: 08:09:59 PM
+      - text: ==>
+      - text: Available at your primary URL
+      - link "https://octopus-clientes.onrender.com":
+        - /url: https://octopus-clientes.onrender.com
+    - option "info 08:09:59 PM ==>":
+      - img "info"
+      - time: 08:09:59 PM
+      - generic: ==>
+    - option "info 08:09:59 PM ==> ///////////////////////////////////////////////////////////":
+      - img "info"
+      - time: 08:09:59 PM
+      - generic: ==> ///////////////////////////////////////////////////////////
+    - option "info 08:09:57 PM [ctr9p] 2026-12-31 23:09:57.912 Uvicorn server started on 0.0.0.0:10000":
+      - img "info"
+      - time: 08:09:57 PM
+      - generic: "[ctr9p]"
+      - generic: 2026-12-31 23:09:57.912 Uvicorn server started on 0.0.0.0:10000
+    - option "info 08:09:58 PM [ctr9p]":
+      - img "info"
+      - time: 08:09:58 PM
+      - generic: "[ctr9p]"
+    - option "info 08:09:58 PM [ctr9p] You can now view your Streamlit app in your browser.":
+      - img "info"
+      - time: 08:09:58 PM
+      - generic: "[ctr9p]"
+      - generic: You can now view your Streamlit app in your browser.
+    - option "info 08:09:58 PM [ctr9p]":
+      - img "info"
+      - time: 08:09:58 PM
+      - generic: "[ctr9p]"
+    - 'option "info 08:09:58 PM [ctr9p] Local URL: http://localhost:10000"':
+      - img "info"
+      - time: 08:09:58 PM
+      - generic: "[ctr9p]"
+      - text: "Local URL:"
+      - link "http://localhost:10000":
+        - /url: http://localhost:10000
+    - 'option "info 08:09:58 PM [ctr9p] Network URL: http://10.26.117.81:10000"':
+      - img "info"
+      - time: 08:09:58 PM
+      - generic: "[ctr9p]"
+      - text: "Network URL:"
+      - link "http://10.26.117.81:10000":
+        - /url: http://10.26.117.81:10000
+    - 'option "info 08:09:58 PM [ctr9p] External URL: http://74.220.48.219:10000"':
+      - img "info"
+      - time: 08:09:58 PM
+      - generic: "[ctr9p]"
+      - text: "External URL:"
+      - link "http://74.220.48.219:10000":
+        - /url: http://74.220.48.219:10000
+    - option "info 08:09:58 PM [ctr9p]":
+      - img "info"
+      - time: 08:09:58 PM
+      - generic: "[ctr9p]"
+    - 'option "info 08:10:15 PM [ctr9p] 2026-12-31 23:10:15.307 Please replace `use_container_width` with `width`."':
+      - img "info"
+      - time: 08:10:15 PM
+      - generic: "[ctr9p]"
+      - generic: "2026-12-31 23:10:15.307 Please replace `use_container_width` with `width`."
+    - option "info 08:10:15 PM [ctr9p]":
+      - img "info"
+      - time: 08:10:15 PM
+      - generic: "[ctr9p]"
+    - 'option "info 08:10:15 PM [ctr9p] `use_container_width` will be removed after 2025-12-31."':
+      - img "info"
+      - time: 08:10:15 PM
+      - generic: "[ctr9p]"
+      - generic: "`use_container_width` will be removed after 2025-12-31."
+    - option "info 08:10:15 PM [ctr9p]":
+      - img "info"
+      - time: 08:10:15 PM
+      - generic: "[ctr9p]"
+    - 'option "info 08:10:15 PM [ctr9p] For `use_container_width=True`, use `width=''stretch''`. For `use_container_width=False`, use `width=''content''`."':
+      - img "info"
+      - time: 08:10:15 PM
+      - generic: "[ctr9p]"
+      - generic: "For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`."
+    - 'option "info 08:10:15 PM [ctr9p] 2026-12-31 23:10:15.311 Please replace `use_container_width` with `width`."':
+      - img "info"
+      - time: 08:10:15 PM
+      - generic: "[ctr9p]"
+      - generic: "2026-12-31 23:10:15.311 Please replace `use_container_width` with `width`."
+    - option "info 08:10:15 PM [ctr9p]":
+      - img "info"
+      - time: 08:10:15 PM
+      - generic: "[ctr9p]"
+    - 'option "info 08:10:15 PM [ctr9p] `use_container_width` will be removed after 2025-12-31."':
+      - img "info"
+      - time: 08:10:15 PM
+      - generic: "[ctr9p]"
+      - generic: "`use_container_width` will be removed after 2025-12-31."
+    - option "info 08:10:15 PM [ctr9p]":
+      - img "info"
+      - time: 08:10:15 PM
+      - generic: "[ctr9p]"
+    - 'option "info 08:10:15 PM [ctr9p] For `use_container_width=True`, use `width=''stretch''`. For `use_container_width=False`, use `width=''content''`."':
+      - img "info"
+      - time: 08:10:15 PM
+      - generic: "[ctr9p]"
+      - generic: "For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`."
+    - 'option "info 08:10:15 PM [ctr9p] 2026-12-31 23:10:15.314 Please replace `use_container_width` with `width`."':
+      - img "info"
+      - time: 08:10:15 PM
+      - generic: "[ctr9p]"
+      - generic: "2026-12-31 23:10:15.314 Please replace `use_container_width` with `width`."
+    - option "info 08:10:15 PM [ctr9p]":
+      - img "info"
+      - time: 08:10:15 PM
+      - generic: "[ctr9p]"
+    - 'option "info 08:10:15 PM [ctr9p] `use_container_width` will be removed after 2025-12-31."':
+      - img "info"
+      - time: 08:10:15 PM
+      - generic: "[ctr9p]"
+      - generic: "`use_container_width` will be removed after 2025-12-31."
+    - option "info 08:10:15 PM [ctr9p]":
+      - img "info"
+      - time: 08:10:15 PM
+      - generic: "[ctr9p]"
+    - 'option "info 08:10:15 PM [ctr9p] For `use_container_width=True`, use `width=''stretch''`. For `use_container_width=False`, use `width=''content''`."':
+      - img "info"
+      - time: 08:10:15 PM
+      - generic: "[ctr9p]"
+      - generic: "For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`."
+  - paragraph:
+    - text: Need better ways to work with logs? Try the
+    - link "Render CLI":
+      - /url: https://render.com/docs/cli
+      - text: Render CLI
+    - text: ","
+    - link "Render MCP Server":
+      - /url: https://render.com/docs/mcp-server
+    - text: ", or set up a"
+    - link "log stream integration":
+      - /url: https://render.com/docs/log-streams
+      - text: log stream integration
+  - dialog:
+    - generic: /
+    - button:
+    - tablist:
+      - tab [selected]: Overview
+      - tab [disabled]: Build Logs
+      - tab [disabled]: Linked Services
+      - tab [disabled]: Commits
+    - tabpanel:
+      - generic: Build not found
+      - generic: This build may have been deleted, or the link may be incorrect.
+- generic: "0 services selected:"
+- button:
+  - generic: Move
+- separator
+- button:
+- iframe [id="intercom-frame"]

@@ -1,0 +1,54 @@
+{
+  "start_commit": "d6289b106f03c85f15c11fe9e8000810df09869e",
+  "scan_watermark": "2026-12-31T21:03:21.3940902Z",
+  "counts": {
+    "NO_PROCESAR": 1,
+    "OK": 27,
+    "OK_FC_NETA": 140,
+    "OK_INSTRUCTION_SUPPORT": 5,
+    "OK_TRANSFERENCIA_1_2": 7,
+    "REVISION": 24,
+    "DUPLICADO": 25,
+    "OK_PAGOS_SUPPORT": 274
+  },
+  "delta": {
+    "modified": 25,
+    "unchanged": 257,
+    "metadata_missing": 220,
+    "new": 1
+  },
+  "folder_counts": {
+    "pendRoot": 8,
+    "payRoot": 7,
+    "pendNov": 83,
+    "pendDec": 96,
+    "pendJan": 9,
+    "payNov": 163,
+    "payDec": 141,
+    "payJan": 6,
+    "supplemental": 4
+  },
+  "reviews_all": 26,
+  "month_metrics": {
+    "billing_total": 3389271997.21,
+    "billing_records": 213,
+    "validated_net": 4139308068.0,
+    "profit": 244550806.0,
+    "profitability": 0.05908011725209915,
+    "valid_operations": 89
+  },
+  "published_clients": 118,
+  "month_states": {
+    "OK_TRANSFERENCIA_1_2": 5,
+    "OK_FC_NETA": 80,
+    "OK": 4,
+    "REVISION": 7
+  },
+  "source_hashes": {
+    "octopus.db": "865fca8dfeac18b517847da946801867ec7a853667a1c277580cc59a4ffcdc6d",
+    "manual_rentability_operations.csv": "fca7f79852556acb951acfd4ea0e4956e067c29df9182099c5bf0ecfc8ba54d6",
+    "source_documents.csv": "c7df41c2212f9f49c1d9f3a97f1b83552020e70197bed306a5caf22e80c7d0a4",
+    "client_aliases.csv": "5d5ad455c24f703845188fff02fefbf425fab2d0eec9ac5ae1b501cdb4b8423d",
+    "data/FACTURACION OCTOPUS.xlsx": "1c6f900903a1ac1e43014d4c6009a60e780affae8402da5fcc238f7f6c495fa0"
+  }
+}

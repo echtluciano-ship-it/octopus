@@ -1,0 +1,40 @@
+{
+  "tables_unchanged": {
+    "billing_operations": true,
+    "rentability_operations": true,
+    "monthly_metrics": true,
+    "clients": true
+  },
+  "excluded_from_positive_billing_indicator": [
+    {
+      "client_name": "LOGISTICAL S. A.",
+      "invoice_number": "00002-00000016",
+      "net_amount": -11900183.75,
+      "total_amount": -15351237.04,
+      "is_credit_note": 1
+    },
+    {
+      "client_name": "LOGISTICAL S. A.",
+      "invoice_number": "00002-00000015",
+      "net_amount": -8816163.42,
+      "total_amount": -11372850.81,
+      "is_credit_note": 1
+    },
+    {
+      "client_name": "LOGISTICAL S. A.",
+      "invoice_number": "00002-00000014",
+      "net_amount": -14811633.25,
+      "total_amount": -19107006.89,
+      "is_credit_note": 1
+    },
+    {
+      "client_name": "LOGISTICAL S. A.",
+      "invoice_number": "00002-00000017",
+      "net_amount": -13812763.22,
+      "total_amount": -17818464.56,
+      "is_credit_note": 1
+    }
+  ],
+  "watermark_preserved": "2026-12-31T21:03:21.3940902Z",
+  "explanation": "Facturacion usa netos positivos por reglas existentes; cuatro notas de credito permanecen en la base y fuera del indicador. No se cambiaron reglas ni datos economicos."
+}
