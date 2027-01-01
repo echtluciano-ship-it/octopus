@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_successful_scan": "2026-12-31T21:03:21.3940902Z",
+  "last_successful_scan": "2027-01-01T20:56:18.593Z",
   "folders": {
     "pendientes/2026-07": "1osCORCkNaQC6YwtD5slDIHgDC5u823cn",
     "pendientes/2026-08": "1ZjwyNrRSLepLwt1oRlNAp4tnD_7zPxJY",
@@ -16178,29 +16178,34 @@
     "publication_evidence": "Final GitHub/Render result in automation memory and outputs/2026-11-27-evening-update/result.json."
   },
   "last_run_summary": {
-    "detected": 252,
-    "known": 250,
-    "new": 2,
+    "status": "SIN CAMBIOS",
+    "detected": 15,
+    "known": 15,
+    "new": 0,
     "modified": 0,
     "duplicates": 0,
-    "valid_operations_added": 2,
+    "valid_operations_added": 0,
     "new_review": 0,
-    "review_total": 27,
-    "affected_clients": [
-      "DAUMAS MOTOFLEX",
-      "MINETECH"
-    ],
-    "affected_months": [
-      "2026-12",
-      "2027-01"
-    ],
+    "review_total": 26,
+    "affected_clients": [],
+    "affected_months": [],
     "billing_values_changed": false,
-    "billing_revision_changed": true,
-    "date_effect": "Existing Minetech Espora operation net7331630/profit690602 becomes effective31Dec2026; no new source row.",
-    "status": "LOCAL_VERIFIED",
+    "billing_revision_changed": false,
     "tests_passed": 29,
-    "verify_sync_as_of": "2026-12-31",
+    "verify_sync_as_of": "2027-01-01",
+    "reconciled_months": 25,
     "published_clients": 118,
-    "local_visual_verified": true
+    "local_visual_verified": true,
+    "visual_scope": [
+      "January2027 no effective operations; missing metrics remain Sin datos confiables",
+      "December2026 cards and both Top20 rankings",
+      "Minetech cumulative card"
+    ],
+    "pc_available": true,
+    "local_app_available": true,
+    "browser_available": true,
+    "render_session_available": true,
+    "scan_started_at": "2027-01-01T20:56:18.593Z",
+    "notes": "Historical scoped 5-minute watermark overlap empty; direct January inventory complete; no February folders in either parent. No documents downloaded/reprocessed. verify_sync live hash matched. Existing 26 REVISION retained from subsequent December closure; no review resolved by this run. No DB rebuild needed."
   }
 }
