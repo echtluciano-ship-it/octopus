@@ -1,0 +1,229 @@
+{
+  "checked_at": "2026-12-31T23:02:30-03:00",
+  "url": "https://octopus-clientes.onrender.com/#rankings",
+  "deploy_id": "dep-dcre2s3rjlhs73fb01u0",
+  "deploy_commit": "7ed20742ec7826f0c89abe4f6524c4be70441159",
+  "deploy_status": "Deploy succeeded | Live",
+  "indicators": {
+    "billing_total": 3389271997,
+    "validated_net": 4139308068,
+    "profit": 244550806,
+    "profitability_percent": 5.91,
+    "valid_operations": 89,
+    "published_clients": 118
+  },
+  "billing": [
+    [
+      "Ovniplast",
+      272754511
+    ],
+    [
+      "Wolfpack",
+      253605857
+    ],
+    [
+      "LABORATORIOS JAYOR S.R.L.",
+      203543487
+    ],
+    [
+      "PLUS NOA SA",
+      190000285
+    ],
+    [
+      "Alimentos Viandas",
+      179945864
+    ],
+    [
+      "DAUMAS MOTOFLEX S.R.L.",
+      165289256
+    ],
+    [
+      "TEYLEM SA",
+      164914522
+    ],
+    [
+      "Centro Médico Amenabar",
+      160020936
+    ],
+    [
+      "PLUS VIDA SRL",
+      141507325
+    ],
+    [
+      "LUIS ARCEO S. R. L.",
+      137141752
+    ],
+    [
+      "SOLMARA S.A",
+      117560675
+    ],
+    [
+      "Drogueria Meta",
+      100062122
+    ],
+    [
+      "Protección Inteligente",
+      100014071
+    ],
+    [
+      "PILAR S.A.",
+      100007582
+    ],
+    [
+      "LOGISTICAL S. A.",
+      98681487
+    ],
+    [
+      "Vega y Camji",
+      87042481
+    ],
+    [
+      "SAENZ VALIENTE & ASOCIADOS",
+      72988751
+    ],
+    [
+      "MUTUAL ASOCIACION DE CONDUCTORES",
+      66113694
+    ],
+    [
+      "FV HOLDING SRL",
+      65555987
+    ],
+    [
+      "ACTIVASALUD S.R.L",
+      64790743
+    ]
+  ],
+  "rentability": [
+    [
+      "MINETECH SRL",
+      9.44,
+      16808100,
+      1587038
+    ],
+    [
+      "DGSAPIENS S.A.S",
+      8.92,
+      6204520,
+      553208
+    ],
+    [
+      "Medipremium",
+      8.44,
+      31658324,
+      2670708
+    ],
+    [
+      "Medical Cross",
+      8.43,
+      22972912,
+      1935574
+    ],
+    [
+      "Cemair",
+      8.19,
+      6580650,
+      539024
+    ],
+    [
+      "Medicaid",
+      8.18,
+      3113600,
+      254682
+    ],
+    [
+      "Imágenes del Parque",
+      7.96,
+      12303460,
+      979797
+    ],
+    [
+      "DIXI EVENTOS S.R.L.",
+      7.94,
+      18773539,
+      1490698
+    ],
+    [
+      "FV HOLDING SRL",
+      7.93,
+      65555986,
+      5199883
+    ],
+    [
+      "Escalum",
+      7.58,
+      232105996,
+      17591478
+    ],
+    [
+      "ASHI S.A",
+      7.49,
+      38001205,
+      2845610
+    ],
+    [
+      "SAENZ VALIENTE & ASOCIADOS",
+      7.23,
+      72988750,
+      5278113
+    ],
+    [
+      "Draconis",
+      7.19,
+      47880863,
+      3442864
+    ],
+    [
+      "LABORATORIOS JAYOR S.R.L.",
+      7.09,
+      275637553,
+      19534360
+    ],
+    [
+      "LANIADO LAZARO DANIEL",
+      6.99,
+      4811779,
+      336247
+    ],
+    [
+      "MAGTIK S A",
+      6.98,
+      28127720,
+      1964460
+    ],
+    [
+      "Fundacion Soldados",
+      6.95,
+      31330692,
+      2178110
+    ],
+    [
+      "HT CONTENIDOS S. A.",
+      6.95,
+      8600812,
+      597928
+    ],
+    [
+      "Vega y Camji",
+      6.93,
+      26941480,
+      1868176
+    ],
+    [
+      "Aeronáuticos",
+      6.92,
+      20113548,
+      1392630
+    ]
+  ],
+  "client_card": {
+    "client": "ACMED",
+    "net": 20843586,
+    "profit": 1651129,
+    "profitability_percent": 7.92,
+    "last_operation": "2026-08-25",
+    "channel": "Espora",
+    "valid_operations": 2
+  },
+  "observation_method": "Live browser DOM, refreshed app then Top20. Values are UI-rounded. No finance/code changes; same-day complete audit retained."
+}

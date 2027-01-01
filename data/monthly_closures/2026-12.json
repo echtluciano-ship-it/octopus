@@ -744,5 +744,18 @@
       }
     ],
     "billing_unchanged": true
+  },
+  "latest_recheck": {
+    "checked_at": "2026-12-31T23:01:48.204012-03:00",
+    "completed_at": "2026-12-31T23:03:48.143469-03:00",
+    "status": "EN_REVISION",
+    "documents": 503,
+    "new": 0,
+    "modified": 0,
+    "review": 24,
+    "financial_changes": false,
+    "render": "OK, unchanged production verified",
+    "evidence": "runs/2026-12/2026-12-31T2300/recheck.json",
+    "report": "runs/2026-12/2026-12-31T2300/informe-cierre.md"
   }
 }
